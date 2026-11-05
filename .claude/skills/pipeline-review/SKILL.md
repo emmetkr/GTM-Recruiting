@@ -1,28 +1,29 @@
 ---
 name: pipeline-review
 description: >
-  Review every open application in my job-search tracker and say what to DO: what's stalled,
-  what needs a follow-up nudge (with the nudge drafted), what's dead, and what's healthy. Use for
-  "pipeline review", "how's my search going", "what needs attention", "who should I follow up
-  with". Reads tracker.md and notes/; drafts nudges into drafts/; never sends.
+  Every open Application in Notion: healthy, needs a nudge (drafted), stalled, or dead, with one
+  move each. Use for "pipeline review", "how's my search going", "what needs attention", "who
+  should I follow up with". Reads Notion and calls/; writes drafts/ and digests/; never sends.
 ---
 
 # Pipeline review
 
-Reads: `tracker.md`, every `notes/` file for open rows, `my-context`, `interview-playbook`.
+Reads: Notion Applications (every row not Accepted / Rejected / Withdrawn; find them with
+`notion-search` per company on the Job Search page, then fetch), their Contacts and Calls, the
+latest scorecard in `calls/<Company>/`, Gmail for the last real touch if Notion is stale.
 Writes: `drafts/`, `digests/YYYY-MM-DD-pipeline.md`.
 
-## Rules for each open row
-- **Healthy:** next step has a date in the future and last contact is under 7 days old.
-- **Needs a nudge:** waiting on them for more than 5 business days past what they said, or no
-  date on the next step. Draft a short, specific nudge to `drafts/` (reference the last
-  conversation from notes; one line of value, never just "checking in").
-- **Stalled:** no contact for 14+ days, or two nudges unanswered. Suggest one last move (a
-  different contact, a referral from my network if I've noted one) or let it go.
-- **Dead:** they said no, or 30+ days of silence after two nudges. Propose moving it to Closed.
-  Never move a stage yourself; propose it.
+## Status rules
+- HEALTHY: next step has a future date and last contact under 7 days.
+- NUDGE: waiting on them 5+ business days past what they said, or no dated next step. Draft a
+  short specific nudge referencing the last conversation, with one line of value. Never "checking
+  in".
+- STALLED: 14+ days silent or two nudges unanswered. One last move: a different contact (check
+  Contacts for a warm path), or let it go.
+- DEAD: they said no, or 30+ days after two nudges. Propose Rejected/Withdrawn; never move a
+  stage myself.
 
 ## Output
-Per row: company, role, stage, status (HEALTHY / NUDGE / STALLED / DEAD), the reason with dates,
-the one next move, and the draft path if any. Then: totals by stage, and the three moves that
-matter most this week. Every date comes from the tracker or notes.
+Per row: company, role, stage, status, reason with dates, the one move, draft path. Then totals
+by stage, the three moves that matter this week, and the score trend across my last calls (which
+rubric dimension to fix next).

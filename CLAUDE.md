@@ -1,33 +1,44 @@
 # Job search engine
 
-A sales CRM for one person's job hunt. Two layers, one tracker.
+One folder, one VS Code window, for everything about my job search. It is the Kartel sales engine
+pointed at me: Notion is the CRM, scheduled routines keep it full, every interview is scored like a
+sales call, and no message goes out without me. `docs/Personal GTM System.md` is the long version.
 
-## Knowledge layer (read by everything, edited rarely)
-- `my-context` skill: target roles, comp floor, non-negotiables, my story, and my resume bullets.
-  The ONLY place my own facts live. Everything else links to it and never restates it.
-- `interview-playbook` skill: how I answer, the plays I run, objection handling.
-- `scoring-rubric` skill: what good and bad look like at each stage.
-
-## Agent layer (workflows)
-- `intake`: after any interview, drop the transcript or notes. Score, update the tracker, draft the
-  thank-you, create follow-ups.
-- `prep`: company + role + interviewer names in, a battle plan out.
-- `pipeline-review`: every open row in the tracker: stalled, needs a nudge, or dead.
-- `weekly-update`: the Friday digest across every live application.
-
-## Files
-- `tracker.md`: one row per opportunity. The source of truth for status. (A Google Sheet can
-  replace it later with the same columns.)
-- `notes/<company>-<role>.md`: everything about one opportunity: the job post (pasted verbatim),
-  interview notes, transcripts, scores, the activity log. Facts about a company come from here.
-- `drafts/`: every message drafted for me, waiting for my OK.
+## Layout
+- `calls/<Company>/<YYYY-MM-DD> <Interviewer> - <round>.md`: one file per interview. Prep before,
+  scorecard after (same file name pattern; prep files end in `prep`). Transcript links, the
+  interviewer's read, intel, next steps, thank-you drafts all live here.
+- `companies/<Company>/`: the tailored resume and cover letter per company, as sent.
+- `resume/master/`: the master resume. `resume/archive/`: old versions.
+- `drafts/`: every email or message written for me, waiting for my OK. Nothing is sent from here.
 - `digests/`: weekly updates and pipeline reviews, dated.
+- `docs/notion.md`: database ids, routines, stage rules, how to read/write Notion from here.
+- `.claude/skills/`: the knowledge layer and the workflows (below).
 
-## Non-negotiables (apply to every skill)
-1. Never fabricate a fact about a company, a role or a person. Pull it from the job post or my
-   notes in `notes/`, and say where it came from. If it isn't there, say "unknown" and list it as
-   something to find out. Never guess.
-2. Never send anything on my behalf. Every message is written to `drafts/` and shown to me first.
-3. One source of truth for my facts: `my-context`. Quote or link it; never reword my bullets
-   differently in two places. If a draft needs a fact about me that isn't there, ask me.
-4. Plain text. No emojis. Dates as YYYY-MM-DD.
+The tracker is Notion, not a file. See `docs/notion.md`. `companies/Submissions-legacy.csv` is a
+pre-Notion list kept for history only.
+
+## Knowledge layer (read by every workflow, edited rarely)
+- `my-context`: my facts. Target roles, comp, non-negotiables, story, resume bullets with ids,
+  the claims to keep tight. The ONLY place my facts live.
+- `interview-playbook`: how I answer, the plays per stage, the scripts I've rehearsed, the
+  objections, the recurring coaching themes from past scorecards.
+- `scoring-rubric`: the 8-dimension, 0–100 scorecard used on every call.
+
+## Workflows
+- `prep`: company + round + interviewer in; a battle plan out, saved to `calls/`.
+- `intake`: transcript in; scorecard to `calls/`, Notion Calls row + Application update, thank-you
+  draft to `drafts/`, follow-ups.
+- `pipeline-review`: every open Application: healthy, nudge, stalled, dead, with the nudge drafted.
+- `weekly-update`: the Friday digest across every live Application.
+
+## Non-negotiables
+1. Never fabricate a fact about a company, a role or a person. Cite the posting, an email, a
+   transcript, a Notion row or a link. Otherwise say "unknown" and add it to "to find out".
+2. Never send anything on my behalf. Drafts go to `drafts/` or into the writeup, and I send.
+3. One source of truth for my facts: `my-context`. Quote it; never reword a claim two ways.
+4. Pronouns: they/them for anyone whose pronouns I haven't confirmed. Never infer from a name.
+   Confirmed: Tanner Skenderian (ElevenLabs Talent) is she/her.
+5. Plain text, my words, no emojis, dates as YYYY-MM-DD, answers short.
+6. Check which Gmail account a connector is signed into before drafting (see `docs/notion.md`).
+7. This repo is private and local. Never push it to the public website repo or any public remote.

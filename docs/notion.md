@@ -1,0 +1,49 @@
+# Notion: the CRM
+
+Workspace "emmet reilly's Space". Hosted Notion MCP (user scope) in Claude Code; the cloud routines
+use a Notion internal integration token ("Emmet Reilly Recruiting Engine") over the REST API.
+
+| Database | MCP collection (search / fetch / create) | REST database id (routines) |
+|---|---|---|
+| Job Search page (dashboard) | 4075f51d536681a387c5e02db9db6116 | same |
+| Applications (deals) | collection://aeb23e2b-8685-49e7-a4fb-1c06f997a3a6 | 302c8067-6aca-4a20-a42a-aa3ac379a036 |
+| Calls (call log, scored) | collection://43c53be2-9b2b-4681-a337-5ac0f380ec63 | 99e5d9fe-e0c4-4448-a7fe-b992b750a30a |
+| Contacts (buying committee) | collection://a110f6a7-3593-40da-9388-a184a06f24f1 | f2df3145-9909-47d2-849b-e43759124f07 |
+| Job Leads (prospects) | collection://f50b2974-8455-471b-8145-e843421b37a6 | 803d05a6-f253-496f-be48-ac744dbe0cdb |
+
+Agent instruction pages: Job Search Scout 4075f51d536681c1a1aac2e9e86af022, Outbound Connector
+4075f51d53668170b72fdb66a621202e.
+
+## Stages (Applications)
+Drafting → Reached out → Applied → Screen → Interviewing → Offer → Accepted / Rejected / Withdrawn.
+Emailing a recruiter is "Reached out", not "Applied". Applied only when a real application exists
+(LinkedIn Easy Apply counts, even with no confirmation email).
+
+## Contacts
+Type: Hiring manager / Recruiter / Team member / Exec / Warm connector.
+Status: Suggested → To contact → Reached out → Replied → Meeting set → Converted / Pass.
+
+## How to read and write from Claude Code (plan limits)
+- `query-data-sources` needs a Business plan and FAILS here. Find rows with `notion-search`
+  (query = company name, page_url = the Job Search page id), then `notion-fetch` the row.
+- Fetching a row returns the data source schema; use those exact property names.
+- Create rows with `notion-create-pages` and the collection:// id as the parent data source.
+- Update with `notion-update-page` `update_properties`. Dates use `date:<Prop>:start`.
+- Calls rows link to the Application (relation) and carry the score, grade and the path of the
+  writeup in `calls/`. Rows made before 2026-11-05 point at the old path
+  `Job Search/Interview Calls/<Company>/...`; the same files now live in `calls/<Company>/`.
+
+## Scheduled cloud routines (Claude Code routines, env "Default", network = Full)
+| Routine | Trigger id | Schedule (UTC) | Does |
+|---|---|---|---|
+| Job Search Scout | trig_01EZDaWnMzc6scaQ5iNRzGpp | 0 16 * * 1-5 | Ashby job-board API per target company → Job Leads |
+| Outbound Connector | trig_01S5rcmT9xDLCFPVN5W7tmKa | 30 16 * * 1,4 | People at target companies → Contacts (Status = Suggested). Never sends. |
+| Inbox Tracker | trig_013Tykd1tNYKPz5z5MKHg5jw | 30 15 * * 1-5 | Reads Gmail (read-only) → updates Applications / Contacts, flags "Reply to X" |
+
+Ashby check: `https://api.ashbyhq.com/posting-api/job-board/<slug>?includeCompensation=true`
+says whether a posting is really open; web search is often stale.
+
+## Accounts
+Job search runs on e@emmetreilly.com. Before any Gmail draft, check the viewUrl's `authuser`:
+the claude.ai Gmail connector has flipped back to emmet@kartel.ai before. Never put job-search
+email in the Kartel inbox.

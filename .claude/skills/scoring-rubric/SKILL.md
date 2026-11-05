@@ -1,38 +1,38 @@
 ---
 name: scoring-rubric
 description: >
-  The rubric for scoring my interview performance 0 to 100, by stage (screen, technical, onsite,
-  final): what good and bad look like, the weights, and the grade bands. Read by intake to score a
-  transcript or my notes. Invoke it to see the rubric or when I say "change the rubric".
+  The 0–100 scorecard applied to every interview, in the format my calls/ files already use:
+  eight weighted dimensions with evidence quotes, what landed, what hurt, an accuracy check of my
+  claims, the interviewer's read in their words, company intel, next steps, thank-you draft. Read
+  by intake. Invoke to see it or when I say "change the rubric".
 ---
 
-# Scoring rubric (v1)
+# Scoring rubric (v2, 2026-11-05)
 
-Score = sum of dimension scores (each 0 to its weight). Every score cites evidence: a quote from
-the transcript or a line from my notes. No evidence, no points; say "not observed".
+Every score cites a quote or timestamp. No evidence, no points; write "not observed".
 
-## Dimensions (all stages)
+## Dimensions
 | Dimension | Weight | Good | Bad |
 |---|---|---|---|
-| Stage objective met | 25 | Got what this stage is for (see below) | Left without it |
-| Story quality | 20 | Specific, numbers from my-context, under 2 min, tied to their need | Vague, rambling, no result |
-| Plays run | 15 | Ran the interview-playbook plays for this stage | Skipped them |
-| Discovery | 15 | Learned scope, team, problems, comp band, process | Left with unknowns that were askable |
-| Objections | 10 | Handled per playbook | Defensive, or gave a number too early |
-| Next step | 15 | Specific next step and date agreed | "We'll be in touch" |
-
-## Stage objectives
-- Screen: real scope, level, comp band, process and timeline; advance to the hiring manager.
-- Technical: show the approach clearly; no unexplained gaps; advance.
-- Onsite / panel: each interviewer heard a story that fits their concern; no red flags left open.
-- Final: they've said what would stop them, I've answered it; offer timeline known.
+| Rapport & presence | 10 | Easy, human, no self-undercuts | Jokes at my own expense, low energy |
+| Discovery (questions I asked) | 15 | Scope, team, process, their top problem, early | All questions after minute 25, or none |
+| Narrative clarity | 15 | Under 45s, lands the plane, one idea per answer | Rambles, lists four things, "but yeah" |
+| Proof & quantification | 15 | Canonical numbers from my-context, closed $ next to pipeline | Vanity numbers, numbers that drift |
+| Role-fit positioning | 20 | One consistent signal for THIS role | Role shopping, "is this the right fit for me" |
+| Technical depth / handling redirects | 10 | Concrete product, API, developer answers; qualify a reroute | "Working with engineers" for a dev question; take a reroute on faith |
+| Gap / weakness answer | 5 | Honest, then the reframe | "No" three times, no reframe |
+| Close & next step | 10 | Named next step, date, format, who schedules | "We'll be in touch" |
 
 ## Grades
-- A 85 to 100: likely to advance.
-- B 70 to 84: likely, with one thing to shore up.
-- C 55 to 69: at risk; follow-up needs to fix something specific.
-- D/F under 55: unlikely; say why plainly.
+A 85–100 likely to advance. B 70–84 likely, one thing to shore up. C 55–69 at risk; the follow-up
+must fix something specific. D/F under 55 unlikely; say why plainly.
 
-## Output
-Total, grade, one line per dimension with evidence, the single biggest fix, and what to say in
-the follow-up to repair it (if anything).
+## Writeup format (`calls/<Company>/<YYYY-MM-DD> <Interviewer> - <round>.md`)
+1. Header: date, length, who (title, tenure, pronouns if confirmed), role, transcript link.
+2. Score / 100 (grade) and a one-line verdict.
+3. Dimension table with notes and quotes.
+4. What landed (keep doing). 5. What hurt (numbered).
+6. Accuracy check against my-context "claims to keep tight".
+7. Interviewer's read, in their words (quotes). Their flags, and my prepared answer to each.
+8. Intel on the company and role (only what was said; cite who).
+9. Next steps checklist with dates. 10. Thank-you draft (not sent).

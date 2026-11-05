@@ -1,0 +1,8 @@
+{
+  "folders": [{ "path": "." }],
+  "settings": {
+    "files.exclude": { "**/.DS_Store": true, "**/.git": true },
+    "[markdown]": { "editor.wordWrap": "on" },
+    "explorer.sortOrder": "type"
+  }
+}

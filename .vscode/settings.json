@@ -1,0 +1,1 @@
+{ "files.exclude": { "**/.DS_Store": true }, "[markdown]": { "editor.wordWrap": "on" } }

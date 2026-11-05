@@ -1,56 +1,86 @@
 ---
 name: my-context
 description: >
-  The single source of truth for me as a candidate: target roles, comp floor, non-negotiables, my
-  story (including gaps and weaknesses) and my resume bullets as facts. Every other job-search skill
-  (intake, prep, pipeline-review, weekly-update, interview-playbook) READS this and never restates
-  it. Invoke it to dump my context, to check a fact about me before it goes in a draft, or when I
-  say "update my context" / "my comp floor is now..." / "add this bullet".
+  The single source of truth for me as a candidate: target roles, comp, non-negotiables, my story,
+  my resume bullets as facts with ids, and the claims to keep tight. Every other job-search skill
+  READS this and never restates it. Invoke to check a fact before it goes in a draft or script, or
+  when I say "update my context" / "my comp floor is now..." / "add this bullet".
 ---
 
-# My context (v1)
+# My context (v2, 2026-11-05)
 
-The one place my own facts live. Other skills link here. When something changes, change it here
-only, bump the version and add a line to the changelog at the bottom.
-
-Rules for this file:
-- Only what I have told you or what is on my resume. Never fill a section by guessing. Leave
-  `TODO` where I haven't said, and ask me when a workflow needs it.
-- Resume bullets are written once, here, exactly as I want them said. Drafts quote them.
+Only what I have said or what is on my resume. `TODO` where I haven't said; ask when a workflow
+needs it. Change facts here only; bump the version; add a changelog line.
 
 ## Target roles
-- Titles: TODO
-- Level: TODO
-- Locations / remote: TODO
-- Company stage and size: TODO
-- Industries I want: TODO
-- Industries I won't consider: TODO
-
-## Comp
-- Floor (base): TODO
-- Target (total): TODO
-- Equity stance: TODO
-- What I say when asked for expectations: see interview-playbook, "Salary expectations".
+- Titles: GTM Enablement, Product Marketing, Growth, Deployment / Adoption Strategist, GTM lead
+  at AI-native companies. Pure quota-carrying AE is not the target (Alex George's read, 2026-10-28,
+  which I accepted).
+- Companies in play: ElevenLabs, Suno, Simile, Subject. Scout list: ElevenLabs, Suno, Simile,
+  Subject, Udio, Runway, Pika, Hedra, Captions, Descript, Cartesia, Hume, Sesame, Anthropic.
+- Location: Los Angeles. Remote fine. US + Europe hours OK.
+- Level, comp floor, target, equity stance: TODO
 
 ## Non-negotiables
-- TODO (e.g. remote days, visa, start date, no on-call, team size)
+- TODO
 
 ## My story
-- The one-line pitch: TODO
-- Why I'm looking: TODO
-- Gaps and how I explain them: TODO
-- Weaknesses I name, and what I'm doing about them: TODO
+- One line: First GTM hire at Kartel AI. Built the pipeline, the CRM and the sales engine, and
+  closed the company's first enterprise contracts. Before that, shipped Disney+ as a TPM.
+- Why I'm looking (the only version I say): "Seed stage, I've done GTM solo for a year, we
+  launched in September and signed four contracts since. I want a bigger team to push against."
+  Never: fundraising, payroll, "the future is unclear", "a product that didn't exist".
+- Differentiator: the flywheel. Website → demo videos → inbound → agents qualify, prep and
+  follow up → I pitch. The site runs an ElevenLabs agent recruiters bring up unprompted.
+- Gaps I own: no enablement title (I ran the function); enterprise revenue is recent and small
+  (first contracts in 2026); selling-to-developers motion is new to me.
+- Weakness I name: timing on usage-based pricing / "product-market fit is also the business
+  model". Stop at the lesson.
 
-## Resume bullets (source of truth)
-Each bullet has an id so drafts and notes can cite it (e.g. [B3]).
+## Resume bullets (source of truth; cite by id)
+Kartel AI, Head of GTM, Oct 2025 – present. $5.5M-seed AI marketing platform.
+- [B1] Sales engine: cut sales ops from 25 hours a week to minutes at 99% CRM accuracy. Multi-agent
+  system designed with the CTO: creates and enriches leads, preps reps, scores calls against the
+  playbook, updates deals, drafts follow-ups and sequences, generates proposals, briefs leadership
+  weekly. HubSpot, Clay, lemlist, Tactiq, Claude Code.
+- [B2] Launch: launched the platform September 2026. Built the website, demo videos, onboarding,
+  case studies, all paid media, email and LinkedIn. ~$1M inbound pipeline incl. Omnicom, Publicis,
+  FanDuel.
+- [B3] Customer success: ran Newell Brands' six-month pilot. Trained its Outdoor division, weekly
+  exec syncs, resolved a product-accuracy gap with a custom engineering workflow (95% fewer fixes).
+  Opened Marmot and Newell Canada upsells.
+- [B4] Sales: closed the first enterprise contracts: Newell Brands, Prestige Consumer Healthcare,
+  LA Tourism & Convention Board. ~350 consultative enterprise meetings; every deal first touch to
+  close, incl. Prestige procurement with Horizon Media's VP of Business Development.
+Disney Streaming, Technical Project Manager, Jun 2021 – Oct 2025.
+- [B5] Led engineering delivery for the Disney+ ad tier with 100+ external ad partners; shipped
+  the ad-insertion tech behind Disney+ Basic (Dec 2022).
+- [B6] First program manager hire on the media engineering teams (BAMTech). Roadmap for media
+  source management: encoding, transcoding, ad insertion, ingest, playback.
+- [B7] Inserve, co-founder, 2016–2018: EdTech from Cornell's incubator, 2,500+ users.
+- [B8] Advisor, stealth generative music startup (ex-Spotify founder).
+- Cornell, B.S. Information Science.
 
-- [B1] TODO
-- [B2] TODO
-- [B3] TODO
+## Canonical numbers (say these, not variants)
+- Meetings: ~350 (resume). Not "400+".
+- Pipeline: "$2.5M sourced over the year, about $1M since the September launch, $200K signed."
+- Contracts: "four since launch, plus Newell before that." Prestige's brands count as one.
+- Kartel Academy, canonical sales repo, objection library, call scoring: the enablement proof.
 
-## Proof
-- Numbers I can cite, each with its bullet id: TODO
-- People who'll vouch, and for what: TODO
+## Claims to keep tight (recruiters probe these)
+- Disney: TPM embedded in Media Orchestration; first program management hire on BAMTech's media
+  engineering team. Not "roadmap owner", not "first PM after Disney+ launched".
+- Newell: customer success manager across the account; workflow built with engineering.
+- FarmLink: founding team, not founder. Shibuya: contract consulting Aug–Oct 2025.
+- Horizon: "largest independent media agency" (their wording).
+- Spectrum / Gap / SharkNinja: only if real engagements; otherwise don't name.
+- Masked Singer / Fox: unverified; don't claim until confirmed.
+- Don't name live deals with dollar figures in recorded interviews.
+- Carlos is no longer at ElevenLabs. Don't use him as a reference there.
+
+## People who'll vouch
+- TODO
 
 ## Changelog
-- v1 YYYY-MM-DD: created, empty.
+- v1: created, empty.
+- v2 2026-11-05: filled from the GTM Enablement resume, the ElevenLabs scorecards and copy rules.

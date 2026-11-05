@@ -1,43 +1,35 @@
 ---
 name: intake
 description: >
-  The "drop it here after an interview" entry point for my job search. Use whenever I paste an
-  interview transcript or my own notes, or say "I just got off a call with [company]", "log this
-  interview", "score this", "process this". It scores the interview against scoring-rubric, updates
-  the opportunity's row in tracker.md and its notes/ file, drafts the thank-you note into drafts/,
-  and lists follow-up tasks. Never sends anything.
+  The "drop it here after an interview" entry point. Use whenever I paste a transcript or a Tactiq
+  link, or say "I just got off a call with [company]", "score this", "log this interview". Scores
+  against scoring-rubric, writes the scorecard to calls/, adds the Notion Calls row and updates the
+  Application and Contacts, drafts the thank-you, lists follow-ups. Never sends anything.
 ---
 
 # Intake
 
-Reads: `my-context`, `interview-playbook`, `scoring-rubric`, `tracker.md`, `notes/<company>-<role>.md`.
-Writes: `tracker.md`, the notes file, `drafts/`.
+Reads: `my-context`, `interview-playbook`, `scoring-rubric`, the prep file and prior scorecards in
+`calls/<Company>/`, the Notion Application row. Writes: `calls/`, Notion, `drafts/`.
 
 ## Steps
-1. **Match the opportunity.** Find the tracker row by company and role. If there's none, ask
-   whether to add one (company, role, stage, source); never invent a row from a vague mention.
-2. **Save the raw input.** Append the transcript or notes to the notes file under
-   `## YYYY-MM-DD <stage> with <names>`, verbatim.
-3. **Score.** Apply `scoring-rubric` for this stage. Every point cites a quote or note line.
-   Check which `interview-playbook` plays I ran and which I missed.
-4. **Extract facts, with sources.** Comp band, team, scope, process, timeline, interviewer
-   concerns: only what was said. Mark each `(said by <name>, YYYY-MM-DD)`. Unknowns go to
-   "To find out".
-5. **Update the tracker row.** Stage (move only if the transcript says so, e.g. "we'll set up the
-   onsite"; otherwise leave it and note "stage assessment: ..."), last contact = today, next step
-   with a date, score of last interaction, a one-line note.
-6. **Draft the thank-you** to `drafts/YYYY-MM-DD-<company>-thank-you.md`: to each interviewer by
-   name, one specific thing from the conversation, one line repairing the biggest gap if there
-   was one, my facts quoted from `my-context` by bullet id. Short.
-7. **Follow-ups.** A task for each gap or open question (e.g. "send the case study they asked
-   for", "find out the comp band"), each with a due date, added under `## Tasks` in the notes file.
+1. Match the opportunity in Notion (`notion-search` company on the Job Search page). No row →
+   ask before creating one.
+2. Score per `scoring-rubric`, in its writeup format, to
+   `calls/<Company>/<YYYY-MM-DD> <Interviewer> - <round>.md`. Check which plays from
+   `interview-playbook` I ran and which prep scripts I actually used. Compare to the prior score
+   for the same company and say what moved.
+3. Accuracy check every claim I made against `my-context`. List drifts.
+4. Interviewer's read: quotes. Their flags → a prepared answer for next round, under 45 seconds.
+5. Notion: create the Calls row (fetch the Calls collection for the schema first; relation to the
+   Application; score, grade, date, interviewer, path). Update the Application: Notes (append a
+   dated line), Next step + date, Stage only if the transcript says so. Update the Contact:
+   Last touch, Status, anything learned (pronouns only if stated).
+6. Thank-you draft at the bottom of the writeup and in `drafts/YYYY-MM-DD-<company>-thank-you.md`:
+   one specific thing from the call, one line repairing the biggest gap, nothing new claimed.
+7. Follow-ups with dates under Next steps in the writeup.
 
-## Recap (what you show me)
-- SCORE: total, grade, biggest fix.
-- TRACKER: what changed in the row.
-- DRAFT: path to the thank-you, and the text.
-- TASKS: the list.
-- TO FIND OUT: unknowns.
-
-Nothing is sent. Ask before changing `my-context`, even if I said something new about myself in
-the interview: propose the edit instead.
+## Recap in chat
+SCORE (total, grade, biggest fix, delta vs last call) · what changed in Notion · draft path ·
+tasks · to find out. If I said something new about myself, propose the my-context edit; don't
+apply it.

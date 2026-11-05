@@ -1,48 +1,70 @@
 ---
 name: interview-playbook
 description: >
-  How I interview: my answer structure for behavioral and technical questions, the plays I run in
-  each stage, and how I handle objections ("why are you leaving", "salary expectations", "why the
-  gap", "you're overqualified"). Read by prep (to build the battle plan) and intake (to check
-  whether I ran the plays). Invoke it to see the playbook or when I say "add a play" / "change how
-  I answer X". My facts come from my-context; this file only says how to use them.
+  How I interview: answer structure, plays per stage, rehearsed scripts, objection handling, the
+  questions I ask, and the coaching themes my scorecards keep surfacing. Read by prep (to build the
+  plan) and intake (to check whether I ran the plays). Invoke to see it or when I say "add a play"
+  / "change how I answer X". My facts come from my-context; this file only says how to use them.
 ---
 
-# Interview playbook (v1)
-
-How I run an interview. Facts about me are in `my-context`; cite bullets by id (e.g. [B2]), never
-restate them.
+# Interview playbook (v2, 2026-11-05)
 
 ## Answer structure
-- Behavioral: situation in one sentence, what I did (the most time), the result with a number
-  from my-context, what I'd do differently. Under two minutes.
-- Technical: restate the problem, say my approach before diving in, think out loud, check edge
-  cases, say what I'd improve with more time.
-- Always end an answer by connecting it to their role.
+- Situation in one sentence, what I did, the number (from my-context), how it maps to their role.
+  Under 45 seconds. Stop. No "but yeah", no "hopefully that answers it".
+- Technical: restate, approach first, think out loud, edge cases, what I'd improve.
+- "What's the one thing you'd do every day?" gets ONE sentence, not a list.
 
 ## Plays by stage
-- Screen: get the real scope, team, level and comp band; confirm the process and timeline.
-- Hiring manager: find their top problem in the first 10 minutes; tie two of my stories to it.
-- Technical / case: show how I think; ask clarifying questions first.
-- Onsite / panel: one story per interviewer that fits what they care about; same core story
-  everywhere, different angle.
-- Final: close: "Is there anything that would stop you from moving forward with me?" Name the
-  next step and date.
+- Screen: real scope, team, level, comp band, process and timeline. Don't raise other roles.
+- Hiring manager: find their top problem in the first question; tie two stories to it; bring
+  the thing I said I'd build.
+- Technical / case: clarify first, show how I think.
+- Panel: one story per interviewer, same core story, different angle.
+- Final: "Is there anything that would stop you from moving forward with me?" Name the next
+  step and the date.
+
+## Rehearsed scripts (keep current; prep copies these in)
+- Tell me about yourself (45s): first GTM hire at Kartel → ran the motion solo → built the
+  enablement system because nobody enabled me → Disney TPM shipping ad insertion → "both sides:
+  translating what engineers built into what sellers say".
+- Why I'm looking: the one sentence in my-context. Then stop.
+- Formal-enablement gap: "I haven't had the title. I've run the function for a year." Then
+  Kartel Academy, canonical repo, objection library, call scoring, "another team is cloning it".
+- Credibility with senior sellers: "I won't out-sell a ten-year AE and won't pretend to. I'll know
+  the product best." Then procurement/legal/security rooms with no sales team behind me.
+- Developer / API motion: the CTO buys latency, cost and control. Know the model lineup, latency,
+  pricing per unit, and the eval the CTO will run anyway.
 
 ## Objection handling
-- Why are you leaving: TODO (my words, pointing to "Why I'm looking" in my-context)
-- Salary expectations: TODO (default: ask for their band first; if pressed, give the target
-  from my-context as a range)
-- Why the gap: see "Gaps" in my-context.
-- You're overqualified / underqualified: TODO
-- Why this company: built in prep from the job post and my notes, never generic.
+- Why are you leaving: my-context "Why I'm looking". Never fundraising or payroll.
+- Salary: ask for the band first. If pressed, target range from my-context (TODO until set).
+- No formal X experience: "not the title; here is the program I built" and map it to their words.
+- "You'd get bored in pure sales": don't argue, don't shop. "This is the role I want."
+- Why this company: built in prep from the posting and my notes, never generic. Use the product
+  before the call so I can say I did.
 
-## Questions I always ask
-- What does success look like in the first 90 days?
-- What's the hardest part of this role that the job post doesn't say?
-- TODO: my own
+## Questions I ask
+- What did the last launch / quarter actually look like from your seat? (finds the top problem)
+- What's the first thing this role owns end to end?
+- How do you define success at 90 days, in a number?
+- Hardest part of the role the posting doesn't say?
+- Which people should I win over in the first month?
+- What's the rest of the process?
 
-## Things I don't do
+## Things I don't do (each one has cost me points)
+- Shop for a different role in front of the person hiring for this one. PMM goes to Sam's org
+  separately, never inside an enablement process.
+- Overshare Kartel's state.
+- Ramble past 45 seconds.
+- Self-undercut for a laugh ("taking out their trash", "25 pounds", "Loki stole it").
+- Name someone as a reference without checking they still work there.
+- Give a number before I know the band.
 - Badmouth a past employer.
-- Give a number before I know their band, unless I choose to.
-- TODO
+
+## Recurring coaching themes (from scorecards; prep must address each)
+1. Mixed builder-vs-seller signal. Pick one per process and hold it.
+2. Oversharing fundraising / payroll. One sentence.
+3. Answer length. 45 seconds.
+4. No developer/API answer prepared (ElevenLabs, 2026-10-29). Now scripted.
+5. Numbers that drift between calls. Use the canonical lines in my-context.

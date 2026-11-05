@@ -1,36 +1,39 @@
 ---
 name: prep
 description: >
-  Interview battle plan for my job search. Use for "prep me for [company]", "I have an interview
-  with [names] at [company] for [role]", "build a plan for my onsite". Given a company, a role and
-  the interviewers' names, it builds: the win condition for the stage, likely questions with the
-  story to answer each, landmines and how to defuse them, what to find out, and what NOT to do.
-  Reads my-context, interview-playbook, scoring-rubric and the opportunity's notes; never invents
-  facts about the company or the people.
+  Interview battle plan. Use for "prep me for [company]", "I have an interview with [name]", "next
+  round at [company]", "build a plan for my onsite". Finds the round in Gmail/Calendar and Notion,
+  reads the prior scorecards for that company, researches the role and product from citable
+  sources, and writes a plan to calls/. Reads my-context, interview-playbook, scoring-rubric.
 ---
 
 # Prep
 
-Reads: `my-context`, `interview-playbook`, `scoring-rubric`, `tracker.md`,
-`notes/<company>-<role>.md` (the job post, past rounds).
+## Find the round (do this first, in parallel)
+- Gmail: search the company name since the last writeup; read the invite/confirmation for the
+  exact time, interviewer full name, title, link, format, recording notice. Check authuser.
+- Notion: `notion-search` company on the Job Search page → fetch the Application row (Next step,
+  Notes), the Contacts rows (hiring manager), prior Calls rows.
+- `calls/<Company>/`: read every prior scorecard. Their flags and "next steps before the next
+  call" are the spine of this plan.
+- Posting: Ashby API first (`docs/notion.md`), then the careers page, then a mirror. Quote lines.
+- Product: official changelog, pricing page, launch posts. Numbers verbatim with the source.
+- Interviewer: only public professional info (LinkedIn title, location, talks). Pronouns
+  they/them unless confirmed.
 
-## Inputs
-Company, role, stage, interviewer names (and titles if I have them). If the job post isn't in the
-notes file, ask me to paste it before building the plan. Research the company only from sources
-I give or that you can cite with a link; label anything else "unverified".
+## Output: `calls/<Company>/<YYYY-MM-DD> <Interviewer> - <round> prep.md`
+1. When / where / who / role / prior calls, and anything I promised in writing (emails).
+2. Win condition for the round (one outcome) and the hard bar in the interviewer's own words.
+3. Minute-by-minute plan for the slot.
+4. Scripts, each under 45 seconds, written out: tell me about yourself, why them, each flag from
+   the last scorecard, the exit story, the one-thing answer.
+5. The build / homework if the role implies one: a 90-second verbal version plus one shareable
+   page.
+6. Product and company facts to have cold, with sources and dates checked.
+7. Discovery questions (pick four, first one early). 8. Close line.
+9. Landmines from interview-playbook "Things I don't do", each tied to where it cost points.
+10. Accuracy guardrails from my-context. 11. Logistics checklist until the call.
 
-## Output
-1. **Setup and win condition.** The stage, what this round is for (from `scoring-rubric`), what a
-   win looks like by the end of it.
-2. **Per interviewer.** What they likely care about given their role (say it's an inference), the
-   question they'll probably push on, and the story from `my-context` (by bullet id) that answers it.
-3. **Likely questions.** Eight to twelve, each mapped to a story or a playbook answer. Tied to
-   lines from the job post, quoted.
-4. **Landmines.** Gaps between the job post and my context (missing skill, level, location, comp),
-   past-round concerns from my notes, and how to defuse each.
-5. **What to find out.** The unknowns from the tracker and notes, as questions to ask.
-6. **What NOT to do.** From the playbook's "Things I don't do" plus anything specific here.
-7. **Prep to-do.** What to read, rehearse or bring.
-
-Write the plan to `notes/<company>-<role>.md` under `## YYYY-MM-DD prep: <stage>`, and show it.
-Every company fact cites the job post, my notes or a link. If you don't know, say so.
+Then update Notion: the Contact row (full name, LinkedIn, Status = Meeting set, Next touch) and
+the Application "Next step" with the prep path. Show me the file path and the three things to
+rehearse. If the interview is within a few hours, keep the chat summary to those three things.
