@@ -41,4 +41,5 @@ pre-Notion list kept for history only.
    Confirmed: Tanner Skenderian (ElevenLabs Talent) is she/her.
 5. Plain text, my words, no emojis, dates as YYYY-MM-DD, answers short.
 6. Check which Gmail account a connector is signed into before drafting (see `docs/notion.md`).
-7. This repo is private and local. Never push it to the public website repo or any public remote.
+7. This repo is private. Its only remote is the private GitHub repo emmetkr/GTM-Recruiting. Never
+   push it to the public website repo or any public remote.
