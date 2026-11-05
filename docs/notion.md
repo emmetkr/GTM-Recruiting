@@ -47,3 +47,12 @@ says whether a posting is really open; web search is often stale.
 Job search runs on e@emmetreilly.com. Before any Gmail draft, check the viewUrl's `authuser`:
 the claude.ai Gmail connector has flipped back to emmet@kartel.ai before. Never put job-search
 email in the Kartel inbox.
+
+## Enrichment: Clay CLI (personal workspace "emmetreilly", id 1456754)
+Set up 2026-11-05. Signed in via `clay login --device`; session in `~/.config/clay/config.json`.
+`CLAY_API_KEY` in `.env` is a scoped key that only allows searches; run enrichment with the OAuth
+session (`env -u CLAY_API_KEY npx -y @clay-run/cli ...`). Never use the Kartel Clay webhook for
+job-search contacts; it writes into Kartel's HubSpot.
+- Find a person: `clay searches query-mode create --query 'select from people where full_name contains "X" and experiences.any(is_current = true and company_name contains "Co")'` then `clay searches query-mode run <searchId>`.
+- Work email: `clay routines runs start function:t_0tnqqjc52aCaY6PFz8S --input '{"items":[{"id":"x","inputs":{"Full Name":"...","Company Name":"...","Company Domain":"...","LinkedIn URL":"..."}}]}'` then `clay routines runs get <runId>`. 11-step waterfall with validation.
+- First use: John Santorum → john@elevenlabs.io (2026-11-05).

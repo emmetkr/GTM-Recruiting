@@ -1,1 +1,9 @@
-{ "files.exclude": { "**/.DS_Store": true }, "[markdown]": { "editor.wordWrap": "on" } }
+{
+    "files.exclude": {
+        "**/.DS_Store": true
+    },
+    "[markdown]": {
+        "editor.wordWrap": "on"
+    },
+    "python.terminal.useEnvFile": true
+}

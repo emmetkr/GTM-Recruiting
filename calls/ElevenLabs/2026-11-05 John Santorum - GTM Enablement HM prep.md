@@ -76,13 +76,39 @@ Never: fundraising, payroll, "product didn't exist," "future is unclear."
 - **T-0 (GA):** Demo script, 3 minutes, built around one customer story per segment. Record the best AE running it. Push to the repo as the canonical version.
 - **T+14:** Certification: the seller runs the demo and handles three objections against a practice agent. Scored. Metric: % of sellers certified within 14 days of GA.
 
-**The practice agent.** An ElevenAgents agent that plays a skeptical CTO evaluating v4 for a contact-center deployment. It asks about latency under load, pricing at 50M characters a month, and why not OpenAI Realtime. It scores the rep on the rubric and writes the coaching note. Hackathon over workshop, built on your product. Same pattern as my site and the call-scorer I run at Kartel.
+**The practice agent (say it like this).** "Instead of a workshop, I'd build a practice buyer on ElevenAgents. It's an agent prompted to play a skeptical CTO at a contact-center company evaluating v4. The seller pitches it, and it pushes back the way a real CTO does: what happens to your latency at 500 concurrent calls, what do I pay at 50 million characters a month, why not just use OpenAI Realtime. When the call ends, the transcript gets scored against the certification rubric and the seller gets a coaching note. That gives me the metric for free: who's certified, and which objection the whole team fumbles. I've built both halves already. My website runs an ElevenAgents agent with a custom persona, and at Kartel every sales call goes through a scorer that writes the coaching note. This is those two put together, on your product."
+
 
 **The per-account brief tool.** Account plus release in, tailored brief out: which of the new capabilities matter to this customer, the right proof point, the pricing scenario at their volume. That's Tanner's "tools that let them create the assets for a given customer." It's the Kartel sales engine pointed at launches instead of deals.
 
 **Metrics I'd own (straight from the JD):** % certified within two weeks of GA, demo/pitch quality score, win rate vs named competitors.
 
 ---
+
+## Enablement functions I ran at Kartel, mapped to this job
+
+| Kartel | ElevenLabs version |
+|---|---|
+| Canonical sales repo (one source of truth, no deviation) | Per-release brief: what changed, benchmarks, pricing vs last model, what to say when it fails. PMM deck becomes this within 48 hours |
+| Objection library from ~350 enterprise calls | CTO objection map per launch: latency, cost at scale, concurrency, LLM choice, data |
+| Call scoring against the playbook, coaching note per call | Certification: demo plus three objections against the practice agent, scored. % certified within 14 days of GA |
+| Pre-call prep agent (account in, plan out) | Per-account brief tool: account plus release in, tailored pitch and pricing scenario out |
+| Kartel Academy, Newell onboarding (95% fewer fixes) | AE onboarding onto the product; the "learn" half of learn, practice, iterate |
+| Demo videos, case studies for the Sept launch (~$1M inbound) | 3-minute demo script per release, best AE recorded as canonical |
+
+Does not transfer, don't claim it: enabling senior AEs, a developer-first buyer, weekly release cadence. Those are what I'd be learning.
+The thread: the engine turns raw calls into playbook. A launch is the same loop pointed at a release instead of a deal.
+
+## Systems I built and the metric each one moved (resume numbers only; cite by bullet)
+
+| System | What it does | Metric (verbatim from resume) | When to use |
+|---|---|---|---|
+| Sales engine [B1] | Multi-agent system with the CTO on HubSpot, Clay, lemlist, Tactiq, Claude Code. Creates and enriches leads, preps reps, scores every call against the playbook, updates deals, drafts follow-ups, briefs leadership weekly. | Sales ops from 25 hours a week to minutes, 99% CRM accuracy | The enablement proof. Lead with it on the formal-enablement-gap question. |
+| Launch [B2] | Website, demo videos, onboarding, case studies, paid, email, LinkedIn for the Sept 2026 launch. | ~$1M inbound pipeline incl. Omnicom, Publicis, FanDuel | "What have you launched?" Say the pipeline line once, canonical form. |
+| Newell workflow [B3] | Custom engineering workflow that closed a product-accuracy gap in the six-month pilot; trained the Outdoor division; weekly exec syncs. | 95% fewer fixes; opened Marmot and Newell Canada upsells | Launch-to-field in miniature: find the break, build the fix with eng, train the field. |
+| Disney+ Basic [B5] | Engineering delivery for the ad tier, 100+ external ad partners; shipped the ad-insertion tech (Dec 2022). | No percentage. Don't invent one. | Scale and "translating what engineers built." |
+
+Say it as: system in one sentence, the number, how it maps to this job. If John probes the 99%, have the one-line "what I compared, over what period" ready or drop the 99% and keep 25 hours to minutes. No dollar figures on live deals; the call is recorded.
 
 ## Product facts to have cold (official sources, checked 2026-11-05)
 
