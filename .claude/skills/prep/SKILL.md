@@ -20,6 +20,12 @@ description: >
 - Product: official changelog, pricing page, launch posts. Numbers verbatim with the source.
 - Interviewer: only public professional info (LinkedIn title, location, talks). Pronouns
   they/them unless confirmed.
+- Signal beyond the company's own pages: the `agent-reach` CLI (public access, no logins).
+  `agent-reach reddit search "<Company> <role> interview" --backend public-web` for
+  interview reports and culture; `agent-reach youtube search "<interviewer full name>"` for
+  talks and podcasts (then `agent-reach read <url>` for the transcript); `agent-reach twitter
+  search` for recent posts. Treat Reddit and X as anecdote: label them so in the plan, never
+  as fact about the company. Cite every item with its URL and date.
 
 ## Output: `calls/<Company>/<YYYY-MM-DD> <Interviewer> - <round> prep.md`
 1. When / where / who / role / prior calls, and anything I promised in writing (emails).

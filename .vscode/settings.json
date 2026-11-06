@@ -5,5 +5,8 @@
     "[markdown]": {
         "editor.wordWrap": "on"
     },
-    "python.terminal.useEnvFile": true
+    "python.terminal.useEnvFile": true,
+    "claudeCode.environmentVariables": [
+        { "name": "CLAUDE_CONFIG_DIR", "value": "/Users/emmetreilly/.claude-personal" }
+    ]
 }

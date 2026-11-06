@@ -3,6 +3,9 @@
   "settings": {
     "files.exclude": { "**/.DS_Store": true, "**/.git": true },
     "[markdown]": { "editor.wordWrap": "on" },
-    "explorer.sortOrder": "type"
+    "explorer.sortOrder": "type",
+    "claudeCode.environmentVariables": [
+      { "name": "CLAUDE_CONFIG_DIR", "value": "/Users/emmetreilly/.claude-personal" }
+    ]
   }
 }
