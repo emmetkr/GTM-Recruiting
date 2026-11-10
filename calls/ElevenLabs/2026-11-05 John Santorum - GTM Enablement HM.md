@@ -135,3 +135,27 @@
 > - The HyperFrames demo videos on my site, the ones you were looking at: https://emmetreilly.com/
 >
 > Emmet
+
+---
+
+## Outcome: rejected, 2026-11-10
+
+Ashby email from Tanner, 2026-11-10, Bence (bence@elevenlabs.io, leads talent acquisition for the
+growth team) cc'd. Her words:
+
+> "Your technical expertise and ability to build scalable systems stood out, particularly your work
+> creating AI-driven sales engines and enablement materials. Ultimately, the role requires deeper
+> experience in formalized enterprise sales enablement and tracking adoption metrics, which were
+> less emphasized in your background."
+
+> "Product Marketing could be a strong match... while there are no open roles on that team right
+> now, I'd like to introduce you to Bence."
+
+Read: the reason is Tanner's 2026-10-29 screen flag, unchanged after the HM round. John's stated
+hesitations (team size, seller preference) are not the reason she gave. Adoption metrics never came
+up in my answers; John said KPIs for product enablement weren't defined yet. Logged as coaching
+theme 6 in interview-playbook.
+
+Next: reply to Tanner with Bence cc'd, draft in
+`drafts/2026-11-10 ElevenLabs reply to Tanner - rejection and Bence intro.md`. The 2026-11-12 nudge
+is cancelled.

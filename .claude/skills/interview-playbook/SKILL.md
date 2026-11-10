@@ -68,3 +68,9 @@ description: >
 3. Answer length. 45 seconds.
 4. No developer/API answer prepared (ElevenLabs, 2026-10-29). Now scripted.
 5. Numbers that drift between calls. Use the canonical lines in my-context.
+6. The formal-enablement gap is the reason, not only a flag (ElevenLabs, rejected 2026-11-10).
+   Tanner raised it at the screen, I reframed it at the HM, and it was still the stated reason:
+   "deeper experience in formalized enterprise sales enablement and tracking adoption metrics."
+   The reframe alone doesn't clear it. For enablement roles, bring an adoption-metrics answer:
+   how I measure whether sellers use what shipped (e.g. the new capability shows up in deal
+   notes within 30 days), not only what I built.

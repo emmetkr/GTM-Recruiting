@@ -29,6 +29,8 @@ pre-Notion list kept for history only.
 - `prep`: company + round + interviewer in; a battle plan out, saved to `calls/`.
 - `intake`: transcript in; scorecard to `calls/`, Notion Calls row + Application update, thank-you
   draft to `drafts/`, follow-ups.
+- `apply`: a Shortlisted lead in; tailored resume + cover letter to `companies/`, the form filled in
+  Chrome up to Submit (I click it), Application row, hiring-manager note drafted in Gmail.
 - `pipeline-review`: every open Application: healthy, nudge, stalled, dead, with the nudge drafted.
 - `weekly-update`: the Friday digest across every live Application.
 

@@ -7,7 +7,7 @@ description: >
   when I say "update my context" / "my comp floor is now..." / "add this bullet".
 ---
 
-# My context (v2, 2026-11-05)
+# My context (v3, 2026-11-10)
 
 Only what I have said or what is on my resume. `TODO` where I haven't said; ask when a workflow
 needs it. Change facts here only; bump the version; add a changelog line.
@@ -23,6 +23,21 @@ needs it. Change facts here only; bump the version; add a changelog line.
 
 ## Non-negotiables
 - TODO
+
+## Application form answers (the `apply` workflow fills forms from this; nothing else)
+- Legal name: Emmet Reilly. Email: e@emmetreilly.com. Phone: 213-222-3707.
+- Current location: Los Angeles, CA. Site: https://emmetreilly.com
+- Work authorization: US citizen, authorized to work in the US. Sponsorship: no, now or later.
+- Start date: ASAP. On a date field, use two weeks after the application date.
+- In-office: yes to any US office 3 days a week. Looking mainly in LA and SF. Fully onsite
+  (5 days) is fine in LA or SF; elsewhere only if hybrid 3 days.
+- LinkedIn: https://www.linkedin.com/in/emmetreilly/
+- Salary expectation: ask for their band. Text field: "Open; happy to discuss once I know the
+  range for the level." Leave optional number fields blank. If a number is required, ask me.
+- EEO / self-ID (voluntary): Male; White (Not Hispanic or Latino); not a protected veteran;
+  no disability.
+- How did you hear about us: the company's careers page, unless a referral or recruiter applies.
+- Never auto-accept: arbitration agreements, certifications, attestations. I check those myself.
 
 ## My story
 - One line: First GTM hire at Kartel AI. Built the pipeline, the CRM and the sales engine, and
@@ -84,3 +99,5 @@ Disney Streaming, Technical Project Manager, Jun 2021 – Oct 2025.
 ## Changelog
 - v1: created, empty.
 - v2 2026-11-05: filled from the GTM Enablement resume, the ElevenLabs scorecards and copy rules.
+- v3 2026-11-10: application form answers (authorization, start date, in-office, LinkedIn,
+  salary approach, EEO), from Emmet in chat.
