@@ -24,6 +24,15 @@ needs it. Change facts here only; bump the version; add a changelog line.
 ## Non-negotiables
 - TODO
 
+## How I write (from ~60 of my sent emails, 2025-07 to 2026-11; scan 2026-11-10)
+- Open: "Hi <Name>," (most), "Hi <Name>!" when warm, "Hey <Name>" with people I know.
+- Close: "Best," then "Emmet". Never "Thanks,", "Regards" or "Cheers".
+- Warm and short. Words I use: "Appreciate", "Looking forward", "excited". About one "!" per
+  email; none reads cold. No emojis.
+- Dates to people read "Thursday, October 30th", never YYYY-MM-DD (that is for notes only).
+- Dashes are spaced hyphens " - ", not em dashes.
+- 2026 emails are shorter and more direct than 2025. Follow 2026.
+
 ## Application form answers (the `apply` workflow fills forms from this; nothing else)
 - Legal name: Emmet Reilly. Email: e@emmetreilly.com. Phone: 213-222-3707.
 - Current location: Los Angeles, CA. Site: https://emmetreilly.com

@@ -34,6 +34,14 @@ pre-Notion list kept for history only.
 - `pipeline-review`: every open Application: healthy, nudge, stalled, dead, with the nudge drafted.
 - `weekly-update`: the Friday digest across every live Application.
 
+## Keeping Notion and GitHub in sync
+- Notion: any turn that changes the state of an application (new files in `companies/`, a call
+  file, a draft reply, a status email read) updates the matching Applications / Job Leads / Calls /
+  Contacts row in that same turn. Don't leave it for the Inbox Tracker routine. Stage rules in
+  `docs/notion.md` still apply (no "Applied" without a real submission).
+- GitHub: `.claude/hooks/autosync.sh` runs as a Stop hook after every turn. It commits and pushes
+  to the private origin only, and skips anything that looks like a secret file.
+
 ## Non-negotiables
 1. Never fabricate a fact about a company, a role or a person. Cite the posting, an email, a
    transcript, a Notion row or a link. Otherwise say "unknown" and add it to "to find out".
