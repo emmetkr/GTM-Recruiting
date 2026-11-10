@@ -7,7 +7,7 @@ description: >
   when I say "update my context" / "my comp floor is now..." / "add this bullet".
 ---
 
-# My context (v3, 2026-11-10)
+# My context (v4, 2026-11-10)
 
 Only what I have said or what is on my resume. `TODO` where I haven't said; ask when a workflow
 needs it. Change facts here only; bump the version; add a changelog line.
@@ -92,6 +92,12 @@ Disney Streaming, Technical Project Manager, Jun 2021 – Oct 2025.
 - Kartel Academy, canonical sales repo, objection library, call scoring: the enablement proof.
 
 ## Claims to keep tight (recruiters probe these)
+- Kartel title: "Head of GTM" on resumes, forms and in interviews. Never "Director of GTM".
+  The signed offer letter (2026-06-24) says Director of Customer Success, effective
+  2026-03-01, contractor since 2025-10-01. If a form or background check asks for the
+  official title, ask me first.
+- One line is "First GTM hire at Kartel AI". Not "first non-founder (revenue) hire".
+- Disney title: "Technical Project Manager", Jun 2021 – Oct 2025 (about four years, not five).
 - Disney: TPM embedded in Media Orchestration; first program management hire on BAMTech's media
   engineering team. Not "roadmap owner", not "first PM after Disney+ launched".
 - Newell: customer success manager across the account; workflow built with engineering.
@@ -110,3 +116,5 @@ Disney Streaming, Technical Project Manager, Jun 2021 – Oct 2025.
 - v2 2026-11-05: filled from the GTM Enablement resume, the ElevenLabs scorecards and copy rules.
 - v3 2026-11-10: application form answers (authorization, start date, in-office, LinkedIn,
   salary approach, EEO), from Emmet in chat.
+- v4 2026-11-10: "How I write" from the email scan; Kartel title, one-line pitch and Disney
+  title locked after the document scan found drift.
