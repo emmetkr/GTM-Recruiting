@@ -2,7 +2,7 @@
 
 **Date:** 2026-11-30, 2:57 PM PT · about 20 min of talk time (booked for 15; Tactiq logged 44)
 **Who:** Adam Smith. "One of the managers" in OpenAI's Strategic Startups organization, and the hiring manager for this role. At OpenAI "five or six months." Before that AWS for nine years, where Adam built the games organization. Exact title not stated. Pronouns not stated.
-**Role:** Account Director, Strategic Startups. On Adam's team.
+**Role:** Account Director, Startups Expansion (posting title; Adam said "strategic startups organization"). On Adam's team.
 **How it started:** my cold LinkedIn DM after Adam's hiring post. Adam picked my message and resume out of the replies.
 **Prep used:** none on file.
 **Transcript:** https://app.tactiq.io/api/2/u/m/r/3yLN5MWwepi19esHuPQJ?o=txt
@@ -116,8 +116,8 @@
 - **How they work:** sellers get an "AIE," a technical counterpart, but "no help's coming"; the seller carries the number. "There's not a playbook that's written yet."
 - **Culture:** a run club with YC. Adam called the team scrappy.
 - **Adam:** AWS for nine years, built the games organization, "launched Fortnite and Fallout," ran a team of about 35 supporting Epic and other studios. Left because the job had become "operate the playbook rather than go build the playbook." Adam's hiring post "went a little viral."
-- **Posting:** not on file. OpenAI's Ashby board on 2026-11-30 lists no role titled "Strategic Startups." The closest San Francisco listings are "Account Director, Startups | New Business" ($324K – $360K, equity, commission) and "Account Director, Startups Expansion" ($405K, equity, commission). Which one Adam posted is unknown.
-- **To find out:** the posting I read (save the link). Whether I have applied. Location and level. What the ecosystem and core roles are and who hires for them. The process after Adam's message. Adam's exact title and pronouns. Whether this is a quota role, since my-context says pure quota-carrying AE is not the target.
+- **Posting:** Account Director, Startups Expansion (confirmed by me, 2026-11-30): https://jobs.ashbyhq.com/openai/72c497c3-0350-42d6-b538-abd9e9af9041. San Francisco or New York, hybrid 3 days a week. Listed pay: $405K salary, equity, commission. It asks for "8+ years selling platform-as-a-service, cloud, or other API products" and says "Own a consumption revenue target" and "Manage consumption revenue forecasts." Adam called the org "strategic startups" on the call.
+- **To find out:** Whether I have applied. Level. What the ecosystem and core roles are and who hires for them. The process after Adam's message. Adam's exact title and pronouns. Whether this is a quota role, since my-context says pure quota-carrying AE is not the target.
 
 ## Next steps
 
