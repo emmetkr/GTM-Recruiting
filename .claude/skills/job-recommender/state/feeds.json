@@ -1,0 +1,53 @@
+{
+ "job_feeds": [
+  {
+   "name": "We Work Remotely: sales and marketing",
+   "url": "https://weworkremotely.com/categories/remote-sales-and-marketing-jobs.rss",
+   "title_style": "Company: Role",
+   "place": "Remote"
+  }
+ ],
+ "newsletters": [
+  {
+   "name": "Next Play",
+   "url": "https://nextplayso.substack.com/feed",
+   "why": "lists startups that are hiring; links are harvested onto the radar"
+  },
+  {
+   "name": "MKT1",
+   "url": "https://newsletter.mkt1.co/feed",
+   "why": "B2B marketing; monthly roundups"
+  },
+  {
+   "name": "Lenny's Newsletter",
+   "url": "https://www.lennysnewsletter.com/feed",
+   "why": "product and growth; occasional hiring and job-market posts"
+  },
+  {
+   "name": "Product Marketing Alliance",
+   "url": "https://www.productmarketingalliance.com/rss/",
+   "why": "product marketing; names people and teams"
+  },
+  {
+   "name": "Ali Rohde Jobs",
+   "url": "https://alirohdejobs.substack.com/feed",
+   "why": "weekly list of startup roles; sent by a friend 2026-11-14, also arrives by email"
+  }
+ ],
+ "launches": [
+  {
+   "name": "Product Hunt",
+   "url": "https://www.producthunt.com/feed",
+   "why": "a launch marks a team that just shipped and will need marketing"
+  }
+ ],
+ "launch_keywords": "ai|agent|video|voice|audio|music|creative|creator|marketing|sales|gtm|brand|content|studio|ads?\\b",
+ "untested_or_failed": [
+  "Growth Unhinged feed",
+  "GTMnow feed",
+  "Exit Five feed (1 item)",
+  "Reddit (public access reported closing; not confirmed)",
+  "email-only newsletters (need inbox access)",
+  "Lenny's job board and Wellfound (no feed)"
+ ]
+}

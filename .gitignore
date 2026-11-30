@@ -3,3 +3,7 @@
 *.pages
 ~$*
 .playwright-mcp/
+# job-recommender: raw API results, the people file and LinkedIn export copies stay local
+.claude/skills/job-recommender/data/
+__pycache__/
+.venv/

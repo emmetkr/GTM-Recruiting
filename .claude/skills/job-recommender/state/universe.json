@@ -1,0 +1,2858 @@
+[
+ {
+  "company": "8VC",
+  "ats": "ashby",
+  "slug": "8vc",
+  "hc": 240,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Agave",
+  "ats": "ashby",
+  "slug": "agave",
+  "hc": 89,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "AgentMail",
+  "ats": "ashby",
+  "slug": "AgentMail",
+  "hc": 10,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Arceus",
+  "ats": "ashby",
+  "slug": "arceus",
+  "hc": 13,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Argon AI",
+  "ats": "ashby",
+  "slug": "argon-ai",
+  "hc": 10,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "artisan",
+  "ats": "ashby",
+  "slug": "artisan",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "attio",
+  "ats": "ashby",
+  "slug": "attio",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "baseten",
+  "ats": "ashby",
+  "slug": "baseten",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Basic Capital",
+  "ats": "ashby",
+  "slug": "basiccapital",
+  "hc": 43,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "black-forest-labs",
+  "ats": "ashby",
+  "slug": "black-forest-labs",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "bland",
+  "ats": "ashby",
+  "slug": "bland",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Bunkerhill Health",
+  "ats": "ashby",
+  "slug": "bunkerhillhealth",
+  "hc": 33,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Cardless",
+  "ats": "ashby",
+  "slug": "cardless",
+  "hc": 84,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "cartesia",
+  "ats": "ashby",
+  "slug": "cartesia",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "character",
+  "ats": "ashby",
+  "slug": "character",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Circleback",
+  "ats": "ashby",
+  "slug": "circleback",
+  "hc": 16,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Ciridae",
+  "ats": "ashby",
+  "slug": "ciridae",
+  "hc": 19,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "claylabs",
+  "ats": "ashby",
+  "slug": "claylabs",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Clipbook",
+  "ats": "ashby",
+  "slug": "Clipbook",
+  "hc": 48,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Compound Planning, Inc.",
+  "ats": "ashby",
+  "slug": "compound",
+  "hc": 137,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Concourse",
+  "ats": "ashby",
+  "slug": "concoursetech",
+  "hc": 15,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Cooper AI",
+  "ats": "ashby",
+  "slug": "cooper-ai",
+  "hc": 279,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Corridor",
+  "ats": "ashby",
+  "slug": "corridor-advisors",
+  "hc": 42,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Corti",
+  "ats": "ashby",
+  "slug": "corti",
+  "hc": 135,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "creatify",
+  "ats": "ashby",
+  "slug": "creatify",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "David AI",
+  "ats": "ashby",
+  "slug": "david-ai",
+  "hc": 134,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "decagon",
+  "ats": "ashby",
+  "slug": "decagon",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Deepgram",
+  "ats": "ashby",
+  "slug": "Deepgram",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "DepthFirst",
+  "ats": "ashby",
+  "slug": "depthfirst",
+  "hc": 65,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Distill",
+  "ats": "ashby",
+  "slug": "distill",
+  "hc": 18,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "DualEntry",
+  "ats": "ashby",
+  "slug": "dualentry",
+  "hc": 75,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Dust",
+  "ats": "ashby",
+  "slug": "dust",
+  "hc": 177,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "E2B",
+  "ats": "ashby",
+  "slug": "e2b",
+  "hc": 45,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "elevenlabs",
+  "ats": "ashby",
+  "slug": "elevenlabs",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Emora Health",
+  "ats": "ashby",
+  "slug": "emora-health",
+  "hc": 109,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Extend",
+  "ats": "ashby",
+  "slug": "extend",
+  "hc": 29,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "fal-ai",
+  "ats": "ashby",
+  "slug": "fal-ai",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Fireworks",
+  "ats": "ashby",
+  "slug": "fireworks",
+  "hc": 299,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Fizz",
+  "ats": "ashby",
+  "slug": "fizz",
+  "hc": 137,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "FlowGen Labs",
+  "ats": "ashby",
+  "slug": "FlowGen Labs",
+  "hc": 13,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Foresight Data",
+  "ats": "ashby",
+  "slug": "Foresight",
+  "hc": 27,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Formance",
+  "ats": "ashby",
+  "slug": "Formance",
+  "hc": 54,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Forus",
+  "ats": "ashby",
+  "slug": "forus",
+  "hc": 233,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Freed",
+  "ats": "ashby",
+  "slug": "freed",
+  "hc": 141,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "gamma",
+  "ats": "ashby",
+  "slug": "gamma",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "genmo",
+  "ats": "ashby",
+  "slug": "genmo",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "granola",
+  "ats": "ashby",
+  "slug": "granola",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Gumloop",
+  "ats": "ashby",
+  "slug": "Gumloop",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Hamming AI",
+  "ats": "ashby",
+  "slug": "Hamming AI",
+  "hc": 12,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Happyrobot Inc.",
+  "ats": "ashby",
+  "slug": "happyrobot.ai",
+  "hc": 260,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "harmony",
+  "ats": "ashby",
+  "slug": "harmony",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "hedra",
+  "ats": "ashby",
+  "slug": "hedra",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Hera",
+  "ats": "ashby",
+  "slug": "hellohera",
+  "hc": 40,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "higgsfieldai",
+  "ats": "ashby",
+  "slug": "higgsfieldai",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "HUD",
+  "ats": "ashby",
+  "slug": "hud",
+  "hc": 12,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Hyphenate",
+  "ats": "ashby",
+  "slug": "hyphenate",
+  "hc": 40,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "ideogram",
+  "ats": "ashby",
+  "slug": "ideogram",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "ImagineArt",
+  "ats": "ashby",
+  "slug": "imagineart",
+  "hc": 299,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Pogo Technologies, Inc.",
+  "ats": "ashby",
+  "slug": "joinpogo",
+  "hc": 276,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Kastle",
+  "ats": "ashby",
+  "slug": "Kastle",
+  "hc": 15,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "krea",
+  "ats": "ashby",
+  "slug": "krea",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "langchain",
+  "ats": "ashby",
+  "slug": "langchain",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "lemlist",
+  "ats": "ashby",
+  "slug": "lemlist",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "linear",
+  "ats": "ashby",
+  "slug": "linear",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "livekit",
+  "ats": "ashby",
+  "slug": "livekit",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "lovable",
+  "ats": "ashby",
+  "slug": "lovable",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "lumaai",
+  "ats": "ashby",
+  "slug": "lumaai",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Magic",
+  "ats": "ashby",
+  "slug": "magic",
+  "hc": 109,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "midjourney",
+  "ats": "ashby",
+  "slug": "midjourney",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "mirage",
+  "ats": "ashby",
+  "slug": "mirage",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "modal",
+  "ats": "ashby",
+  "slug": "modal",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Monk",
+  "ats": "ashby",
+  "slug": "monk",
+  "hc": 26,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "mutiny",
+  "ats": "ashby",
+  "slug": "mutiny",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "n8n",
+  "ats": "ashby",
+  "slug": "n8n",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Nango",
+  "ats": "ashby",
+  "slug": "Nango",
+  "hc": 20,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Nash",
+  "ats": "ashby",
+  "slug": "Nash",
+  "hc": 149,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "nectar-social",
+  "ats": "ashby",
+  "slug": "nectar-social",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Netic",
+  "ats": "ashby",
+  "slug": "netic",
+  "hc": 42,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Network Right",
+  "ats": "ashby",
+  "slug": "networkright",
+  "hc": 43,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Neuroscale AI",
+  "ats": "ashby",
+  "slug": "neuroscale",
+  "hc": 21,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "nooks",
+  "ats": "ashby",
+  "slug": "nooks",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "odysseyml",
+  "ats": "ashby",
+  "slug": "odysseyml",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "opusclip",
+  "ats": "ashby",
+  "slug": "opusclip",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Parameter ai",
+  "ats": "ashby",
+  "slug": "parameter",
+  "hc": 16,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Pear VC",
+  "ats": "ashby",
+  "slug": "Pear-VC",
+  "hc": 156,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "pencil",
+  "ats": "ashby",
+  "slug": "pencil",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Pensive",
+  "ats": "ashby",
+  "slug": "pensive",
+  "hc": 12,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "perplexity",
+  "ats": "ashby",
+  "slug": "perplexity",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Phonely",
+  "ats": "ashby",
+  "slug": "phonely",
+  "hc": 44,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "phonic",
+  "ats": "ashby",
+  "slug": "phonic",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "photoroom",
+  "ats": "ashby",
+  "slug": "photoroom",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "pika",
+  "ats": "ashby",
+  "slug": "pika",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Plane Software, Inc.",
+  "ats": "ashby",
+  "slug": "plane",
+  "hc": 12,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Preference Model",
+  "ats": "ashby",
+  "slug": "Preference-Model",
+  "hc": 21,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Pylon",
+  "ats": "ashby",
+  "slug": "pylon",
+  "hc": 160,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Qualitate",
+  "ats": "ashby",
+  "slug": "qualitate",
+  "hc": 33,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Raindrop",
+  "ats": "ashby",
+  "slug": "Raindrop",
+  "hc": 15,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Rainforest",
+  "ats": "ashby",
+  "slug": "rainforest-pay",
+  "hc": 99,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Reevo",
+  "ats": "ashby",
+  "slug": "reevo",
+  "hc": 75,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "reflow",
+  "ats": "ashby",
+  "slug": "reflow",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "rilla",
+  "ats": "ashby",
+  "slug": "rilla",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "rime",
+  "ats": "ashby",
+  "slug": "rime",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Rivet Industries",
+  "ats": "ashby",
+  "slug": "rivet",
+  "hc": 69,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Rowspace",
+  "ats": "ashby",
+  "slug": "rowspace",
+  "hc": 30,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Trellis AI",
+  "ats": "ashby",
+  "slug": "runtrellis",
+  "hc": 15,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "runway-ml",
+  "ats": "ashby",
+  "slug": "runway-ml",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Sainapse",
+  "ats": "ashby",
+  "slug": "sainapse",
+  "hc": 16,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Sandstone",
+  "ats": "ashby",
+  "slug": "Sandstone",
+  "hc": 44,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Sapien",
+  "ats": "ashby",
+  "slug": "sapien",
+  "hc": 42,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Sauna",
+  "ats": "ashby",
+  "slug": "sauna.ai",
+  "hc": 53,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Schemata",
+  "ats": "ashby",
+  "slug": "Schemata",
+  "hc": 15,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Sent, Inc.",
+  "ats": "ashby",
+  "slug": "sent",
+  "hc": 50,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Sequen AI",
+  "ats": "ashby",
+  "slug": "sequen-ai",
+  "hc": 22,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "sesame",
+  "ats": "ashby",
+  "slug": "sesame",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Shade.inc",
+  "ats": "ashby",
+  "slug": "shade-inc",
+  "hc": 50,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "simile",
+  "ats": "ashby",
+  "slug": "simile",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Spur",
+  "ats": "ashby",
+  "slug": "spur",
+  "hc": 80,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Stuut",
+  "ats": "ashby",
+  "slug": "stuut-ai",
+  "hc": 94,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "subject",
+  "ats": "ashby",
+  "slug": "subject",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "suno",
+  "ats": "ashby",
+  "slug": "suno",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Replay",
+  "ats": "ashby",
+  "slug": "sunset",
+  "hc": 139,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "synthesia",
+  "ats": "ashby",
+  "slug": "synthesia",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Synthpop",
+  "ats": "ashby",
+  "slug": "synthpop",
+  "hc": 49,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Tabbed",
+  "ats": "ashby",
+  "slug": "tabbed",
+  "hc": 14,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Tamarind Bio",
+  "ats": "ashby",
+  "slug": "tamarindbio",
+  "hc": 19,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "tavus",
+  "ats": "ashby",
+  "slug": "tavus",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Tetrix",
+  "ats": "ashby",
+  "slug": "tetrix",
+  "hc": 29,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Town.com, Inc.",
+  "ats": "ashby",
+  "slug": "town",
+  "hc": 37,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "twelve-labs",
+  "ats": "ashby",
+  "slug": "twelve-labs",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "TypeSafe AI",
+  "ats": "ashby",
+  "slug": "typesafe-ai",
+  "hc": 21,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "unify",
+  "ats": "ashby",
+  "slug": "unify",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "UniversalAGI",
+  "ats": "ashby",
+  "slug": "universalagi",
+  "hc": 23,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Vantage",
+  "ats": "ashby",
+  "slug": "vantage",
+  "hc": 114,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "vapi",
+  "ats": "ashby",
+  "slug": "vapi",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "viggle",
+  "ats": "ashby",
+  "slug": "viggle",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Viktor",
+  "ats": "ashby",
+  "slug": "viktor",
+  "hc": 18,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "virio",
+  "ats": "ashby",
+  "slug": "virio",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "voize",
+  "ats": "ashby",
+  "slug": "voize",
+  "hc": 169,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Volca",
+  "ats": "ashby",
+  "slug": "volca",
+  "hc": 21,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Vooma",
+  "ats": "ashby",
+  "slug": "vooma",
+  "hc": 38,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Wealth.com",
+  "ats": "ashby",
+  "slug": "wealth-com",
+  "hc": 239,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "wispr-flow",
+  "ats": "ashby",
+  "slug": "wispr-flow",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Pace",
+  "ats": "ashby",
+  "slug": "withpace",
+  "hc": 38,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "writer",
+  "ats": "ashby",
+  "slug": "writer",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "activelyai",
+  "ats": "greenhouse",
+  "slug": "activelyai",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "amplemarket",
+  "ats": "greenhouse",
+  "slug": "amplemarket",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "assemblyai",
+  "ats": "greenhouse",
+  "slug": "assemblyai",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "DataGrail",
+  "ats": "greenhouse",
+  "slug": "datagrail",
+  "hc": 71,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "descript",
+  "ats": "greenhouse",
+  "slug": "descript",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Formic",
+  "ats": "greenhouse",
+  "slug": "formic",
+  "hc": 117,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Healthie",
+  "ats": "greenhouse",
+  "slug": "healthie",
+  "hc": 192,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "heygen",
+  "ats": "greenhouse",
+  "slug": "heygen",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "humeai",
+  "ats": "greenhouse",
+  "slug": "humeai",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Neo Security Inc",
+  "ats": "greenhouse",
+  "slug": "neosecurityinc",
+  "hc": 42,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Netcraft",
+  "ats": "greenhouse",
+  "slug": "netcraft",
+  "hc": 294,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "octave",
+  "ats": "greenhouse",
+  "slug": "octave",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "otter",
+  "ats": "greenhouse",
+  "slug": "otter",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Pallet",
+  "ats": "greenhouse",
+  "slug": "pallet",
+  "hc": 155,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "polyai",
+  "ats": "greenhouse",
+  "slug": "polyai",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Pump.co",
+  "ats": "greenhouse",
+  "slug": "pumpcareers",
+  "hc": 111,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "speechmatics",
+  "ats": "greenhouse",
+  "slug": "speechmatics",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "splice",
+  "ats": "greenhouse",
+  "slug": "splice",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "stabilityai",
+  "ats": "greenhouse",
+  "slug": "stabilityai",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "togetherai",
+  "ats": "greenhouse",
+  "slug": "togetherai",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "typeface",
+  "ats": "greenhouse",
+  "slug": "typeface",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "udio",
+  "ats": "greenhouse",
+  "slug": "udio",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Bedrock Energy",
+  "ats": "lever",
+  "slug": "bedrockenergy",
+  "hc": 26,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "CaptivateIQ",
+  "ats": "lever",
+  "slug": "captivateiq",
+  "hc": 284,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Circuit",
+  "ats": "lever",
+  "slug": "getcircuit",
+  "hc": 61,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "superside",
+  "ats": "lever",
+  "slug": "superside",
+  "hc": null,
+  "src": "seed list",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Unusual Ventures",
+  "ats": "lever",
+  "slug": "unusual",
+  "hc": 35,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Channel Corp.",
+  "ats": "lever",
+  "slug": "zoyi",
+  "hc": 235,
+  "src": "aggregator",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "ARQ",
+  "ats": "ashby",
+  "slug": "ARQ",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Altis Labs",
+  "ats": "ashby",
+  "slug": "Altis Labs",
+  "hc": null,
+  "src": "newsletter: Next Play",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Applied Compute",
+  "ats": "ashby",
+  "slug": "Applied Compute",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "ClassDojo",
+  "ats": "ashby",
+  "slug": "ClassDojo",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Commure",
+  "ats": "ashby",
+  "slug": "Commure",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Crusoe",
+  "ats": "ashby",
+  "slug": "Crusoe",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "EliseAI",
+  "ats": "ashby",
+  "slug": "EliseAI",
+  "hc": null,
+  "src": "newsletter: MKT1",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "FleetWorks",
+  "ats": "ashby",
+  "slug": "FleetWorks",
+  "hc": null,
+  "src": "newsletter: Next Play",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Luminary",
+  "ats": "ashby",
+  "slug": "Luminary",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Phinitylabs",
+  "ats": "ashby",
+  "slug": "Phinitylabs",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Replicant",
+  "ats": "ashby",
+  "slug": "Replicant",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Rox-Data-Corp",
+  "ats": "ashby",
+  "slug": "Rox-Data-Corp",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Second-Front-Systems",
+  "ats": "ashby",
+  "slug": "Second-Front-Systems",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Serval",
+  "ats": "ashby",
+  "slug": "Serval",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Sierra",
+  "ats": "ashby",
+  "slug": "Sierra",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Stepful",
+  "ats": "ashby",
+  "slug": "Stepful",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Tabs",
+  "ats": "ashby",
+  "slug": "Tabs",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Varick-Agents",
+  "ats": "ashby",
+  "slug": "Varick-Agents",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Vetcove",
+  "ats": "ashby",
+  "slug": "Vetcove",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "aboon",
+  "ats": "ashby",
+  "slug": "aboon",
+  "hc": null,
+  "src": "newsletter: MKT1",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "ambiencehealthcare",
+  "ats": "ashby",
+  "slug": "ambiencehealthcare",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "ando",
+  "ats": "ashby",
+  "slug": "ando",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "arketa",
+  "ats": "ashby",
+  "slug": "arketa",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "aslan",
+  "ats": "ashby",
+  "slug": "aslan",
+  "hc": null,
+  "src": "newsletter: Next Play",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "axion",
+  "ats": "ashby",
+  "slug": "axion",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "beaconsoftware",
+  "ats": "ashby",
+  "slug": "beaconsoftware",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "bobyard",
+  "ats": "ashby",
+  "slug": "bobyard",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "brigit",
+  "ats": "ashby",
+  "slug": "brigit",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "campfire",
+  "ats": "ashby",
+  "slug": "campfire",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "chainalysis-careers",
+  "ats": "ashby",
+  "slug": "chainalysis-careers",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "chariot",
+  "ats": "ashby",
+  "slug": "chariot",
+  "hc": null,
+  "src": "newsletter: Next Play",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "chiefai",
+  "ats": "ashby",
+  "slug": "chiefai",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "clickhouse",
+  "ats": "ashby",
+  "slug": "clickhouse",
+  "hc": null,
+  "src": "newsletter: MKT1",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "cloaked",
+  "ats": "ashby",
+  "slug": "cloaked",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "cogent-security",
+  "ats": "ashby",
+  "slug": "cogent-security",
+  "hc": null,
+  "src": "newsletter: Next Play",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "cohere",
+  "ats": "ashby",
+  "slug": "cohere",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "comfy-org",
+  "ats": "ashby",
+  "slug": "comfy-org",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "conduit-health",
+  "ats": "ashby",
+  "slug": "conduit-health",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "corridian",
+  "ats": "ashby",
+  "slug": "corridian",
+  "hc": null,
+  "src": "newsletter: Next Play",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "crosby",
+  "ats": "ashby",
+  "slug": "crosby",
+  "hc": null,
+  "src": "newsletter: Next Play",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "datologyai",
+  "ats": "ashby",
+  "slug": "datologyai",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "deaa6ad2-d184-436b-b69e-17f761da1d94",
+  "ats": "ashby",
+  "slug": "deaa6ad2-d184-436b-b69e-17f761da1d94",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "eliseai",
+  "ats": "ashby",
+  "slug": "eliseai",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "endurance-energy",
+  "ats": "ashby",
+  "slug": "endurance-energy",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "epsilon-health",
+  "ats": "ashby",
+  "slug": "epsilon-health",
+  "hc": null,
+  "src": "newsletter: Next Play",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "equip",
+  "ats": "ashby",
+  "slug": "equip",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "eventualcomputing",
+  "ats": "ashby",
+  "slug": "eventualcomputing",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "exa",
+  "ats": "ashby",
+  "slug": "exa",
+  "hc": null,
+  "src": "newsletter: MKT1",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "factory",
+  "ats": "ashby",
+  "slug": "factory",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "farsight",
+  "ats": "ashby",
+  "slug": "farsight",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "fieldguide",
+  "ats": "ashby",
+  "slug": "fieldguide",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "firstround",
+  "ats": "ashby",
+  "slug": "firstround",
+  "hc": null,
+  "src": "newsletter: Next Play",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "flai",
+  "ats": "ashby",
+  "slug": "flai",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "formulary",
+  "ats": "ashby",
+  "slug": "formulary",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "fortuna-health",
+  "ats": "ashby",
+  "slug": "fortuna-health",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "garage",
+  "ats": "ashby",
+  "slug": "garage",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "gigs",
+  "ats": "ashby",
+  "slug": "gigs",
+  "hc": null,
+  "src": "newsletter: Next Play",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "glimpse",
+  "ats": "ashby",
+  "slug": "glimpse",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "greylocktalent",
+  "ats": "ashby",
+  "slug": "greylocktalent",
+  "hc": null,
+  "src": "newsletter: Next Play",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "harperinsure",
+  "ats": "ashby",
+  "slug": "harperinsure",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "harvey",
+  "ats": "ashby",
+  "slug": "harvey",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "headway",
+  "ats": "ashby",
+  "slug": "headway",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "hebbia-ai",
+  "ats": "ashby",
+  "slug": "hebbia-ai",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "infinite-machine",
+  "ats": "ashby",
+  "slug": "infinite-machine",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "infisical",
+  "ats": "ashby",
+  "slug": "infisical",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "kraken.com",
+  "ats": "ashby",
+  "slug": "kraken.com",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "lanternhq",
+  "ats": "ashby",
+  "slug": "lanternhq",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "legora",
+  "ats": "ashby",
+  "slug": "legora",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "legora",
+  "ats": "ashby",
+  "slug": "legora",
+  "hc": null,
+  "src": "newsletter: MKT1",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "marblehealth",
+  "ats": "ashby",
+  "slug": "marblehealth",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "marianaminerals",
+  "ats": "ashby",
+  "slug": "marianaminerals",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "matx",
+  "ats": "ashby",
+  "slug": "matx",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "medraai",
+  "ats": "ashby",
+  "slug": "medraai",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "mercor",
+  "ats": "ashby",
+  "slug": "mercor",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "middesk",
+  "ats": "ashby",
+  "slug": "middesk",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "monarchmoney",
+  "ats": "ashby",
+  "slug": "monarchmoney",
+  "hc": null,
+  "src": "newsletter: Next Play",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "northwoodspace",
+  "ats": "ashby",
+  "slug": "northwoodspace",
+  "hc": null,
+  "src": "newsletter: Next Play",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "notion",
+  "ats": "ashby",
+  "slug": "notion",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "nubank",
+  "ats": "ashby",
+  "slug": "nubank",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "office-hours",
+  "ats": "ashby",
+  "slug": "office-hours",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "ohr",
+  "ats": "ashby",
+  "slug": "ohr",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "omnea",
+  "ats": "ashby",
+  "slug": "omnea",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "opal",
+  "ats": "ashby",
+  "slug": "opal",
+  "hc": null,
+  "src": "newsletter: MKT1",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "openai",
+  "ats": "ashby",
+  "slug": "openai",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "openai",
+  "ats": "ashby",
+  "slug": "openai",
+  "hc": null,
+  "src": "newsletter: MKT1",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "openai-foundation",
+  "ats": "ashby",
+  "slug": "openai-foundation",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "opengov",
+  "ats": "ashby",
+  "slug": "opengov",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "parakeet-health",
+  "ats": "ashby",
+  "slug": "parakeet-health",
+  "hc": null,
+  "src": "newsletter: Next Play",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "pepr-ai",
+  "ats": "ashby",
+  "slug": "pepr-ai",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "physicalintelligence",
+  "ats": "ashby",
+  "slug": "physicalintelligence",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "pliant",
+  "ats": "ashby",
+  "slug": "pliant",
+  "hc": null,
+  "src": "newsletter: Next Play",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "polymarket",
+  "ats": "ashby",
+  "slug": "polymarket",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "probablygenetic",
+  "ats": "ashby",
+  "slug": "probablygenetic",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "protege",
+  "ats": "ashby",
+  "slug": "protege",
+  "hc": null,
+  "src": "newsletter: Next Play",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "ramp",
+  "ats": "ashby",
+  "slug": "ramp",
+  "hc": null,
+  "src": "newsletter: MKT1",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "replit",
+  "ats": "ashby",
+  "slug": "replit",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "rogerhealthcare",
+  "ats": "ashby",
+  "slug": "rogerhealthcare",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "rula",
+  "ats": "ashby",
+  "slug": "rula",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "runlayer",
+  "ats": "ashby",
+  "slug": "runlayer",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "savvy",
+  "ats": "ashby",
+  "slug": "savvy",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "siftstack",
+  "ats": "ashby",
+  "slug": "siftstack",
+  "hc": null,
+  "src": "newsletter: Next Play",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "snowflake",
+  "ats": "ashby",
+  "slug": "snowflake",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "talkiatry",
+  "ats": "ashby",
+  "slug": "talkiatry",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "tenexlabs",
+  "ats": "ashby",
+  "slug": "tenexlabs",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "thumbtack",
+  "ats": "ashby",
+  "slug": "thumbtack",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "trajectory",
+  "ats": "ashby",
+  "slug": "trajectory",
+  "hc": null,
+  "src": "newsletter: Next Play",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "traversal",
+  "ats": "ashby",
+  "slug": "traversal",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "traversal",
+  "ats": "ashby",
+  "slug": "traversal",
+  "hc": null,
+  "src": "newsletter: Next Play",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "trulioo",
+  "ats": "ashby",
+  "slug": "trulioo",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "verahealth",
+  "ats": "ashby",
+  "slug": "verahealth",
+  "hc": null,
+  "src": "newsletter: Next Play",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "versemedical",
+  "ats": "ashby",
+  "slug": "versemedical",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "wafer",
+  "ats": "ashby",
+  "slug": "wafer",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "whoop",
+  "ats": "ashby",
+  "slug": "whoop",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "withclutch",
+  "ats": "ashby",
+  "slug": "withclutch",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "zus-health",
+  "ats": "ashby",
+  "slug": "zus-health",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "altanaai",
+  "ats": "greenhouse",
+  "slug": "altanaai",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "alumniventures",
+  "ats": "greenhouse",
+  "slug": "alumniventures",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "andurilindustries",
+  "ats": "greenhouse",
+  "slug": "andurilindustries",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "anthropic",
+  "ats": "greenhouse",
+  "slug": "anthropic",
+  "hc": null,
+  "src": "newsletter: MKT1",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "applovin",
+  "ats": "greenhouse",
+  "slug": "applovin",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "apptronik",
+  "ats": "greenhouse",
+  "slug": "apptronik",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "boulevard",
+  "ats": "greenhouse",
+  "slug": "boulevard",
+  "hc": null,
+  "src": "newsletter: MKT1",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "candid",
+  "ats": "greenhouse",
+  "slug": "candid",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "caribou",
+  "ats": "greenhouse",
+  "slug": "caribou",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "celigo",
+  "ats": "greenhouse",
+  "slug": "celigo",
+  "hc": null,
+  "src": "newsletter: MKT1",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "chainguard",
+  "ats": "greenhouse",
+  "slug": "chainguard",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "chaosindustries",
+  "ats": "greenhouse",
+  "slug": "chaosindustries",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "coast",
+  "ats": "greenhouse",
+  "slug": "coast",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "databricks",
+  "ats": "greenhouse",
+  "slug": "databricks",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "daybreakhealth",
+  "ats": "greenhouse",
+  "slug": "daybreakhealth",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "faire",
+  "ats": "greenhouse",
+  "slug": "faire",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "feverup",
+  "ats": "greenhouse",
+  "slug": "feverup",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "figure",
+  "ats": "greenhouse",
+  "slug": "figure",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "formlabs",
+  "ats": "greenhouse",
+  "slug": "formlabs",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "garnerhealth",
+  "ats": "greenhouse",
+  "slug": "garnerhealth",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "gigs",
+  "ats": "greenhouse",
+  "slug": "gigs",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "gleanwork",
+  "ats": "greenhouse",
+  "slug": "gleanwork",
+  "hc": null,
+  "src": "newsletter: MKT1",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "gofundme",
+  "ats": "greenhouse",
+  "slug": "gofundme",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "graphcore",
+  "ats": "greenhouse",
+  "slug": "graphcore",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "iterativehealth",
+  "ats": "greenhouse",
+  "slug": "iterativehealth",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "justworks",
+  "ats": "greenhouse",
+  "slug": "justworks",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "kalepa",
+  "ats": "greenhouse",
+  "slug": "kalepa",
+  "hc": null,
+  "src": "newsletter: Next Play",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "klaviyo",
+  "ats": "greenhouse",
+  "slug": "klaviyo",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "launchdarkly",
+  "ats": "greenhouse",
+  "slug": "launchdarkly",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "mavenclinic",
+  "ats": "greenhouse",
+  "slug": "mavenclinic",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "mesh",
+  "ats": "greenhouse",
+  "slug": "mesh",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "moloco",
+  "ats": "greenhouse",
+  "slug": "moloco",
+  "hc": null,
+  "src": "newsletter: MKT1",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "monzo",
+  "ats": "greenhouse",
+  "slug": "monzo",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "nimblerobotics",
+  "ats": "greenhouse",
+  "slug": "nimblerobotics",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "nuancelabs",
+  "ats": "greenhouse",
+  "slug": "nuancelabs",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "oscar",
+  "ats": "greenhouse",
+  "slug": "oscar",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "oura",
+  "ats": "greenhouse",
+  "slug": "oura",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "pindropsecurity",
+  "ats": "greenhouse",
+  "slug": "pindropsecurity",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "pingidentity",
+  "ats": "greenhouse",
+  "slug": "pingidentity",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "rebuildmanufacturing",
+  "ats": "greenhouse",
+  "slug": "rebuildmanufacturing",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "rtwinvestments",
+  "ats": "greenhouse",
+  "slug": "rtwinvestments",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "samsungnext",
+  "ats": "greenhouse",
+  "slug": "samsungnext",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "seatgeek",
+  "ats": "greenhouse",
+  "slug": "seatgeek",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "seenhealth",
+  "ats": "greenhouse",
+  "slug": "seenhealth",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "setpoint",
+  "ats": "greenhouse",
+  "slug": "setpoint",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "shift5",
+  "ats": "greenhouse",
+  "slug": "shift5",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "snorkelai",
+  "ats": "greenhouse",
+  "slug": "snorkelai",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "sofitechsolutions",
+  "ats": "greenhouse",
+  "slug": "sofitechsolutions",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "spacex",
+  "ats": "greenhouse",
+  "slug": "spacex",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "sparkadvisors",
+  "ats": "greenhouse",
+  "slug": "sparkadvisors",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "truebill",
+  "ats": "greenhouse",
+  "slug": "truebill",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "twilio",
+  "ats": "greenhouse",
+  "slug": "twilio",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "vannevarlabs",
+  "ats": "greenhouse",
+  "slug": "vannevarlabs",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "verkada",
+  "ats": "greenhouse",
+  "slug": "verkada",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "via",
+  "ats": "greenhouse",
+  "slug": "via",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "viamrobotics",
+  "ats": "greenhouse",
+  "slug": "viamrobotics",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "vts",
+  "ats": "greenhouse",
+  "slug": "vts",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "wizinc",
+  "ats": "greenhouse",
+  "slug": "wizinc",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "xai",
+  "ats": "greenhouse",
+  "slug": "xai",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "AIFund",
+  "ats": "lever",
+  "slug": "AIFund",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Burro",
+  "ats": "lever",
+  "slug": "Burro",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Flex",
+  "ats": "lever",
+  "slug": "Flex",
+  "hc": null,
+  "src": "newsletter: Next Play",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Versana",
+  "ats": "lever",
+  "slug": "Versana",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "Wayground",
+  "ats": "lever",
+  "slug": "Wayground",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "cloudinary",
+  "ats": "lever",
+  "slug": "cloudinary",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "hive",
+  "ats": "lever",
+  "slug": "hive",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "nitra",
+  "ats": "lever",
+  "slug": "nitra",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "ridezum",
+  "ats": "lever",
+  "slug": "ridezum",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "runlaminar",
+  "ats": "lever",
+  "slug": "runlaminar",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ },
+ {
+  "company": "xcimer",
+  "ats": "lever",
+  "slug": "xcimer",
+  "hc": null,
+  "src": "newsletter: Ali Rohde Jobs",
+  "added": "2026-11-14"
+ }
+]

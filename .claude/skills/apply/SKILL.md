@@ -25,7 +25,7 @@ description: >
   python-docx; remove `w:hyperlink` elements from a paragraph before rewriting it, or the old
   link text is left behind. PDF: `soffice --headless --convert-to pdf`. Resume stays one page:
   render page 1 with `sips` and look at it.
-- Every fact comes from my-context, by bullet id. Use the canonical numbers. Follow "Claims to
+- Every fact comes from `docs/career-record.md`, by bullet id. Use the canonical numbers. Follow "Claims to
   keep tight": Disney is "built the roadmap with the engineering leads", never "owned"; don't
   name Netflix, FOX, Spectrum, Gap or SharkNinja as customers; Head of GTM, not Director.
 - Reorder bullets and change labels to match the posting's words. Don't invent work to match it.

@@ -2,12 +2,13 @@
 name: my-context
 description: >
   The single source of truth for me as a candidate: target roles, comp, non-negotiables, my story,
-  my resume bullets as facts with ids, and the claims to keep tight. Every other job-search skill
+  how I write and my form answers. Career facts, resume bullets by id, canonical numbers and the
+  claims to keep tight are in docs/career-record.md; read that file with this one. Every other job-search skill
   READS this and never restates it. Invoke to check a fact before it goes in a draft or script, or
   when I say "update my context" / "my comp floor is now..." / "add this bullet".
 ---
 
-# My context (v4, 2026-11-10)
+# My context (v13, 2026-11-28)
 
 Only what I have said or what is on my resume. `TODO` where I haven't said; ask when a workflow
 needs it. Change facts here only; bump the version; add a changelog line.
@@ -19,7 +20,8 @@ needs it. Change facts here only; bump the version; add a changelog line.
 - Companies in play: ElevenLabs, Suno, Simile, Subject. Scout list: ElevenLabs, Suno, Simile,
   Subject, Udio, Runway, Pika, Hedra, Captions, Descript, Cartesia, Hume, Sesame, Anthropic.
 - Location: Los Angeles. Remote fine. US + Europe hours OK.
-- Level, comp floor, target, equity stance: TODO
+- Level: Manager or Senior, or founding / first hire. Comp floor: $130,000 base. Equity stance:
+  either cash or equity. San Francisco in person: for the right role. (Said 2026-11-14.) Target: TODO
 
 ## Non-negotiables
 - TODO
@@ -61,52 +63,10 @@ needs it. Change facts here only; bump the version; add a changelog line.
 - Weakness I name: timing on usage-based pricing / "product-market fit is also the business
   model". Stop at the lesson.
 
-## Resume bullets (source of truth; cite by id)
-Kartel AI, Head of GTM, Oct 2025 – present. $5.5M-seed AI marketing platform.
-- [B1] Sales engine: cut sales ops from 25 hours a week to minutes at 99% CRM accuracy. Multi-agent
-  system designed with the CTO: creates and enriches leads, preps reps, scores calls against the
-  playbook, updates deals, drafts follow-ups and sequences, generates proposals, briefs leadership
-  weekly. HubSpot, Clay, lemlist, Tactiq, Claude Code.
-- [B2] Launch: launched the platform September 2026. Built the website, demo videos, onboarding,
-  case studies, all paid media, email and LinkedIn. ~$1M inbound pipeline incl. Omnicom, Publicis,
-  FanDuel.
-- [B3] Customer success: ran Newell Brands' six-month pilot. Trained its Outdoor division, weekly
-  exec syncs, resolved a product-accuracy gap with a custom engineering workflow (95% fewer fixes).
-  Opened Marmot and Newell Canada upsells.
-- [B4] Sales: closed the first enterprise contracts: Newell Brands, Prestige Consumer Healthcare,
-  LA Tourism & Convention Board. ~350 consultative enterprise meetings; every deal first touch to
-  close, incl. Prestige procurement with Horizon Media's VP of Business Development.
-Disney Streaming, Technical Project Manager, Jun 2021 – Oct 2025.
-- [B5] Led engineering delivery for the Disney+ ad tier with 100+ external ad partners; shipped
-  the ad-insertion tech behind Disney+ Basic (Dec 2022).
-- [B6] First program manager hire on the media engineering teams (BAMTech). Roadmap for media
-  source management: encoding, transcoding, ad insertion, ingest, playback.
-- [B7] Inserve, co-founder, 2016–2018: EdTech from Cornell's incubator, 2,500+ users.
-- [B8] Advisor, stealth generative music startup (ex-Spotify founder).
-- Cornell, B.S. Information Science.
-
-## Canonical numbers (say these, not variants)
-- Meetings: ~350 (resume). Not "400+".
-- Pipeline: "$2.5M sourced over the year, about $1M since the September launch, $200K signed."
-- Contracts: "four since launch, plus Newell before that." Prestige's brands count as one.
-- Kartel Academy, canonical sales repo, objection library, call scoring: the enablement proof.
-
-## Claims to keep tight (recruiters probe these)
-- Kartel title: "Head of GTM" on resumes, forms and in interviews. Never "Director of GTM".
-  The signed offer letter (2026-06-24) says Director of Customer Success, effective
-  2026-03-01, contractor since 2025-10-01. If a form or background check asks for the
-  official title, ask me first.
-- One line is "First GTM hire at Kartel AI". Not "first non-founder (revenue) hire".
-- Disney title: "Technical Project Manager", Jun 2021 – Oct 2025 (about four years, not five).
-- Disney: TPM embedded in Media Orchestration; first program management hire on BAMTech's media
-  engineering team. Not "roadmap owner", not "first PM after Disney+ launched".
-- Newell: customer success manager across the account; workflow built with engineering.
-- FarmLink: founding team, not founder. Shibuya: contract consulting Aug–Oct 2025.
-- Horizon: "largest independent media agency" (their wording).
-- Spectrum / Gap / SharkNinja: only if real engagements; otherwise don't name.
-- Masked Singer / Fox: unverified; don't claim until confirmed.
-- Don't name live deals with dollar figures in recorded interviews.
-- Carlos is no longer at ElevenLabs. Don't use him as a reference there.
+## Career facts: moved to `docs/career-record.md`
+My roles, resume bullets by id ([B1]...), canonical numbers, "Claims to keep tight" and the open
+conflicts now live in `docs/career-record.md`. Read that file whenever a workflow says to quote
+my-context for a career fact, a number or a claim. This file keeps who I am as a candidate.
 
 ## People who'll vouch
 - TODO
@@ -118,3 +78,12 @@ Disney Streaming, Technical Project Manager, Jun 2021 – Oct 2025.
   salary approach, EEO), from Emmet in chat.
 - v4 2026-11-10: "How I write" from the email scan; Kartel title, one-line pitch and Disney
   title locked after the document scan found drift.
+- v5 2026-11-14: level, comp floor, equity stance and San Francisco, from Emmet in chat.
+- v6 2026-11-28: [B9] AI songs, 350K+ TikTok views, from Emmet in chat.
+- v7 2026-11-28: [B2] I designed, wrote and coded all of kartel.ai, from Emmet in chat.
+- v8 2026-11-28: [B2] LinkedIn launch posts and ads made with the CRO and Ben Kusin, from Emmet in chat.
+- v9 2026-11-28: [B9] Suno and the track; [B2] LinkedIn ads drove Omnicom pipeline and the campaign numbers.
+- v10 2026-11-28: [B10]-[B13] and site notes, read from emmetreilly.com.
+- v11 2026-11-28: [B14] industry pitches across 10 industries, from Emmet's screenshot.
+- v12 2026-11-28: pointer to docs/meeple/HOW-MEEPLE-IS-BUILT.md under [B12].
+- v13 2026-11-28: career facts, canonical numbers and claims moved to docs/career-record.md.

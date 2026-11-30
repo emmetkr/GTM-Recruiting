@@ -1,0 +1,56 @@
+[
+ {
+  "company": "ElevenLabs",
+  "ats": "ashby",
+  "slug": "elevenlabs",
+  "want": "product marketing|growth|marketing",
+  "why": "three interviewers pointed to product marketing in the growth org; none was open on 2026-11-13"
+ },
+ {
+  "company": "Suno",
+  "ats": "ashby",
+  "slug": "suno",
+  "want": "product marketing|music marketing|growth",
+  "why": "a real tie (product manager); music background"
+ },
+ {
+  "company": "Tavus",
+  "ats": "ashby",
+  "slug": "tavus",
+  "want": "growth|marketer|marketing",
+  "why": "Vibe Growth Marketer fit; mutual connections with a co-founder"
+ },
+ {
+  "company": "Nooks",
+  "ats": "ashby",
+  "slug": "nooks",
+  "want": "product marketing",
+  "why": "product marketing team being hired; sells to sales teams"
+ },
+ {
+  "company": "Gumloop",
+  "ats": "ashby",
+  "slug": "Gumloop",
+  "want": "product market|marketing|growth",
+  "why": "founding product marketer"
+ },
+ {
+  "company": "OpusClip",
+  "ats": "ashby",
+  "slug": "opusclip",
+  "want": "product marketing|community|growth",
+  "why": "creators and marketers as buyers"
+ },
+ {
+  "company": "Luma AI",
+  "ats": "ashby",
+  "slug": "lumaai",
+  "want": "gtm|delivery|marketing|growth",
+  "why": "media buyers; delivery lead role",
+  "functions": [
+   "outward",
+   "gtm-eng",
+   "deploy"
+  ]
+ }
+]

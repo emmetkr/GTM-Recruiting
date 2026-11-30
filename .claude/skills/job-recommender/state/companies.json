@@ -1,0 +1,386 @@
+[
+ {
+  "company": "Pika",
+  "ats": "ashby",
+  "slug": "pika",
+  "field": "creative and video AI"
+ },
+ {
+  "company": "Hedra",
+  "ats": "ashby",
+  "slug": "hedra",
+  "field": "creative and video AI"
+ },
+ {
+  "company": "Luma AI",
+  "ats": "ashby",
+  "slug": "lumaai",
+  "field": "creative and video AI"
+ },
+ {
+  "company": "Krea",
+  "ats": "ashby",
+  "slug": "krea",
+  "field": "creative and video AI"
+ },
+ {
+  "company": "Tavus",
+  "ats": "ashby",
+  "slug": "tavus",
+  "field": "creative and video AI"
+ },
+ {
+  "company": "Synthesia",
+  "ats": "ashby",
+  "slug": "synthesia",
+  "field": "creative and video AI"
+ },
+ {
+  "company": "OpusClip",
+  "ats": "ashby",
+  "slug": "opusclip",
+  "field": "creative and video AI"
+ },
+ {
+  "company": "Runway",
+  "ats": "ashby",
+  "slug": "runway-ml",
+  "field": "creative and video AI"
+ },
+ {
+  "company": "Captions (Mirage)",
+  "ats": "ashby",
+  "slug": "mirage",
+  "field": "creative and video AI"
+ },
+ {
+  "company": "Higgsfield",
+  "ats": "ashby",
+  "slug": "higgsfieldai",
+  "field": "creative and video AI"
+ },
+ {
+  "company": "Black Forest Labs",
+  "ats": "ashby",
+  "slug": "black-forest-labs",
+  "field": "creative and video AI"
+ },
+ {
+  "company": "Midjourney",
+  "ats": "ashby",
+  "slug": "midjourney",
+  "field": "creative and video AI"
+ },
+ {
+  "company": "Ideogram",
+  "ats": "ashby",
+  "slug": "ideogram",
+  "field": "creative and video AI"
+ },
+ {
+  "company": "Odyssey",
+  "ats": "ashby",
+  "slug": "odysseyml",
+  "field": "creative and video AI"
+ },
+ {
+  "company": "Genmo",
+  "ats": "ashby",
+  "slug": "genmo",
+  "field": "creative and video AI"
+ },
+ {
+  "company": "Viggle",
+  "ats": "ashby",
+  "slug": "viggle",
+  "field": "creative and video AI"
+ },
+ {
+  "company": "Photoroom",
+  "ats": "ashby",
+  "slug": "photoroom",
+  "field": "creative and video AI"
+ },
+ {
+  "company": "Pencil",
+  "ats": "ashby",
+  "slug": "pencil",
+  "field": "creative and video AI"
+ },
+ {
+  "company": "Creatify",
+  "ats": "ashby",
+  "slug": "creatify",
+  "field": "creative and video AI"
+ },
+ {
+  "company": "Gamma",
+  "ats": "ashby",
+  "slug": "gamma",
+  "field": "creative and video AI"
+ },
+ {
+  "company": "Twelve Labs",
+  "ats": "ashby",
+  "slug": "twelve-labs",
+  "field": "creative and video AI"
+ },
+ {
+  "company": "Character.AI",
+  "ats": "ashby",
+  "slug": "character",
+  "field": "creative and video AI"
+ },
+ {
+  "company": "HeyGen",
+  "ats": "greenhouse",
+  "slug": "heygen",
+  "field": "creative and video AI"
+ },
+ {
+  "company": "Descript",
+  "ats": "greenhouse",
+  "slug": "descript",
+  "field": "creative and video AI"
+ },
+ {
+  "company": "Typeface",
+  "ats": "greenhouse",
+  "slug": "typeface",
+  "field": "creative and video AI"
+ },
+ {
+  "company": "Superside",
+  "ats": "lever",
+  "slug": "superside",
+  "field": "creative and video AI"
+ },
+ {
+  "company": "Suno",
+  "ats": "ashby",
+  "slug": "suno",
+  "field": "voice, audio and music AI"
+ },
+ {
+  "company": "Udio",
+  "ats": "greenhouse",
+  "slug": "udio",
+  "field": "voice, audio and music AI"
+ },
+ {
+  "company": "Splice",
+  "ats": "greenhouse",
+  "slug": "splice",
+  "field": "voice, audio and music AI"
+ },
+ {
+  "company": "ElevenLabs",
+  "ats": "ashby",
+  "slug": "elevenlabs",
+  "field": "voice, audio and music AI"
+ },
+ {
+  "company": "Cartesia",
+  "ats": "ashby",
+  "slug": "cartesia",
+  "field": "voice, audio and music AI"
+ },
+ {
+  "company": "Hume AI",
+  "ats": "greenhouse",
+  "slug": "humeai",
+  "field": "voice, audio and music AI"
+ },
+ {
+  "company": "Sesame",
+  "ats": "ashby",
+  "slug": "sesame",
+  "field": "voice, audio and music AI"
+ },
+ {
+  "company": "Rime",
+  "ats": "ashby",
+  "slug": "rime",
+  "field": "voice, audio and music AI"
+ },
+ {
+  "company": "Vapi",
+  "ats": "ashby",
+  "slug": "vapi",
+  "field": "voice, audio and music AI"
+ },
+ {
+  "company": "Bland",
+  "ats": "ashby",
+  "slug": "bland",
+  "field": "voice, audio and music AI"
+ },
+ {
+  "company": "Wispr",
+  "ats": "ashby",
+  "slug": "wispr-flow",
+  "field": "voice, audio and music AI"
+ },
+ {
+  "company": "Deepgram",
+  "ats": "ashby",
+  "slug": "Deepgram",
+  "field": "voice, audio and music AI"
+ },
+ {
+  "company": "AssemblyAI",
+  "ats": "greenhouse",
+  "slug": "assemblyai",
+  "field": "voice, audio and music AI"
+ },
+ {
+  "company": "LiveKit",
+  "ats": "ashby",
+  "slug": "livekit",
+  "field": "voice, audio and music AI"
+ },
+ {
+  "company": "Phonic",
+  "ats": "ashby",
+  "slug": "phonic",
+  "field": "voice, audio and music AI"
+ },
+ {
+  "company": "Granola",
+  "ats": "ashby",
+  "slug": "granola",
+  "field": "voice, audio and music AI"
+ },
+ {
+  "company": "Clay",
+  "ats": "ashby",
+  "slug": "claylabs",
+  "field": "go-to-market tools"
+ },
+ {
+  "company": "Attio",
+  "ats": "ashby",
+  "slug": "attio",
+  "field": "go-to-market tools"
+ },
+ {
+  "company": "Unify",
+  "ats": "ashby",
+  "slug": "unify",
+  "field": "go-to-market tools"
+ },
+ {
+  "company": "Artisan",
+  "ats": "ashby",
+  "slug": "artisan",
+  "field": "go-to-market tools"
+ },
+ {
+  "company": "Nooks",
+  "ats": "ashby",
+  "slug": "nooks",
+  "field": "go-to-market tools"
+ },
+ {
+  "company": "Rilla",
+  "ats": "ashby",
+  "slug": "rilla",
+  "field": "go-to-market tools"
+ },
+ {
+  "company": "lemlist",
+  "ats": "ashby",
+  "slug": "lemlist",
+  "field": "go-to-market tools"
+ },
+ {
+  "company": "Mutiny",
+  "ats": "ashby",
+  "slug": "mutiny",
+  "field": "go-to-market tools"
+ },
+ {
+  "company": "Writer",
+  "ats": "ashby",
+  "slug": "writer",
+  "field": "go-to-market tools"
+ },
+ {
+  "company": "Amplemarket",
+  "ats": "greenhouse",
+  "slug": "amplemarket",
+  "field": "go-to-market tools"
+ },
+ {
+  "company": "Nectar",
+  "ats": "ashby",
+  "slug": "nectar-social",
+  "field": "go-to-market tools"
+ },
+ {
+  "company": "Virio",
+  "ats": "ashby",
+  "slug": "virio",
+  "field": "go-to-market tools"
+ },
+ {
+  "company": "Lovable",
+  "ats": "ashby",
+  "slug": "lovable",
+  "field": "AI platforms and agents"
+ },
+ {
+  "company": "Decagon",
+  "ats": "ashby",
+  "slug": "decagon",
+  "field": "AI platforms and agents"
+ },
+ {
+  "company": "Gumloop",
+  "ats": "ashby",
+  "slug": "Gumloop",
+  "field": "AI platforms and agents"
+ },
+ {
+  "company": "n8n",
+  "ats": "ashby",
+  "slug": "n8n",
+  "field": "AI platforms and agents"
+ },
+ {
+  "company": "Simile",
+  "ats": "ashby",
+  "slug": "simile",
+  "field": "AI platforms and agents"
+ },
+ {
+  "company": "Subject",
+  "ats": "ashby",
+  "slug": "subject",
+  "field": "AI platforms and agents"
+ },
+ {
+  "company": "Reflow",
+  "ats": "ashby",
+  "slug": "reflow",
+  "field": "AI platforms and agents"
+ },
+ {
+  "company": "Harmony",
+  "ats": "ashby",
+  "slug": "harmony",
+  "field": "AI platforms and agents"
+ },
+ {
+  "company": "Perplexity",
+  "ats": "ashby",
+  "slug": "perplexity",
+  "field": "AI platforms and agents"
+ },
+ {
+  "company": "LangChain",
+  "ats": "ashby",
+  "slug": "langchain",
+  "field": "AI platforms and agents"
+ }
+]

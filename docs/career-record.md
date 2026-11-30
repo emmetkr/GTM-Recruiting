@@ -1,0 +1,241 @@
+# Career record (v7, 2026-11-29)
+
+The one place my career facts live: every role, what I did, the numbers and where each fact came
+from. Resumes, cover letters, application answers, prep and outreach all draw from this file and
+cite facts by id. Who I am as a candidate (targets, comp, how I write, form answers, my story)
+stays in `.claude/skills/my-context/SKILL.md`.
+
+## How to use this file
+- Before writing anything about my background, read the relevant section here.
+- Use a fact only if it is in this file. If it isn't, ask me, then add it here first.
+- Keep ids stable. Add new facts with the next free id; never reuse one.
+- Every fact carries its source: "said" (me, in chat, with the date), "resume", "site"
+  (emmetreilly.com), "screenshot" or a file path.
+- When I correct a fact, change it here, bump the version and add a changelog line.
+- "Canonical numbers" and "Claims to keep tight" at the bottom override anything above them.
+- "Open conflicts" lists facts where two sources disagree. Don't pick one silently; ask me.
+
+## The records behind this file
+- `docs/kartel-record.md`: the evidence for every Kartel claim, checked against HubSpot, git, the
+  offer letter and the year-in-review. It marks each claim Verified, Partly, Not supported or Open.
+  For anything about Kartel, its status wins over this file: a claim it marks Not supported stays
+  off resumes and out of interviews, and a claim it marks Partly uses its "Lines that hold up".
+  Private: it names clients, deal amounts and internal quotes, and is never pasted anywhere.
+- `docs/meeple/HOW-MEEPLE-IS-BUILT.md`: how Meeple is built, from the code.
+- `docs/Personal GTM System.md`: how this job-search system works ([B24]).
+
+## Contact
+Emmet Reilly. Los Angeles, CA. 213-222-3707. e@emmetreilly.com. emmetreilly.com.
+LinkedIn: linkedin.com/in/emmetreilly. Substack: emmetreilly.substack.com. X: @emmetkreilly.
+
+## Kartel AI: Head of GTM, Oct 2025 – present
+The company: seed-stage ($5.5M) AI company. It started as AI production for studios and pivoted to
+a SaaS creative strategy platform for brands. Product name in the launch ads: Creative Strategy
+Engine. My site calls it an "AI creative strategy and production platform for brands". In my
+answers I've called what I sell "agentic marketing and data products". Featured in Variety, Axios,
+Adweek and AdExchanger (site). First non-founder revenue hire.
+
+- [B1] Sales engine. Designed a multi-agent system with the CTO that cut sales ops from 25 hours a
+  week to minutes at 99% CRM accuracy. It creates and enriches leads, preps reps, scores calls
+  against the playbook, updates deals, drafts follow-ups and sequences, generates proposals and
+  briefs leadership weekly. Site adds contract creation and invoices. Tools: HubSpot, Clay, lemlist,
+  Tactiq, Claude Code, plus GitHub, Vercel, Calendly, Slack, Gmail, DocuSign (site). Source: resume,
+  site.
+- [B2] Launch. Launched the platform in September 2026. I designed, wrote and coded everything on
+  kartel.ai myself (1,000+ commits) and made the videos (said 2026-11-28). The site includes the
+  interactive product demo, onboarding flows and case studies with demo-booking attribution (site).
+  Campaigns: paid media, email and LinkedIn (resume); the site says email and influencer.
+  About $1M inbound pipeline incl. Omnicom, Publicis and FanDuel.
+- [B15] LinkedIn launch content. I created all the launch posts and ads with the CRO and co-founder
+  Ben Kusin, incl. Ben's promoted launch post ("We just built the most powerful platform in the
+  history of marketing") and the company ads (said 2026-11-28; posts read on LinkedIn that day).
+  These ads drove pipeline with Omnicom (said 2026-11-28). LinkedIn Campaign Manager, paid,
+  2026-08-31 to 2026-11-28 (screenshots):
+  - "Kartel CSE Post Boost": $2,550.31 spent, 18,396 impressions, 916 clicks, 4.98% CTR, $2.78 CPC,
+    2 conversions.
+  - "Kartel Enterprise": $1,400.28, 13,424 impressions, 183 clicks, 1.36% CTR.
+  - Both: $3,950.59, 31,820 impressions, 1,099 clicks, 3.45% CTR.
+  - The launch video ran as three ads with 622, 294 and 148 engagements; the best had a 6.78%
+    engagement rate and 5.76% CTR.
+- [B3] Customer success. Ran Newell Brands' six-month pilot: trained its Outdoor division, held
+  weekly exec syncs, resolved a product-accuracy gap with a custom workflow built with engineering
+  (95% fewer fixes), and opened Marmot and Newell Canada upsells. Source: resume.
+- [B4] Sales. Closed the first enterprise contracts: Newell Brands, Prestige Consumer Healthcare,
+  LA Tourism & Convention Board. About 350 consultative enterprise meetings; every deal from first
+  touch to close, incl. Prestige procurement with Horizon Media's VP of Business Development. I was
+  the sales team (said 2026-11-28). Source: resume.
+- [B16] Positioning and packaging. Repositioned Kartel from services to SaaS: rebuilt the
+  positioning, pricing and case studies, and converted one-off projects into software pilots with
+  Fortune 1000 companies. Source: resume of 2026-11-23.
+- [B17] Sales assets. A canonical sales repo, an objection library drawn from the ~350 meetings,
+  Kartel Academy for customer training, and call scoring against the playbook. Source: resume.
+- [B18] Qualified Founder program. Launched it; onboarded 8+ enterprise brands ahead of purchase
+  decisions. Source: resume of 2026-11-23.
+- [B25] Progression. Joined as a sales coordinator booking meetings for Ben Kusin (signature "Sales
+  Coordinator" through February 2026); account manager on Newell from February; leading
+  go-to-market by mid-2026 (signature "GTM" by 2026-07-23). Source: `docs/kartel-record.md`
+  sections 1 and 2. In my words: hired in October 2025 to apply my project management skills to
+  cleaning up the CRM and supporting sales ops (said 2026-11-29). Using this story conflicts with "Head of GTM, Oct 2025 – Present" on the resume.
+- [B14] Industry pitches. A deck, page or pitch on file for brands in 10 industries: consumer
+  products, consumer healthcare, fashion and apparel, travel and tourism, media agencies, ad tech,
+  media and entertainment, retail, direct-to-consumer, education. Source: screenshot of a file scan,
+  2026-11-28, not re-checked. Brand names stay off resumes unless cleared under "Claims to keep
+  tight".
+
+### Evidence status (from `docs/kartel-record.md` v1, section 10)
+| Claim | Ids | Status |
+|---|---|---|
+| Designed, wrote and coded kartel.ai, 1,000+ commits | B2 | Verified (1,011 of 1,397 main-branch commits; 50 merged PRs) |
+| Launched the platform in September 2026 | B2 | Verified for my part |
+| Ran Newell's six-month pilot, trained its Outdoor division | B3 | Verified |
+| LinkedIn campaign figures | B15 | Verified by screenshot |
+| ~350 meetings | B4 | Verified as a count (460 external meetings). "Enterprise" and "consultative" are not measured. |
+| Sales repo and call scoring | B17 | Verified. Academy and objection library not checked. |
+| Sales engine exists and ran at volume | B1 | Verified. "25 hours a week to minutes" and "99% CRM accuracy" have no measurement on file. |
+| Closed the first enterprise contracts: Newell, Prestige, LA Tourism | B4 | Partly. LA Tourism signed ($24,000). Newell: ran the paper and the account. Prestige: not signed as of 2026-11-28. |
+| Opened Marmot and Newell Canada upsells | B3 | Partly: opened, closed not won. |
+| Launch drove inbound from Omnicom, Publicis, FanDuel; LinkedIn ads drove Omnicom pipeline | B2, B15 | Partly. One deal tied to the ads: Tracy-Locke (Omnicom), $54,000, created 2026-07-27, closed not won. |
+| $2.8M+ pipeline | canonical | Supportable once defined. Deals I own since 2025-10-01 total $4,422,650. |
+| ~$1M pipeline from the September launch | B2, canonical | Not supported. Deals I own created since 2026-09-01 total $429,600. |
+| ~$240K closed revenue | canonical | Not supported as revenue I closed. Closed-won deals I own total $86,250. |
+| Four contracts since launch | canonical | Not supported. On record: LA Tourism, and One Horizon CSE (Kevin's). |
+| 95% fewer fixes on Newell | B3 | Not supported. No source found. |
+| First non-founder revenue hire / first GTM hire | claims | Open. HubSpot lists other deal owners; their roles are not recorded. |
+| Head of GTM | claims | Not a company title. Offer letter: Director of Customer Success. |
+| Qualified Founder program, 8+ enterprise brands | B18 | Open. No count on file. |
+
+## Disney Streaming: Technical Project Manager, Jun 2021 – Oct 2025
+Disney+, ESPN+, Star+, Hulu: 200M+ global subscribers. Intern, then part-time, 2020–2021 (site).
+Embedded with the engineering teams in Media Orchestration, on BAMTech's media engineering team.
+
+- [B5] Disney+ ad tier. Led engineering delivery for the ad tier with 100+ external ad partners and
+  shipped the ad-insertion technology behind Disney+ Basic (Dec 2022), on a timeline Disney had
+  promised Wall Street. Kept product, engineering, content studios and operations moving to one
+  launch date. Source: resume, site.
+- [B6] First program management hire on the media engineering teams. Built the roadmap with the
+  engineering leads for media source management: encoding, transcoding, ad insertion, ingest,
+  playback. A large part of the job was explaining those roadmaps to non-technical executives (said,
+  in my 2026-11-28 answer draft). Source: resume.
+- [B19] Program frameworks. Built the program management frameworks and led the agile
+  transformation as FX, Nat Geo and Freeform came onto the platform; executive reporting for
+  programs of 40+ people. Source: site.
+- [B20] Hulu on Disney+ (Mar 2024). Managed the content integration: an inventory system that
+  repushed more than 100,000 legacy Hulu assets through ingest into Disney+ with no downtime. Also
+  helped unify ESPN's content pipeline with the rest of the platform. Source: resume, site.
+
+## A Vinyl Bar in Shibuya: contract growth consultant, Aug – Oct 2025
+- [B13] Generative music startup founded by Spotify's former Head of Innovation. Mapped the
+  competitive landscape, wrote the UGC growth strategy and built the distribution roadmap for
+  TikTok, Reels and Shorts. Source: site.
+- [B8] "Advisor, stealth generative music startup (ex-Spotify founder)" was the older wording.
+  Likely the same company as [B13]; confirm.
+
+## Side projects
+- [B12] Meeple (meeple.chat), 2026. A background matchmaker for professional introductions: each
+  member trains an AI agent of themselves by voice on ElevenLabs Agents, the agents meet overnight,
+  a separate Claude judge decides each meeting, and two people are introduced only if both say yes.
+  Built solo in under a month. 50 beta users since November 2026 (said 2026-11-28). Launched November
+  2026. A description Emmet pasted on 2026-11-29 also lists
+  voice cloning and syncing with GitHub, X, Spotify and Claude; the technical record says cloning is
+  not wired up and does not mention syncing, so both stay out of copy until the record shows them. Full technical
+  record: `docs/meeple/HOW-MEEPLE-IS-BUILT.md`; read it before writing about Meeple.
+- [B11] Working paper: "Agents That Network While You Sleep: Memory, Judgement and Privacy in an
+  Asynchronous Matchmaking System". Working notes, November 2026, 3 pages, on Meeple.
+  emmetreilly.com/media/agents-that-network.pdf.
+- [B21] emmetreilly.com. Built around an ElevenLabs voice agent that answers visitors' questions
+  about my background. Recruiters bring it up unprompted. Source: resume, my-context.
+- [B9] AI music. My AI songs have over 370,000 views on TikTok (said 2026-11-28; site). Made with
+  Suno. The track: "hey there, mamadou (hardest working man in NYC)", 2025, on Spotify. Lawrence
+  Piano is my artist name; never mention it in anything written for someone else (said 2026-11-28). I also compose piano scores (site).
+- [B24] Personal GTM system, 2026. My job search run like a sales motion: a Notion CRM (leads,
+  applications, contacts, calls), three scheduled agents (Job Search Scout, Outbound Connector, Inbox
+  Tracker), a post-call loop that scores every interview 0–100 on 8 dimensions, and nothing sent
+  without me. Same design as the Kartel sales engine. Source: `docs/Personal GTM System.md`.
+- [B10] Writing. Substack essays on growth, creators and music tech: "Your Favorite Streamer May
+  Have Hacked Their Way to Virality" (2025-07-10), "From Disney Project Manager to Music Tech"
+  (2025-07-16), "How I Gained 1,300 TikTok Followers and 300k Views in One Week Using AI Music"
+  (2025-08-11), the FarmLink donation flow (2025-07-10) and Inserve (2025-07-11). Source: site.
+
+## Earlier
+- [B22] The FarmLink Project, founding team, 2020. Food rescue nonprofit started April 2020. I
+  designed the "Get Involved" portal, a three-step fundraiser flow that brought in $150K+ in
+  donations. Source: site, resume.
+- [B7] Inserve, co-founder, 2016–2018. A volunteer-matching app, started before college. Backed by
+  Life Changing Labs, Cornell's accelerator for student founders. 2,500+ students through university
+  partnerships. Pitched Sequoia Capital and 1517 Fund. Source: site, resume.
+- [B23] Activist Artist Management, intern, summer 2019. The firm behind Dead & Company, Bob Weir
+  and Empire of the Sun. Pitched a podcast concept that led to a new podcast division. Source: site.
+
+## Education
+Cornell University, B.S. Information Science, 2017–2021. Concentration: Digital Culture and
+Production. GPA 3.5, Dean's List.
+
+## Canonical numbers (say these, not variants)
+- Until I supply evidence for the older figures, Kartel numbers come from `docs/kartel-record.md`
+  (decided 2026-11-28):
+  - Meetings: "about 460 external meetings in a year". ~350 and "400+" are retired.
+  - Deals: "owned 100+ deals" (103). "Closed six" ($86,250; say the amount only if asked).
+  - Launch: "about 20 inbound demo requests in the three months after". LinkedIn: 4.98% CTR on
+    18,000 impressions.
+  - Website: "1,000+ commits, 50 merged pull requests".
+  - Off resumes for now: $2.8M+ / $2.5M pipeline, ~$1M from the launch, ~$240K / $200K closed,
+    "four contracts since launch", Prestige as a closed contract, "25 hours a week to minutes",
+    "99% CRM accuracy", "95% fewer fixes", "8+ enterprise brands".
+- AI song views: 370K+ or "over 370,000". Not 350K.
+- Kartel Academy, canonical sales repo, objection library, call scoring: the enablement proof.
+
+## Claims to keep tight (recruiters probe these)
+- Kartel title: "Head of GTM" on resumes, forms and in interviews. Never "Director of GTM".
+  The signed offer letter (2026-06-24) says Director of Customer Success, effective
+  2026-03-01, contractor since 2025-10-01. If a form or background check asks for the
+  official title, ask me first.
+- One line is "First non-founder revenue hire at Kartel AI" (confirmed 2026-11-28; it matches my
+  site). "First GTM hire" is retired.
+- Lawrence Piano: my artist name. Never mention it.
+- Disney title: "Technical Project Manager", Jun 2021 – Oct 2025 (about four years, not five).
+- Disney: TPM embedded in Media Orchestration; first program management hire on BAMTech's media
+  engineering team. Not "roadmap owner", not "first PM after Disney+ launched". The roadmap is
+  "built with the engineering leads", never "owned".
+- Newell: customer success manager across the account; workflow built with engineering.
+- FarmLink: founding team, not founder. Shibuya: contract consulting Aug–Oct 2025.
+- Horizon: "largest independent media agency" (their wording).
+- Spectrum / Gap / SharkNinja: only if real engagements; otherwise don't name. Don't name Netflix
+  or FOX as customers.
+- Masked Singer / Fox: unverified; don't claim until confirmed.
+- Don't name live deals with dollar figures in recorded interviews.
+- Carlos is no longer at ElevenLabs. Don't use him as a reference there.
+
+## Open conflicts (ask me; don't choose)
+Between what I confirmed on 2026-11-28 and what `docs/kartel-record.md` can show:
+1. "~$240K closed revenue": I confirmed it; the record supports $86,250 that I closed, plus paper
+   and collections on a $180,000 contract Kevin held.
+2. "About $1M of pipeline from the September launch": I confirmed it; the record shows $429,600.
+3. "$2.8M+ pipeline": which definition, and what is the number under it?
+4. "Four contracts since launch": which four?
+5. Prestige: named as a closed contract; not signed as of 2026-11-28.
+6. "25 hours a week to minutes", "99% CRM accuracy", "95% fewer fixes": where do they come from?
+7. "First non-founder revenue hire": who were the other HubSpot deal owners?
+8. "Qualified Founder program, 8+ enterprise brands": what is the count from?
+9. Which document, if any, uses "Head of GTM"?
+Other:
+10. Meeple commits: 1,400+ (site) or ~1,590 since 2026-10-29 (technical record)?
+11. Launch campaigns: paid media, email and LinkedIn (resume) or email and influencer (site)?
+12. Are [B8] and [B13] the same company?
+13. Disney start: the site's summary line says 2020–2025 (it counts the internship); the title
+    dates are Jun 2021 – Oct 2025.
+14. Which of the brands in [B14] were real pitches I can name?
+
+## Changelog
+- v1 2026-11-28: created from my-context v12 (resume bullets, canonical numbers, claims to keep
+  tight), emmetreilly.com, the ElevenLabs PMM resume and Emmet in chat. Ids B1–B14 kept; B15–B23
+  new.
+- v2 2026-11-28: Emmet settled four conflicts: $2.8M+ / ~$240K, "first non-founder revenue
+  hire", 370K+ song views, and Lawrence Piano is his artist name but is never mentioned.
+- v3 2026-11-28: linked docs/kartel-record.md (evidence status per Kartel claim, and its status
+  wins), docs/meeple and docs/Personal GTM System.md; added [B24]; open conflicts now list the
+  claims the evidence record does not support.
+- v4 2026-11-28: Emmet chose to write only what docs/kartel-record.md supports. Canonical Kartel
+  numbers replaced; unsupported figures listed as off resumes until evidence is added.
+- v5 2026-11-28: [B25] sales coordinator to GTM lead, from the Kartel record.
+- v6 2026-11-29: [B25] what I was first hired to do, from Emmet in chat.
+- v7 2026-11-29: [B12] Meeple launch month; voice cloning and account syncing noted as not in the technical record.
