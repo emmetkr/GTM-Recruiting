@@ -96,7 +96,7 @@
 ### Adam's flags and the prepared answer for the next round (under 45 seconds each)
 
 **The eight years (stated).**
-"I have about five years on technical products and one of them selling. In that year I took about 460 external meetings, owned 100+ deals and closed six, and I ran every deal from first touch to close because I was the sales team. Before that I spent four years at Disney Streaming as a technical project manager, embedded with the engineering teams. So I can talk with a founder about what they're building and I can carry the deal. Is the eight years a level requirement for Strategics, or is it standing in for something I can show you?"
+"I have about five years on technical products and one of them selling. In that year I took about 460 external meetings, owned 100+ deals and closed six, and I ran every deal from first touch to close because I was the sales team. Before that I spent four years at Disney Streaming as a technical project manager, embedded with the engineering teams. So I can talk with a founder about what they're building and I can carry the deal. Is the eight years a hard rule for this level, or is it standing in for something I can show you?"
 
 **Can you close (Adam's criterion; I gave no story).**
 "LA Tourism & Convention Board is the clean example. I ran it from first touch to a signed contract. On Newell Brands I ran the paper and the account through a six-month pilot. Six closed deals in the year, with no sales team behind me."
@@ -119,14 +119,50 @@
 - **Posting:** Account Director, Startups Expansion (confirmed by me, 2026-11-30): https://jobs.ashbyhq.com/openai/72c497c3-0350-42d6-b538-abd9e9af9041. San Francisco or New York, hybrid 3 days a week. Listed pay: $405K salary, equity, commission. It asks for "8+ years selling platform-as-a-service, cloud, or other API products" and says "Own a consumption revenue target" and "Manage consumption revenue forecasts." Adam called the org "strategic startups" on the call.
 - **To find out:** Whether I have applied. Level. What the ecosystem and core roles are and who hires for them. The process after Adam's message. Adam's exact title and pronouns. Whether this is a quota role, since my-context says pure quota-carrying AE is not the target.
 
+## Fit against the posting (read 2026-11-30)
+
+Verdict: this exact seat is a stretch; the team is a good fit. The reroute Adam floated is probably the better outcome.
+
+Against me:
+- "8+ years selling platform-as-a-service, cloud, or other API products." I have about one year of selling, and it was a SaaS product sold to brands. My context file lists the developer motion as new to me.
+- "Own a consumption revenue target" and "Manage consumption revenue forecasts." A quota seat on usage-based revenue. My context file says pure quota-carrying AE is not the target and names usage-based pricing as my weak spot.
+- It is an expansion role: "Manage a portfolio of startups accounts... a comprehensive account plan." Most of what I pitched was new business and building.
+- Level. Listed salary is $405K plus commission and equity. My record is six closed deals in a year.
+
+For me:
+- "Preferably as either a founder of a startup, an employee of a startup." I am both.
+- "Working directly with C-level executives and startup founders" and "Communicating technical concepts." Disney and Kartel both back that up.
+- "Are a builder... building strong systems and processes from the ground up." My strongest match, and what Adam reacted to.
+- Newell is my one account-growth story (six-month pilot, weekly exec syncs, two upsells opened). I didn't use it.
+
+## Coaching note (added 2026-11-30, after talking it through)
+
+Being human worked. Adam picked my DM out of a viral post, said "I think there's something here" and offered next steps without being asked. Getting to know Adam (AWS, Fortnite) is part of an intro chat with a possible manager, and it stays. The rubric gives rapport 10 points of 100, which undercounts it for a 15-minute intro chat; read the 57 with that in mind.
+
+Three moments to change next time. None of them cost any warmth:
+
+1. **Don't open with the gap.** I said "if you get past the eight years" at 01:04, before Adam had raised it. Let them raise it, then answer once.
+2. **Don't agree when the objection lands.** At 16:36 Adam said "I just don't know about the eight year thing" and I said "yeah" and offered to take another role. One sentence instead: "Fair. I have one year of selling, with six closed deals, and I ran every deal from first touch to close. Is the eight years a hard rule for this level, or is it standing in for something I can show you?"
+3. **Ask about the other teams.** When Adam mentioned ecosystem and core: "Which team, who runs it, and is it the same process?"
+
+Smaller things, for a longer round:
+- Answer the question asked in one sentence before the story. Adam asked what I'm looking for, what motivates me and why this role.
+- Play their criteria back. Adam named three: technical sellers who hold a room with founders, prioritization, closing.
+- Talk about their customer: how a startup builds on the API and how its usage grows.
+- Close with "what's the next step, and when should I expect it?" and drop "I'd love to stay in touch regardless."
+
 ## Next steps
 
 - [ ] **2026-11-30:** Send the thank-you (draft below, also in `drafts/2026-11-30-openai-thank-you.md`). Email adsmith@openai.com (from Adam's calendar invite) or the LinkedIn thread where this started.
 - [ ] **2026-12-01, by about 3:30 PM PT:** Adam's message with next steps is due. Nothing from Adam in Gmail as of 2026-11-30.
+- [ ] **When it comes:** if it is a reroute, ask which team, who runs it and whether it is the same process before saying yes. Ask whether to apply through the posting or wait for recruiting; no application is on record.
 - [ ] **2026-12-03:** If nothing has come, one short nudge on LinkedIn.
-- [ ] **Before the next round:** Find and save the posting. Decide whether I want a quota-carrying Account Director seat or the reroute. Rehearse the four answers above to under 45 seconds.
+- [ ] **By 2026-12-02:** Decide whether I want a quota-carrying Account Director seat or the greenfield / core team, and update `my-context` either way.
+- [ ] **Before the next round:** Write the prep file. Lead with Newell as the account-growth story. Have one view on how a startup grows its usage on the API.
+- [ ] **Before the next round:** Pick one real example of something I dropped on purpose, for the prioritization answer, and add it to `docs/career-record.md`.
 - [ ] **Before the next round:** Settle the Prestige line and The Masked Singer claim in `docs/career-record.md`. Both are now on a recording with a hiring manager.
-- [ ] **Before the next round:** Write the prep file. This call had none.
+- [ ] **Before the next round:** Rehearse the three moments above and the four prepared answers to under 45 seconds.
+- [ ] **This week:** Fix the GitHub push. `git push` returns "Repository not found" for emmetkr/GTM-Recruiting.
 
 ---
 
@@ -140,7 +176,7 @@
 >
 > What stuck with me was why you left AWS: you'd rather build the playbook than operate one. That's the job I've had for the past year, and it's why your team is the one I want to be on.
 >
-> On the eight years, here is my selling record in one line: about 460 external meetings in a year, owned 100+ deals, closed six, and ran every deal from first touch to close. If Strategics needs more years than that, I'd like to hear which of the Core or Ecosystem teams you'd point me to and who I should talk to there.
+> On the eight years, here is my selling record in one line: about 460 external meetings in a year, owned 100+ deals, closed six, and ran every deal from first touch to close. If the Startups Expansion role needs more years than that, I'd like to hear which of the Core or Ecosystem teams you'd point me to and who I should talk to there.
 >
 > Looking forward to your note on next steps!
 >
