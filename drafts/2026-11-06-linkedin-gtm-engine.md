@@ -1,5 +1,7 @@
 # LinkedIn post: gtm-engine (open-source GTM skeleton for founders)
 
+
+Update 2026-12-01: post deleted. Luke objected and said the gtm-engine system is Kartel IP. Do not repost or reuse.
 Status: draft, not posted. Repo has no GitHub remote yet; needs a public link before this goes up.
 Sources: ~/Desktop/gtm-engine README.md, SETUP.md, STACK.md, CLAUDE.md; my-context [B1].
 Rewritten 2026-11-06 with the ASD-STE100 skill (STE-flavored mode).

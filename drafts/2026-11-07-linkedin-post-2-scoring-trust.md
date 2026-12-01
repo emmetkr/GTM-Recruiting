@@ -1,5 +1,7 @@
 # LinkedIn post 2: how to score a call so the rep trusts the number
 
+
+Update 2026-12-01: post deleted. Luke objected and said the gtm-engine system is Kartel IP. Do not repost or reuse.
 Status: draft, scheduled to post 2026-11-08 late morning PT. First comment: link to RUBRIC.md. Follow-up to drafts/2026-11-06-linkedin-gtm-engine.md (30k impressions
 by 2026-11-07). Built from the comment thread question about disputed scores.
 Sources: gtm-engine .claude/skills/sales-call-scorer/RUBRIC.md (stage blocks, qualified-out rule,
