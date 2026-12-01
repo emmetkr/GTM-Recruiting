@@ -102,6 +102,10 @@ Adweek and AdExchanger (site). First non-founder revenue hire.
   $5M to $10M in ARR. The larger participants are $50M to $500M companies (my estimate, by name;
   not on file per company). Travelpro and University of Virginia: I ran their trials (said
   2026-11-30), though HubSpot lists another owner.
+  Public revenue (looked up 2026-11-30): Prestige Consumer Healthcare $1,088.7M, fiscal year
+  ended 2026-03-31 (SEC 8-K exhibit 99.1); Holley $613.5M net sales, 2025 (10-K); The Joint Corp
+  $54.9M revenue, 2025 (earnings release 2026-03-12). ARR applies only to subscription companies
+  (Olive); use revenue for the rest. Range on the resume: "$5M ARR startup to $1B+ public company".
 - [B27] Built go-to-market systems like the Kartel engine inside friends' startups (said 2026-11-30).
   Which companies and what was built: not on file.
   Also (said 2026-11-30): I help founders build Claude and ChatGPT into their systems, and I build
