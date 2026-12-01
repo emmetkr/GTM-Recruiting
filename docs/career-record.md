@@ -1,4 +1,4 @@
-# Career record (v7, 2026-11-29)
+# Career record (v8, 2026-11-30)
 
 The one place my career facts live: every role, what I did, the numbers and where each fact came
 from. Resumes, cover letters, application answers, prep and outreach all draw from this file and
@@ -40,7 +40,9 @@ Adweek and AdExchanger (site). First non-founder revenue hire.
   against the playbook, updates deals, drafts follow-ups and sequences, generates proposals and
   briefs leadership weekly. Site adds contract creation and invoices. Tools: HubSpot, Clay, lemlist,
   Tactiq, Claude Code, plus GitHub, Vercel, Calendly, Slack, Gmail, DocuSign (site). Source: resume,
-  site.
+  site. "25 hours a week to minutes" confirmed by me 2026-11-30 (said); no measurement document on file.
+  Kartel sells a platform with data credits and generative credits in its offers; not usage-based
+  pricing, but each offer maps the use case to credits (said 2026-11-30).
 - [B2] Launch. Launched the platform in September 2026. I designed, wrote and coded everything on
   kartel.ai myself (1,000+ commits) and made the videos (said 2026-11-28). The site includes the
   interactive product demo, onboarding flows and case studies with demo-booking attribution (site).
@@ -60,17 +62,37 @@ Adweek and AdExchanger (site). First non-founder revenue hire.
 - [B3] Customer success. Ran Newell Brands' six-month pilot: trained its Outdoor division, held
   weekly exec syncs, resolved a product-accuracy gap with a custom workflow built with engineering
   (95% fewer fixes), and opened Marmot and Newell Canada upsells. Source: resume.
+  Pilot results, from the readout I wrote (kartel.ai/customers/newell/readout; source file
+  Kartel-Website-V2/public/customers/newell/readout/index.html, read 2026-11-30): Contigo, Bubba and
+  Coleman Bev, April to October 2026. 1,180 finished assets; kickoff to final fell from 24.8 business
+  days in May to 13.2 in July (47% faster); revision rounds per campaign 7 to 3; 4.3x monthly volume
+  Jul-Sep against Apr-Jun; 502 assets in September; 9M+ impressions on Bubba's "What's in my bag".
+  Custom workflows: Bubba product integrity, 95% less time spent; logo and promo swaps, 10x output
+  per artist; Variant Engine, 1 approved asset to 50 channel-ready variants. These are the pilot's
+  results as a team; I ran the account and wrote the readout.
 - [B4] Sales. Closed the first enterprise contracts: Newell Brands, Prestige Consumer Healthcare,
   LA Tourism & Convention Board. About 350 consultative enterprise meetings; every deal from first
   touch to close, incl. Prestige procurement with Horizon Media's VP of Business Development. I was
   the sales team (said 2026-11-28). Source: resume.
+  In my words (said 2026-11-30): consultative sales of agentic products into companies of all sizes,
+  from small and mid-sized businesses to enterprise accounts. Customer success manager on Newell
+  Brands, Kartel's first enterprise pilot. Prestige: ten or more meetings from 2026-08-04, budget
+  approved 2026-09-16, not signed (docs/kartel-record.md section 5).
 - [B16] Positioning and packaging. Repositioned Kartel from services to SaaS: rebuilt the
   positioning, pricing and case studies, and converted one-off projects into software pilots with
   Fortune 1000 companies. Source: resume of 2026-11-23.
 - [B17] Sales assets. A canonical sales repo, an objection library drawn from the ~350 meetings,
   Kartel Academy for customer training, and call scoring against the playbook. Source: resume.
 - [B18] Qualified Founder program. Launched it; onboarded 8+ enterprise brands ahead of purchase
-  decisions. Source: resume of 2026-11-23.
+  decisions. Source: resume of 2026-11-23. In my words (said 2026-11-30): I founded it as an approved
+  trial program for conversion. Companies get credits to prove out their use case, with me doing the
+  work on their behalf, so they upgrade to the paid subscription platform. Participants I named:
+  Olive, FarmLink, StarTech, Holley and the University of Virginia. No count on file.
+- [B27] Built go-to-market systems like the Kartel engine inside friends' startups (said 2026-11-30).
+  Which companies and what was built: not on file.
+- [B26] Holley Performance Brands: a multi-hundred-million-dollar auto parts company (said
+  2026-11-30). $192,000 deal I own, three order forms drafted (2026-10-14, 10-23, 11-20), 60% in
+  HubSpot on 2026-11-28 (docs/kartel-record.md sections 4 and 5). Not signed.
 - [B25] Progression. Joined as a sales coordinator booking meetings for Ben Kusin (signature "Sales
   Coordinator" through February 2026); account manager on Newell from February; leading
   go-to-market by mid-2026 (signature "GTM" by 2026-07-23). Source: `docs/kartel-record.md`
@@ -180,7 +202,9 @@ Production. GPA 3.5, Dean's List.
   - Website: "1,000+ commits, 50 merged pull requests".
   - Off resumes for now: $2.8M+ / $2.5M pipeline, ~$1M from the launch, ~$240K / $200K closed,
     "four contracts since launch", Prestige as a closed contract, "25 hours a week to minutes",
-    "99% CRM accuracy", "95% fewer fixes", "8+ enterprise brands".
+    "99% CRM accuracy", "8+ enterprise brands".
+  - Back on resumes, 2026-11-30: "25 hours a week to minutes" (my word) and the Newell readout
+    figures under [B3]. Say "95% less time" on one workflow, not "95% fewer fixes".
 - AI song views: 370K+ or "over 370,000". Not 350K.
 - Kartel Academy, canonical sales repo, objection library, call scoring: the enablement proof.
 
@@ -213,7 +237,8 @@ Between what I confirmed on 2026-11-28 and what `docs/kartel-record.md` can show
 3. "$2.8M+ pipeline": which definition, and what is the number under it?
 4. "Four contracts since launch": which four?
 5. Prestige: named as a closed contract; not signed as of 2026-11-28.
-6. "25 hours a week to minutes", "99% CRM accuracy", "95% fewer fixes": where do they come from?
+6. "99% CRM accuracy": where does it come from? (25 hours confirmed by me 2026-11-30; 95% is the
+   Bubba product-integrity workflow in the Newell readout.)
 7. "First non-founder revenue hire": who were the other HubSpot deal owners?
 8. "Qualified Founder program, 8+ enterprise brands": what is the count from?
 9. Which document, if any, uses "Head of GTM"?
@@ -239,3 +264,5 @@ Other:
 - v5 2026-11-28: [B25] sales coordinator to GTM lead, from the Kartel record.
 - v6 2026-11-29: [B25] what I was first hired to do, from Emmet in chat.
 - v7 2026-11-29: [B12] Meeple launch month; voice cloning and account syncing noted as not in the technical record.
+- v8 2026-11-30: Newell readout results under [B3]; Qualified Founders in my words under [B18];
+  [B26] Holley; [B27] systems for friends' startups; [B4] sales scope in my words; data and generative credits and "25 hours to minutes" confirmed under [B1].

@@ -150,9 +150,9 @@ direct-to-consumer and education. Source: folder scan on 2026-11-28; not each fi
 | "~$240K closed revenue" (or "$200K signed") | Closed-won deals I own total $86,250. The $180,000 One Horizon contract was Kevin's relationship. | Not supported as revenue I closed |
 | "Closed the first enterprise contracts: Newell, Prestige, LA Tourism" | LA Tourism signed, $24,000; Kevin and Ben led pricing. Newell: I ran the SOW, MSA and account; who closed it is not recorded. Prestige: not signed as of 2026-11-28. | Partly. Prestige must come off until signed. |
 | "Four contracts since launch" | Signed since 2026-09-01 on record: LA Tourism, and One Horizon CSE (not mine). | Not supported. I need to name the four. |
-| "Sales engine cut sales ops from 25 hours a week to minutes at 99% CRM accuracy" | The engine and bots exist and ran at volume. No measurement of 25 hours or 99% is on file. Ben questioned the grading accuracy. | Build verified, numbers not |
+| "Sales engine cut sales ops from 25 hours a week to minutes at 99% CRM accuracy" | The engine and bots exist and ran at volume. No measurement of 25 hours or 99% is on file. Ben questioned the grading accuracy. | Build verified. 25 hours confirmed by Emmet 2026-11-30 (his word, no document); 99% still not |
 | "Ran Newell's six-month pilot, trained its Outdoor division" | Verified: account lead, three brand onboardings, readout | Verified |
-| "95% fewer fixes" on Newell | No source found | Not supported until I point to one |
+| "95% fewer fixes" on Newell | Newell readout: Bubba product-integrity workflow, "95% less time spent" | Verified as "95% less time" on that workflow (2026-11-30) |
 | "Opened Marmot and Newell Canada upsells" | Both deals exist at $0, closed not won, owned by others | Partly: opened, did not close |
 | "Launch drove inbound from Omnicom, Publicis and FanDuel" | Tracy-Locke (Omnicom) $54,000 and FanDuel (no amount) are on record, both closed not won. Publicis was not checked. | Partly |
 | "Qualified Founder program, 8+ enterprise brands" | StarTech Founder plan approved 2026-10-21. No count on file. | Open |
@@ -198,3 +198,4 @@ lost deals or what I would do differently.
 
 ## Changelog
 - v1 2026-11-28: created.
+- v2 2026-11-30: 25 hours confirmed by Emmet; 95% sourced to the Newell readout.
