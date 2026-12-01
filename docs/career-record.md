@@ -81,7 +81,9 @@ Adweek and AdExchanger (site). First non-founder revenue hire.
   approved 2026-09-16, not signed (docs/kartel-record.md section 5).
 - [B16] Positioning and packaging. Repositioned Kartel from services to SaaS: rebuilt the
   positioning, pricing and case studies, and converted one-off projects into software pilots with
-  Fortune 1000 companies. Source: resume of 2026-11-23.
+  Fortune 1000 companies. Source: resume of 2026-11-23. In my words (said 2026-11-30): I built the
+  go-to-market strategy and the pipeline from nothing while Kartel moved from a production company to
+  a full SaaS product.
 - [B17] Sales assets. A canonical sales repo, an objection library drawn from the ~350 meetings,
   Kartel Academy for customer training, and call scoring against the playbook. Source: resume.
 - [B18] Qualified Founder program. Launched it; onboarded 8+ enterprise brands ahead of purchase
