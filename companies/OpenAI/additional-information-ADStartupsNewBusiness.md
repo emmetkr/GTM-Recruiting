@@ -1,4 +1,4 @@
-# OpenAI - Account Director, Startups | New Business - Additional Information (final, Emmet approved 2026-11-30)
+# OpenAI - Account Director, Startups | New Business - Additional Information (submitted 2026-11-30)
 
 Posting: https://jobs.ashbyhq.com/openai/50053f7b-c154-45af-b497-3298c826a15f
 Resume: Emmet_Reilly_Resume_OpenAI.pdf
