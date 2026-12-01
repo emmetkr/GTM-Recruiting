@@ -23,7 +23,7 @@ Voice is how a person gets into the system and how a visitor meets them. That is
 | Database and sign-in | Supabase: Postgres with pgvector (1024-dimension vectors), Supabase Auth (LinkedIn, X, Google, email link) | `supabase/` (schema plus 27 migrations) |
 | Voice | ElevenLabs: Agents (live calls), text to speech, speech to text | `lib/voice/` |
 | Language models | Claude through the Anthropic SDK. Haiku for anything live or high volume, Sonnet for profile building, card compiling and judging | `lib/profile/claude.ts`, `lib/meet-models.ts` |
-| Embeddings | Voyage, falling back to OpenAI, then OpenRouter | `lib/embeddings.ts` |
+| Embeddings | Code order: Voyage, falling back to OpenAI, then OpenAI's `text-embedding-3-small` through OpenRouter. In production (2026-11-30, from Meeple's own docs): OpenRouter is the confirmed key (Meeple `CLAUDE.md`, "Confirmed in production", Nov 23), and the enrichment funnel's embed stage is "OpenAI text-embedding-3-small via OpenRouter" (`PLAN-NOV17.md`). `VOYAGE_API_KEY` and `OPENAI_API_KEY` are listed only as "check in Vercel before relying on one". Open: confirm no Voyage key is set in Vercel production | `lib/embeddings.ts` |
 | 3D | Characters, a planet and streets exported from Lattice and driven by parameters from the page | `public/meeples/`, `lib/lattice-player.ts` |
 | Email, messages, push | Resend, Twilio (WhatsApp), Web Push | `lib/email`, `lib/whatsapp.ts`, `lib/push.ts` |
 | Analytics | PostHog | `instrumentation-client.ts` |
