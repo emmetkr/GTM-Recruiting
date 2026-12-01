@@ -1,7 +1,7 @@
 # OpenAI - Account Director, Startups | New Business - application answers (draft, not submitted)
 
 Posting: https://jobs.ashbyhq.com/openai/50053f7b-c154-45af-b497-3298c826a15f (open 2026-11-30, published 2026-11-02). Same role as https://openai.com/careers/account-director-startups-or-new-business-san-francisco/
-Resume: Emmet_Reilly_Resume_OpenAI.pdf (Emmet's own version, saved 2026-11-30 23:00; this is the one to upload). Emmet_Reilly_Resume_OpenAI_ADStartupsNewBusiness.pdf is the earlier draft.
+Resume: Emmet_Reilly_Account Director_Startups_New Business.pdf (Emmet's own version, saved 2026-11-30 23:00; this is the one to upload). Emmet_Reilly_Resume_OpenAI_ADStartupsNewBusiness.pdf is the earlier draft.
 Cover letter: Emmet_Reilly_Cover_Letter_OpenAI_ADStartupsNewBusiness.pdf (the form has no cover letter upload; its text goes in Additional Information)
 Facts from: docs/career-record.md, docs/kartel-record.md section 11, the 2026-11-28 evidence-checked resume, Adam Smith's LinkedIn message and the referral email of 2026-11-30.
 Humanizer: full pass run 2026-11-30 (skill read from disk). Voice sample: "How I write" in my-context.
