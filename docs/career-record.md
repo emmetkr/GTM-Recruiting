@@ -98,6 +98,10 @@ Adweek and AdExchanger (site). First non-founder revenue hire.
   Deals in the Trial stage in HubSpot (year-in-review deals index, 2026-11-13): The Joint Chiropractic,
   StarTech, Primetime Partners, Olive, University of Virginia, Travelpro (via MidOcean), gut.agency.
   CSE pilots for Prestige, Holley, The Joint and StarTech (docs/kartel-record.md section 2).
+  Also (said 2026-11-30): I helped define the usage model. Olive is a holistic food-scanning app with
+  $5M to $10M in ARR. The larger participants are $50M to $500M companies (my estimate, by name;
+  not on file per company). Travelpro and University of Virginia: I ran their trials (said
+  2026-11-30), though HubSpot lists another owner.
 - [B27] Built go-to-market systems like the Kartel engine inside friends' startups (said 2026-11-30).
   Which companies and what was built: not on file.
   Also (said 2026-11-30): I help founders build Claude and ChatGPT into their systems, and I build
