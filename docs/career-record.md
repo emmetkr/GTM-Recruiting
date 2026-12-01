@@ -66,7 +66,8 @@ Adweek and AdExchanger (site). First non-founder revenue hire.
   Kartel-Website-V2/public/customers/newell/readout/index.html, read 2026-11-30): Contigo, Bubba and
   Coleman Bev, April to October 2026. 1,180 finished assets; kickoff to final fell from 24.8 business
   days in May to 13.2 in July (47% faster); revision rounds per campaign 7 to 3; 4.3x monthly volume
-  Jul-Sep against Apr-Jun; 502 assets in September; 9M+ impressions on Bubba's "What's in my bag".
+  Jul-Sep against Apr-Jun ("4.3x more assets a month in the second half of the pilot"); 48,000+
+  images generated behind the 1,180 finals; 502 assets in September; 9M+ impressions on Bubba's "What's in my bag".
   Custom workflows: Bubba product integrity, 95% less time spent; logo and promo swaps, 10x output
   per artist; Variant Engine, 1 approved asset to 50 channel-ready variants. These are the pilot's
   results as a team; I ran the account and wrote the readout.
@@ -93,6 +94,9 @@ Adweek and AdExchanger (site). First non-founder revenue hire.
 - [B26] Holley Performance Brands: a multi-hundred-million-dollar auto parts company (said
   2026-11-30). $192,000 deal I own, three order forms drafted (2026-10-14, 10-23, 11-20), 60% in
   HubSpot on 2026-11-28 (docs/kartel-record.md sections 4 and 5). Not signed.
+  Came through the Qualified Founders trial. I ran a demo across several of its teams for its VP and
+  CMO (said 2026-11-30; exact titles not on file). I describe it as a "$200K ARR opportunity" (said
+  2026-11-30); HubSpot shows $192,000 and does not say whether it is annual.
 - [B25] Progression. Joined as a sales coordinator booking meetings for Ben Kusin (signature "Sales
   Coordinator" through February 2026); account manager on Newell from February; leading
   go-to-market by mid-2026 (signature "GTM" by 2026-07-23). Source: `docs/kartel-record.md`
