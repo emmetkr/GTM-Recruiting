@@ -151,22 +151,19 @@ Smaller things, for a longer round:
 - Talk about their customer: how a startup builds on the API and how its usage grows.
 - Close with "what's the next step, and when should I expect it?" and drop "I'd love to stay in touch regardless."
 
-## Next steps
+## Next steps (rewritten 2026-11-30 after Adam's message; see Outcome at the bottom)
 
-- [ ] **2026-11-30:** Send the thank-you (draft below, also in `drafts/2026-11-30-openai-thank-you.md`). Email adsmith@openai.com (from Adam's calendar invite) or the LinkedIn thread where this started.
-- [ ] **2026-12-01, by about 3:30 PM PT:** Adam's message with next steps is due. Nothing from Adam in Gmail as of 2026-11-30.
-- [ ] **When it comes:** if it is a reroute, ask which team, who runs it and whether it is the same process before saying yes. Ask whether to apply through the posting or wait for recruiting; no application is on record.
-- [ ] **2026-12-03:** If nothing has come, one short nudge on LinkedIn.
-- [ ] **By 2026-12-02:** Decide whether I want a quota-carrying Account Director seat or the greenfield / core team, and update `my-context` either way.
-- [ ] **Before the next round:** Write the prep file. Lead with Newell as the account-growth story. Have one view on how a startup grows its usage on the API.
-- [ ] **Before the next round:** Pick one real example of something I dropped on purpose, for the prioritization answer, and add it to `docs/career-record.md`.
-- [ ] **Before the next round:** Settle the Prestige line and The Masked Singer claim in `docs/career-record.md`. Both are now on a recording with a hiring manager.
-- [ ] **Before the next round:** Rehearse the three moments above and the four prepared answers to under 45 seconds.
+- [ ] **2026-11-30 or 2026-12-01:** Reply to Adam on LinkedIn (`drafts/2026-11-30-openai-reply-to-adam.md`). It replaces the thank-you below.
+- [ ] **By 2026-12-02:** Apply to Account Director, Startups | New Business through the posting, unless Adam says not to. The referral email promises a review, not a call, and an application gives recruiting something to match it to. Run `apply`.
+- [ ] **By 2026-12-02:** Decide whether I want a quota-carrying seat, and update `my-context` either way. New business fits my record better than expansion did.
+- [ ] **This week:** Find who runs new business on the Startups team and who recruits for it. Not known yet.
+- [ ] **2026-12-07:** If no recruiter has written, follow up through whoever I found, or with one line to Adam.
+- [ ] **Before a recruiter screen:** Write the prep file. Settle the Prestige line and The Masked Singer claim in `docs/career-record.md`. Pick the prioritization example. Rehearse the three moments in the coaching note.
 - [ ] **This week:** Fix the GitHub push. `git push` returns "Repository not found" for emmetkr/GTM-Recruiting.
 
 ---
 
-## Thank-you note (draft, not sent)
+## Thank-you note (draft, not sent; superseded by the reply to Adam's message)
 
 > Subject: Thanks, Adam
 >
@@ -182,3 +179,21 @@ Smaller things, for a longer round:
 >
 > Best,
 > Emmet
+
+---
+
+## Outcome: passed to recruiting for new business roles, 2026-11-30
+
+Adam, on LinkedIn, the same day:
+
+> "Hi Emmet, thank you again for the time today. I enjoyed our conversation and have passed your contact info along to our recruiting team to look at other potential roles on our Startups team focused on new business. Good luck with next steps!"
+
+Email from OpenAI Hiring Team (no-reply@openai.com), 7:44 PM, subject "Your Referral to OpenAI":
+
+> "You've been referred to OpenAI! ... Our recruiting team will review your background, and if your experience aligns with one of our open roles, a recruiter will reach out to discuss next steps."
+
+Read: the Startups Expansion seat is a no, and Adam did what was said on the call at 00:48 ("I can get you over to our recruiting team"). The referral is real and it is on file. It does not promise a conversation: "if your experience aligns." "Good luck with next steps" means Adam has handed this off.
+
+The role this points to: Account Director, Startups | New Business, https://jobs.ashbyhq.com/openai/50053f7b-c154-45af-b497-3298c826a15f (Ashby, read 2026-11-30). San Francisco or New York, hybrid 3 days. Listed pay $324K – $360K, equity, commission. It asks for "6+ years selling platform-as-a-service, cloud, or other API products" and still says "Own a consumption revenue target." The rest of the text matches the Expansion posting. Adam did not name this posting; it is the one open San Francisco role with "New Business" in the title.
+
+Adam's LinkedIn name shows pronouns beginning "(He"; the rest was cut off in my screenshot. Not confirmed.

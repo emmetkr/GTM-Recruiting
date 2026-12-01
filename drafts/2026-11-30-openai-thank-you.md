@@ -1,4 +1,4 @@
-# Thank-you to Adam Smith (OpenAI), draft, not sent
+# Thank-you to Adam Smith (OpenAI), draft, not sent. SUPERSEDED 2026-11-30: Adam wrote first; use `2026-11-30-openai-reply-to-adam.md`
 To: adsmith@openai.com (from Adam's calendar invite, 2026-11-25). Or send it as a reply in the LinkedIn thread where this started.
 From: e@emmetreilly.com (check authuser before drafting in Gmail)
 
