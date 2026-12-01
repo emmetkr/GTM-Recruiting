@@ -102,6 +102,7 @@ Adweek and AdExchanger (site). First non-founder revenue hire.
   $5M to $10M in ARR. The larger participants are $50M to $500M companies (my estimate, by name;
   not on file per company). Travelpro and University of Virginia: I ran their trials (said
   2026-11-30), though HubSpot lists another owner.
+  Said 2026-11-30: I modeled the program on Carles Reina's go-to-market at ElevenLabs.
   Public revenue (looked up 2026-11-30): Prestige Consumer Healthcare $1,088.7M, fiscal year
   ended 2026-03-31 (SEC 8-K exhibit 99.1); Holley $613.5M net sales, 2025 (10-K); The Joint Corp
   $54.9M revenue, 2025 (earnings release 2026-03-12). ARR applies only to subscription companies
@@ -110,7 +111,7 @@ Adweek and AdExchanger (site). First non-founder revenue hire.
   Which companies and what was built: not on file.
   Also (said 2026-11-30): I help founders build Claude and ChatGPT into their systems, and I build
   go-to-market plans and open-source them. My open-source go-to-market engine got tens of thousands
-  of impressions (exact count and where: not on file).
+  of impressions (exact count and where: not on file). Said 2026-11-30: "a recent LinkedIn open-source repo gained over 40,000 views" (LinkedIn post; screenshot not on file).
 - [B26] Holley Performance Brands: a multi-hundred-million-dollar auto parts company (said
   2026-11-30). $192,000 deal I own, three order forms drafted (2026-10-14, 10-23, 11-20), 60% in
   HubSpot on 2026-11-28 (docs/kartel-record.md sections 4 and 5). Not signed.
