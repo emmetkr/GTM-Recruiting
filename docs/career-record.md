@@ -71,6 +71,8 @@ Adweek and AdExchanger (site). First non-founder revenue hire.
   Custom workflows: Bubba product integrity, 95% less time spent; logo and promo swaps, 10x output
   per artist; Variant Engine, 1 approved asset to 50 channel-ready variants. These are the pilot's
   results as a team; I ran the account and wrote the readout.
+  2026-11-30: I said I was the customer success manager on Newell, not the builder of the workflows;
+  the workflow claim above is under review.
 - [B4] Sales. Closed the first enterprise contracts: Newell Brands, Prestige Consumer Healthcare,
   LA Tourism & Convention Board. About 350 consultative enterprise meetings; every deal from first
   touch to close, incl. Prestige procurement with Horizon Media's VP of Business Development. I was
@@ -84,6 +86,8 @@ Adweek and AdExchanger (site). First non-founder revenue hire.
   Fortune 1000 companies. Source: resume of 2026-11-23. In my words (said 2026-11-30): I built the
   go-to-market strategy and the pipeline from nothing while Kartel moved from a production company to
   a full SaaS product.
+  Scope in my words (said 2026-11-30): I built the sales process and system from zero to one, and I
+  run all of it: strategy, pipeline, pitching, account management, the tracking system and invoicing.
 - [B17] Sales assets. A canonical sales repo, an objection library drawn from the ~350 meetings,
   Kartel Academy for customer training, and call scoring against the playbook. Source: resume.
 - [B18] Qualified Founder program. Launched it; onboarded 8+ enterprise brands ahead of purchase
@@ -91,8 +95,14 @@ Adweek and AdExchanger (site). First non-founder revenue hire.
   trial program for conversion. Companies get credits to prove out their use case, with me doing the
   work on their behalf, so they upgrade to the paid subscription platform. Participants I named:
   Olive, FarmLink, StarTech, Holley and the University of Virginia. No count on file.
+  Deals in the Trial stage in HubSpot (year-in-review deals index, 2026-11-13): The Joint Chiropractic,
+  StarTech, Primetime Partners, Olive, University of Virginia, Travelpro (via MidOcean), gut.agency.
+  CSE pilots for Prestige, Holley, The Joint and StarTech (docs/kartel-record.md section 2).
 - [B27] Built go-to-market systems like the Kartel engine inside friends' startups (said 2026-11-30).
   Which companies and what was built: not on file.
+  Also (said 2026-11-30): I help founders build Claude and ChatGPT into their systems, and I build
+  go-to-market plans and open-source them. My open-source go-to-market engine got tens of thousands
+  of impressions (exact count and where: not on file).
 - [B26] Holley Performance Brands: a multi-hundred-million-dollar auto parts company (said
   2026-11-30). $192,000 deal I own, three order forms drafted (2026-10-14, 10-23, 11-20), 60% in
   HubSpot on 2026-11-28 (docs/kartel-record.md sections 4 and 5). Not signed.
