@@ -22,7 +22,7 @@ That is the work this role needs: learning in the field which use cases win, the
 
 The hardest problem I've had was selling Kartel AI as a software platform to buyers who knew us as a production company.
 
-Kartel started as an AI production studio. It was the first company to put AI-generated content on national television, on Fox's The Masked Singer, and production work for Fox and Newell Brands brought in millions in revenue. When we pivoted to a SaaS product, those same wins made buyers think we were a video production shop. The job was to market Kartel as a marketing strategy engine built on proprietary data from 30 million U.S. consumers, move the company away from one-off production work, and land subscription clients for our new core product.
+Kartel started as an AI production studio. It was the first company to put AI-generated content on national television, on Fox's The Masked Singer, and production work for Fox and Newell Brands brought in millions in revenue. When we pivoted to a SaaS product, those same wins made buyers think we were a video production shop. The job was to market Kartel as a marketing strategy engine built on proprietary data from 30 million U.S. consumers, move prospects away from one-off production projects, and land subscription clients for our new core product.
 
 Buyers were wary of AI too: by 2026 most enterprise teams had sat through dozens of AI pitches and came in with questions about trust, security, legal and data. And we were still working out our own process: how to qualify a deal, and what a standard pilot and price should be.
 
