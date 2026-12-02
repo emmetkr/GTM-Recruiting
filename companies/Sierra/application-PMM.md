@@ -43,21 +43,21 @@ No cover letter upload on the form.
 
 ## Anything else? (Optional)
 
-Draft of 2026-12-02, built from Emmet's words in chat. Humanizer: run.
+Emmet's own draft of 2026-12-02, touched up. Humanizer: run. The Newell password is left out of this file; Emmet adds it in the form.
 
 I'd rather show you the work than describe it:
 
-- kartel.ai - I built everything on this site myself: the positioning, copy, design, code, videos, product demo and case studies
-- lookbook.kartel.ai/decks/kartel-lookbook/index.html - the presentation software I built, with the sales decks I made in it
-- kartel.ai/cse/case-studies - the customer case study pages I made and shared
-- lookbook.kartel.ai/decks/kartel-x-gap-2026-10-29-e484/index.html - the pitch deck I built for Gap's CMO, Fabiola Torres
-- kartel.ai/customers/newell/readout - the six-month pilot readout I wrote for Newell Brands
-- emmetreilly.com - my own site, built around a voice agent that answers questions about my background
-- meeple.chat - a networking community I built for fun, where AI agents arrange introductions both people approve
+- https://kartel.ai - I built everything on this site myself: the positioning, copy, design, code, videos, product demo and case studies. It had two jobs: give us a presentable landing page for new investment, and launch our flagship strategy product. The site alone has driven over $1 million in pipeline.
+- https://kartel.ai/cse/case-studies - the customer case study pages I made and shared with clients
+- https://lookbook.kartel.ai/decks/kartel-x-gap-2026-10-29-e484/index.html - the pitch deck I built for Gap's CMO, Fabiola Torres
+- https://kartel.ai/customers/newell/readout - the six-month pilot readout I wrote for Newell Brands (password: [add])
+- https://lookbook.kartel.ai/decks/kartel-lookbook/index.html - the presentation software I built, with the sales decks I made in it
+- https://emmetreilly.com - my own site, built around a voice agent that answers questions about my background
+- https://meeple.chat - a networking community I built for fun, where AI agents arrange introductions both people approve
 
-Why Sierra: I'm passionate about building agents for industries. In a year of consultative sales at Kartel I trained brand teams to use AI and trained a platform to hold context about their brand and their roles. I saw the work trending toward what Sierra builds, and that's the product I want to market.
+Why Sierra: I'm passionate about building agents for industries. In a year of consultative sales at Kartel I trained brand teams to use AI and trained a platform to hold context about their brand and their roles. I believe the next few years will be transformative in how people work with agents day to day, and I want to support the mission to redefine how businesses run.
 
-I also love your outcome-based pricing. At Kartel I created a credit-based trial so companies could prove a use case before they bought, and I've wanted to work at a company that gets paid when the customer gets the outcome.
+I also love your outcome-based pricing. At Kartel I created a credit-based trial so companies could prove a use case before they bought. As someone who has built a GTM system, I believe it's the most advantageous (and boldest) model for client adoption.
 
 I'm based in Los Angeles and open to relocating to San Francisco.
 
