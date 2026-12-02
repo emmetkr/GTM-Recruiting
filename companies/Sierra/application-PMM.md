@@ -43,11 +43,18 @@ No cover letter upload on the form.
 
 ## Anything else? (Optional)
 
-For the past year I've done the work this role describes at Kartel AI, a seed-stage company where I'm the first non-founder revenue hire. I positioned and priced the platform during its pivot from services to SaaS, launched it in September and wrote and coded the website myself. I also built the system our sales decks are made in: 18 decks share one template and one product glossary, and a new client deck publishes in about 90 seconds.
+Draft of 2026-12-02, built from Emmet's words in chat. Humanizer: run.
 
-I built Kartel's sales system with our CTO on Claude Code, and outside work I built Meeple.chat solo in under a month. Members train an AI agent by voice and the agents arrange introductions both people approve.
+I'd rather show you the work than describe it:
 
-I'm based in Los Angeles and open to working in person in San Francisco.
+- kartel.ai - the website I positioned, wrote and coded for the Creative Strategy Engine launch
+- kartel.ai/customers/newell/readout - the six-month pilot readout I wrote for Newell Brands
+- emmetreilly.com - my own site, built around a voice agent that answers questions about my background
+- meeple.chat - a networking community I built solo, where AI agents arrange introductions both people approve
+
+Why Sierra: I'm passionate about building agents for industries. In a year of consultative sales at Kartel I trained brand teams to use AI and trained a platform to hold context about their brand and their roles. I saw the work trending toward what Sierra builds, and that's the product I want to market.
+
+I'm based in Los Angeles and open to relocating to San Francisco.
 
 ## To check before submitting
 - Four figures on the resume are ones docs/career-record.md lists as off resumes since 2026-11-28: "~$1M of $2.8M+ pipeline", "~$240K in closed revenue", "8+ enterprise brands", "99% CRM accuracy". Emmet to decide.
