@@ -10,9 +10,9 @@ Humanizer: full pass run 2026-11-28, and again on the first answer 2026-11-29 (s
 
 Voice is becoming the way people use technology and the way they talk to companies. ElevenLabs is in a rare position: its agents sit inside the core functions of its clients, changing how they sell, how they serve customers and how they run their operations.
 
-I care about that mission because I've seen what agents do for a business. I've watched them change the work of our client teams and our own day-to-day operations at Kartel, and I build with them in my free time, so I see how fast the models are improving.
+I care about that mission because I've seen what agents do for a business. I've watched them change the work of our client teams and our own day-to-day operations at Kartel. I also build with them in my free time, so I see how fast the models are improving.
 
-I've worked in media and voice technology my whole career, from the media-engineering team behind Disney+ to AI music with 370K+ views on TikTok, and Meeple.chat, which I built on ElevenLabs Agents.
+I've worked in media and voice technology my whole career, from the media-engineering team behind Disney+ to AI music with 370K+ views on TikTok to Meeple.chat, which I built on ElevenLabs Agents.
 
 At Kartel I do both halves of this job: I sell consultatively to enterprise teams across 100+ deals in ten industries, and I run the product marketing. I built the flywheel that lets the two work together. In about 460 sales meetings this past year, I pressure-tested our messaging and turned what I learned into new positioning, decks, demos and case studies that drove revenue.
 
@@ -22,7 +22,7 @@ I'm excited to apply the same system to selling Agents across industries for Ele
 
 The hardest problem I've had was selling Kartel AI as a software platform to buyers who knew us as a production company.
 
-Kartel started as an AI production studio. It was the first company to put AI-generated content on national television, on Fox's The Masked Singer, and production work for Fox and Newell Brands brought in millions in revenue. When we pivoted to a SaaS product, those same wins made buyers think we were a video production shop. The job was to market Kartel as a marketing strategy engine built on proprietary data from 30 million U.S. consumers, move prospects away from one-off production projects, and land subscription clients for our new core product.
+Kartel started as an AI production studio. It was the first company to put AI-generated content on national television, on Fox's The Masked Singer, and production work for Fox and Newell Brands brought in millions in revenue. When we pivoted to a SaaS product, those same wins made buyers think we were a video production shop. The job was to position Kartel as a marketing strategy engine built on proprietary data from 30 million U.S. consumers, move prospects away from one-off production projects, and land subscription clients for our new core product.
 
 Buyers were wary of AI too: by 2026 most enterprise teams had sat through dozens of AI pitches and came in with questions about trust, security, legal and data. And we were still working out our own process: how to qualify a deal, and what a standard pilot and price should be.
 
@@ -30,7 +30,7 @@ Kartel hired me in October 2025 to clean up the CRM and support sales ops. Withi
 
 To keep that pace, I learned to build with AI. With Claude Code I built the interactive Creative Strategy Engine demo on kartel.ai's homepage and Kartel Lookbook, a deck system that creates a branded client deck in about 90 seconds.
 
-We launched the Creative Strategy Engine in September 2026 on a site I designed, wrote and coded myself (1,000+ commits). The launch brought in about $1M in pipeline, including inbound from Omnicom, Publicis and FanDuel, and the LA Tourism & Convention Board signed a six-month platform contract in October.
+We launched the Creative Strategy Engine in September 2026 on a site I designed, wrote and coded myself (1,000+ commits). The launch brought in about $1M in pipeline, including inbound from Omnicom, Publicis and FanDuel. In October, the LA Tourism & Convention Board signed a six-month platform contract.
 
 ## To check before submitting
 - Evidence pass 2026-11-28: every Kartel claim here was checked against docs/kartel-record.md. Humanizer full pass run the same day.
