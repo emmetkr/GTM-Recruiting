@@ -16,6 +16,11 @@ Agent instruction pages: Job Search Scout 4075f51d536681c1a1aac2e9e86af022, Outb
 
 ## Stages (Applications)
 Drafting → Reached out → Applied → Screen → Interviewing → Offer → Accepted / Rejected / Withdrawn.
+Stalled (added 2026-12-02): a deal in Reached out or Applied with no response for 14 days and no
+future next step. It carries a "Stalled reason" and goes back to its real stage when a reply or a
+call comes in. "Last activity" is the date the rule counts from; set it whenever a deal is touched.
+The rule is applied at the start of each session (sessions/START-HERE.md) and in pipeline-review;
+the text to add it to the Inbox Tracker routine is in docs/inbox-tracker-additions.md.
 Emailing a recruiter is "Reached out", not "Applied". Applied only when a real application exists
 (LinkedIn Easy Apply counts, even with no confirmation email).
 
@@ -70,3 +75,12 @@ and must be refreshed when a stage changes.
   outbound is (see the OUTBOUND-PLAN page under Meeple in Notion). The Outbound Connector routine
   already adds Suggested contacts on Mondays and Thursdays; this would go further.
 - A Companies database (accounts) that Deals, Contacts, Leads and Calls all relate to.
+
+## How the Scout learns (built 2026-12-02)
+`.claude/skills/job-recommender/scripts/picks.py` keeps every action and outcome in
+`state/verdicts.jsonl` (applied +3, shortlist +2, open +1, pass -2, screen +5, interview +7,
+offer +9, rejected -3, averaged per trait). `picks.py export` prints the result as text, and that
+text lives on the Scout's Notion page under "Learned preferences", with rules above it for moving
+Fit up or down by 1. The Scout reads its page each run, so the section must be replaced by hand
+(from a session) whenever an outcome is recorded. The apply, intake and pipeline-review skills each
+say to do this.

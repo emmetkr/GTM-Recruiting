@@ -8,3 +8,9 @@ as the voice sample. It never overrides CLAUDE.md non-negotiables 1 and 3: no ne
 reworded claims. Say in the reply that the humanizer pass was run. Tasks with no writing skip this.
 
 Chats: a Stop hook (.claude/hooks/save-chat.py) saves each chat to sessions/chats/ after every turn.
+
+Stalled deals: once per session, before other pipeline work, check Notion Applications. Any row in
+Reached out or Applied whose "Last activity" is 14 or more days old, with no reply on file and no
+"Next step date" in the future, moves to Stage = Stalled with a one-line "Stalled reason" (who went
+quiet, since when, what was never followed up). Set "Last activity" whenever a deal is touched. A
+reply or a booked call moves a Stalled deal back to its real stage. Tell me which deals you moved.

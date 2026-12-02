@@ -94,10 +94,19 @@ audio and music AI; go-to-market tools; AI platforms), read from their own board
      roles disappeared, and what took the empty place.
    A reaction to a role that came from somewhere else (pasted, LinkedIn) is recorded too: add a
    line to `state/verdicts.jsonl` with the same fields.
-4. `picks.py learned` shows what I have said outright and what my actions add up to. Stated rules
+4. **Record outcomes, in the same turn, without being asked.** When a role I went after moves
+   (a screen is booked or held, an interview, an offer, a rejection), run
+   `picks.py outcome "<Company>" <screen|interview|offer|rejected> "<what happened>" [--role "<words>"]`.
+   A screen counts +5, an interview +7, an offer +9, a rejection -3, each as its own line. If the
+   rejection came with a reason, name the trait it is about (`--trait "function: enablement"`) so
+   only that is counted against. For a role with nothing on file, add `--title`, `--field`, `--loc`,
+   `--arr`, `--years`. Then run `picks.py export` and replace the "Learned preferences" section on
+   the Notion page "Agent: Job Search Scout" (4075f51d536681c1a1aac2e9e86af022) with what it prints.
+   The Scout is a cloud routine and cannot read this folder; that section is how it learns.
+5. `picks.py learned` shows what I have said outright and what my actions add up to. Stated rules
    live in `state/preferences.json`; `picks.py forget "<trait>"` undoes one. A rule that should
    outlive this list (a kind of work I never want) is proposed for `BRIEF.md` and added only if I agree.
-5. A company I mention liking goes on the list: `picks.py add <system> <board name> "<Company>" "<field>"`
+6. A company I mention liking goes on the list: `picks.py add <system> <board name> "<Company>" "<field>"`
    (find the board with `boards.py scan`).
 
 ## Optional sources (only when I ask to look wider)

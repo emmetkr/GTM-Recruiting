@@ -83,6 +83,10 @@ description: >
   120 words: applied today, the one thing from my background that matches their team, one
   link, one ask. I send it.
 
+- Recommender: record the application so it learns (`picks.py mark <n> applied` for a role from
+  my list; otherwise add a line to `.claude/skills/job-recommender/state/verdicts.jsonl`), and
+  set the linked Job Lead to Applied so it leaves "Leads to triage".
+
 ## End with
 One line per role: files made, form state (filled and read back, waiting on my Submit /
 blocked by X), any field filled by coordinates, HM found or not, draft link.

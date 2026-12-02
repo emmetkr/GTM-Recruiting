@@ -27,3 +27,14 @@ Writes: `drafts/`, `digests/YYYY-MM-DD-pipeline.md`.
 Per row: company, role, stage, status, reason with dates, the one move, draft path. Then totals
 by stage, the three moves that matter this week, and the score trend across my last calls (which
 rubric dimension to fix next).
+
+## Feed outcomes back (added 2026-12-02)
+For every Application whose Stage changed since the last review (Screen, Interviewing, Offer,
+Rejected), record it with `picks.py outcome` and refresh the Scout page's "Learned preferences"
+section with `picks.py export`. See `.claude/skills/job-recommender/SKILL.md`, section D, step 4.
+A rejection found in email counts the same as one heard on a call.
+
+## Stalled (added 2026-12-02)
+Notion now has a Stalled stage. Apply the rule in `docs/notion.md` ("Stages"): 14 days with no
+response and no future next step moves a Reached out or Applied deal to Stalled, with a one-line
+Stalled reason. For each stalled deal, draft the one follow-up or recommend closing it.

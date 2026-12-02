@@ -33,3 +33,10 @@ Reads: `my-context`, `interview-playbook`, `scoring-rubric`, the prep file and p
 SCORE (total, grade, biggest fix, delta vs last call) · what changed in Notion · draft path ·
 tasks · to find out. If I said something new about myself, propose the my-context edit; don't
 apply it.
+
+## Feed the outcome back (added 2026-12-02)
+After the scorecard and the Notion update, record how far this application has got so the job
+recommender and the Scout learn from it:
+`python3 .claude/skills/job-recommender/scripts/picks.py outcome "<Company>" <screen|interview> "<interviewer, round, score>" --role "<role words>"`
+then `picks.py export` and replace the "Learned preferences" section on the Notion Scout page.
+Details are in `.claude/skills/job-recommender/SKILL.md`, section D, step 4.

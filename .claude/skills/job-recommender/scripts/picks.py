@@ -5,7 +5,11 @@ opened, applied to and passed on.
   python3 picks.py list [--new] [--all] [--top 10]
   python3 picks.py mark <number|url> <pass|open|shortlist|applied> ["my words"]
                         [--trait "title has: influencer"]... [--hide | --lower | --raise]
+  python3 picks.py outcome "<Company>" <screen|interview|offer|rejected> ["why"] [--role "<words>"]
+                        [--trait "title has: enablement"]... [--date YYYY-MM-DD]
+                        [--title "<title>" --field "<field>" --loc "<place>" --arr "<onsite|hybrid|remote>" --years N]
   python3 picks.py learned            # what my actions and stated preferences say so far
+  python3 picks.py export             # the learned preferences as text for the Notion Scout page
   python3 picks.py forget "<trait>"   # undo a stated preference
   python3 picks.py add <ashby|greenhouse|lever> <slug> "<Company>" "<field>"
 
@@ -19,6 +23,10 @@ How it learns. Nothing hidden, no model.
   order only after two actions, so one unexplained pass cannot swing anything.
 - Order = stated preferences, then what I did (applied +3, shortlist +2, open +1, pass -2,
   averaged per trait), then the brief's starting values for traits I have not acted on.
+- Outcomes count for more than actions: a screen +5, an interview +7, an offer +9. A rejection
+  is -3. Each is its own line, so a role I interviewed for and lost still nets positive, and a
+  rejection with no screen cancels the application. A rejection with a stated reason (--trait)
+  touches only that trait, like a pass does.
 """
 import argparse, collections, concurrent.futures as cf, datetime, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -31,7 +39,10 @@ PREFS = os.path.join(STATE, "preferences.json")     # what I have said outright
 WORDSF = os.path.join(STATE, "title_words.json")    # title words learned from my reasons
 LAST = os.path.join(DATA, "last_picks.json")
 KNOWN = os.path.join(DATA, "picks_seen.json")
-WEIGHT = {"applied": 3, "shortlist": 2, "open": 1, "pass": -2}
+WEIGHT = {"applied": 3, "shortlist": 2, "open": 1, "pass": -2,
+          "screen": 5, "interview": 7, "offer": 9, "rejected": -3}       # outcomes, recorded with `outcome`
+ACTIONS = ("applied", "open", "pass", "shortlist")                        # what `mark` accepts
+OUTCOMES = ("screen", "interview", "offer", "rejected")
 WORDS = ["product marketing", "founding", "growth", "marketer", "brand", "content", "community", "partner",
          "lifecycle", "creative", "strateg", "gtm", "engineer", "lead", "senior", "head", "manager", "enterprise"]
 # Where the order starts before I have acted: the named gaps in BRIEF.md.
@@ -81,7 +92,7 @@ def gather(show_all=False, only_new=False):
     with cf.ThreadPoolExecutor(16) as ex:
         res = list(ex.map(lambda c: (c, radar.fetch_board(c["ats"], c["slug"])), comps))
     st = standing(); prefs = load_json(PREFS, {}); known = set(load_json(KNOWN, []))
-    acted = {v.get("url"): v.get("action") for v in read_jsonl(VERDICTS)}
+    acted = {v.get("url"): v.get("action") for v in read_jsonl(VERDICTS) if v.get("action") in ACTIONS}
     rows, hidden, dropped, failed = [], [], collections.Counter(), []
     for c, (ok, roles) in res:
         if not ok: failed.append(c["company"]); continue
@@ -134,10 +145,7 @@ def cmd_mark(a):
     r = top[int(a.which) - 1] if a.which.isdigit() and 1 <= int(a.which) <= len(top) else next((x for x in top + last.get("rest", []) if x["url"] == a.which), None)
     if not r: sys.exit("not in the last list shown: run `picks.py list` first, then use its number or the link")
     about = list(a.trait or [])
-    for t in about:                                        # a new title word in my reason becomes a trait from now on
-        if t.startswith("title has: "):
-            w = t[len("title has: "):].lower(); ws = load_json(WORDSF, [])
-            if w not in WORDS and w not in ws: ws.append(w); save_json(WORDSF, ws)
+    _learn_words(about)
     append_jsonl(VERDICTS, dict(date=datetime.date.today().isoformat(), action=a.action, why=a.why or "", company=r["company"],
                                role=r["title"], url=r["url"], traits=r["traits"], about=about))
     print("RECORDED  %s: %s, %s%s" % (a.action, r["company"], r["title"], (' ("%s")' % a.why) if a.why else ""))
@@ -188,6 +196,83 @@ def cmd_learned(a):
     if not low: print("   nothing yet: it has seen me apply, and pass %d time%s" % (c.get("pass", 0), "" if c.get("pass", 0) == 1 else "s"))
     once = [(t, w) for t, (w, n) in st.items() if n == 1 and w < 0]
     if once: print("Noted once, not yet acted on: %s" % "; ".join(t for t, _ in once[:8]))
+    outs = [v for v in vs if v.get("action") in OUTCOMES]
+    if outs:
+        print("How far each got:")
+        for v in outs: print("   %s  %s, %s  %s%s" % (v["date"], v["company"], v["role"][:44], v["action"], (' ("%s")' % v["why"]) if v.get("why") else ""))
+
+
+def _learn_words(about):
+    for t in about:                                        # a new title word in my reason becomes a trait from now on
+        if t.startswith("title has: "):
+            w = t[len("title has: "):].lower(); ws = load_json(WORDSF, [])
+            if w not in WORDS and w not in ws: ws.append(w); save_json(WORDSF, ws)
+
+
+def cmd_outcome(a):
+    """What happened to a role I went after. Reuses the traits saved when I applied or shortlisted."""
+    vs = read_jsonl(VERDICTS)
+    hits = [v for v in vs if v.get("company", "").lower() == a.company.lower()
+            and (not a.role or a.role.lower() in v.get("role", "").lower())]
+    about = list(a.trait or []); _learn_words(about)
+    if a.title:                                            # a role with nothing on file yet: build its traits now
+        ts = traits(a.company, a.field or "not recorded", a.title, a.loc or "", a.arr or "", a.flag or [], a.years)
+        role, url = a.title, a.url or ""
+    elif hits:
+        base = hits[-1]; ts, role, url = base["traits"], base["role"], base.get("url", "")
+        roles = sorted(set(v["role"] for v in hits))
+        if len(roles) > 1 and not a.role:
+            sys.exit("more than one role on file at %s: %s. Say which with --role." % (a.company, "; ".join(roles)))
+    else:
+        sys.exit("nothing on file for %s. Give --title and --field (and --loc, --arr, --years) so its traits can be saved." % a.company)
+    when = a.date or datetime.date.today().isoformat()
+    if any(v.get("company", "").lower() == a.company.lower() and v.get("role") == role and v.get("action") == a.result for v in vs):
+        print("ALREADY ON FILE  %s for %s, %s. Nothing added." % (a.result, a.company, role)); return
+    append_jsonl(VERDICTS, dict(date=when, action=a.result, why=a.why or "", company=a.company, role=role, url=url, traits=ts, about=about))
+    print("RECORDED  %s (%+d): %s, %s%s" % (a.result, WEIGHT[a.result], a.company, role, (' ("%s")' % a.why) if a.why else ""))
+    if about: print("COUNTED AGAINST ONLY  %s. The company, field and place are untouched." % "; ".join(about))
+    else: print("SPREAD OVER  the role's %d traits; a trait moves the order once it has two actions." % len(ts))
+    print("NEXT  run `picks.py export` and paste it into the Scout page's \"Learned preferences\" section.")
+
+
+def _plain(t):
+    k, _, v = t.partition(": ")
+    return {"title has": 'titles with "%s"' % v, "field": "companies in %s" % v, "company": v, "function": "%s-facing roles" % v,
+            "place": "roles in %s" % v, "years asked": "postings asking %s years" % v, "flag": "roles flagged: %s" % v}.get(k, t)
+
+
+def cmd_export(a):
+    """Plain text for the Notion Scout page. The Scout cannot read this folder, so it reads this."""
+    vs = read_jsonl(VERDICTS); st = standing(); prefs = load_json(PREFS, {})
+    c = collections.Counter(v.get("action") for v in vs)
+    noise = ("arrangement not stated", "function: other", "title has: manager", "title has: senior", "title has: lead", "years asked: none stated")
+    seen = [(t, w, n) for t, (w, n) in st.items() if n >= 2 and t not in noise]
+    up = sorted([x for x in seen if x[1] >= 2.0], key=lambda x: (-x[1], -x[2]))[:10]
+    down = sorted([x for x in seen if x[1] <= -1.0], key=lambda x: x[1])[:10]
+    got = collections.OrderedDict()
+    for v in vs:
+        if v.get("action") in OUTCOMES: got.setdefault("%s, %s" % (v["company"], v["role"]), []).append(v["action"])
+    print("Generated by picks.py export on %s from %d recorded actions (%s). Do not edit by hand." % (
+        datetime.date.today().isoformat(), len(vs), ", ".join("%s %d" % kv for kv in c.most_common())))
+    print("\nNever add:")
+    hide = [t for t, p in prefs.items() if p["effect"] == "hide"]
+    for t in hide: print("- %s" % _plain(t))
+    if not hide: print("- nothing yet")
+    print("\nRaise (Emmet applies to these, or got further with them):")
+    for t, w, n in up: print("- %s (%+.1f over %d actions)" % (_plain(t), w, n))
+    if not up: print("- nothing yet")
+    for t, p in prefs.items():
+        if p["effect"] == "raise": print("- %s (he said so)" % _plain(t))
+    print("\nLower (Emmet passed on these, or was rejected for them):")
+    for t, w, n in down: print("- %s (%+.1f over %d actions)" % (_plain(t), w, n))
+    for t, p in prefs.items():
+        if p["effect"] == "lower": print("- %s (he said so)" % _plain(t))
+    once = [t for t, (w, n) in st.items() if n == 1 and w < 0 and t not in hide and t not in noise]
+    for t in once: print("- %s (once so far; lower only if nothing else recommends the role)" % _plain(t))
+    if not down and not once and not any(p["effect"] == "lower" for p in prefs.values()): print("- nothing yet")
+    print("\nHow far each application got:")
+    for k, v in got.items(): print("- %s: %s" % (k, " then ".join(v)))
+    if not got: print("- no outcomes recorded yet")
 
 
 def cmd_forget(a):
@@ -209,11 +294,17 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
     l = sub.add_parser("list"); l.add_argument("--new", action="store_true"); l.add_argument("--all", action="store_true"); l.add_argument("--top", type=int, default=10)
-    m = sub.add_parser("mark"); m.add_argument("which"); m.add_argument("action", choices=sorted(WEIGHT)); m.add_argument("why", nargs="?")
+    m = sub.add_parser("mark"); m.add_argument("which"); m.add_argument("action", choices=ACTIONS); m.add_argument("why", nargs="?")
     m.add_argument("--trait", action="append"); g = m.add_mutually_exclusive_group()
     g.add_argument("--hide", action="store_true"); g.add_argument("--lower", action="store_true"); g.add_argument("--raise", action="store_true")
     sub.add_parser("learned")
+    sub.add_parser("export")
+    o = sub.add_parser("outcome"); o.add_argument("company"); o.add_argument("result", choices=OUTCOMES); o.add_argument("why", nargs="?")
+    o.add_argument("--role"); o.add_argument("--trait", action="append"); o.add_argument("--date")
+    o.add_argument("--title"); o.add_argument("--field"); o.add_argument("--loc"); o.add_argument("--arr"); o.add_argument("--url")
+    o.add_argument("--years", type=int); o.add_argument("--flag", action="append")
     f = sub.add_parser("forget"); f.add_argument("trait")
     ad = sub.add_parser("add"); ad.add_argument("ats"); ad.add_argument("slug"); ad.add_argument("company"); ad.add_argument("field")
     a = ap.parse_args()
-    {"list": cmd_list, "mark": cmd_mark, "learned": cmd_learned, "forget": cmd_forget, "add": cmd_add}[a.cmd](a)
+    {"list": cmd_list, "mark": cmd_mark, "learned": cmd_learned, "forget": cmd_forget, "add": cmd_add,
+     "outcome": cmd_outcome, "export": cmd_export}[a.cmd](a)
