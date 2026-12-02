@@ -308,6 +308,10 @@ Production. GPA 3.5, Dean's List.
 - Kartel title: "Head of GTM" on resumes, forms and in interviews. Never "Director of GTM".
   Said 2026-12-02: on the Sierra PMM resume the title line reads "Head of GTM and Product
   Marketing". For product marketing roles only unless I say otherwise.
+  Said 2026-12-02 (ElevenLabs PMM Agents resume): title line reads "GTM, Kartel AI", and the
+  summary says "At Kartel AI I ran GTM and product marketing". In my words: "I really did product
+  marketing, if not in an official capacity." The product marketing claim is made through the work
+  (positioning, launch, copy, enablement), not the title.
 - Company line (said 2026-12-02): "Seed-stage ($5.5M) AI creative strategy platform for brands."
   Say what Kartel is now; leave the pivot to the bullet that covers it.
 - Product name on resumes: Creative Strategy Engine.

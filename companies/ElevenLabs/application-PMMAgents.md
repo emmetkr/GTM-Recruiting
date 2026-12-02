@@ -41,3 +41,10 @@ We launched in September 2026. I designed, wrote and coded the site myself (1,00
 - Meeple paragraph (2026-11-29) is written from docs/meeple/HOW-MEEPLE-IS-BUILT.md sections 1, 3, 4.1, 4.2, 4.5, 4.6 and 5. Voice cloning (section 8: not wired up) and account syncing (not in the doc) are left out. "Launched in November 2026" is from Emmet, not the doc.
 - First answer (2026-11-29) is rebuilt from the 2026-11-28 version that opened "Voice is fundamentally changing how people interact with software". Removed from it: "closing four enterprise contracts since our September launch" (not supported in docs/kartel-record.md) and "C-suite buyers" (not in the record). The answers submitted with the GTM Enablement application on 2026-10-20 were not found on disk or in Gmail.
 - First answer, 2026-11-29: the enterprise-deployment paragraph and the closing paragraph are from what Emmet dictated in chat. Resting on his word, not the record: "non-technical C-suite executives", "first used an ElevenLabs agent while preparing for an interview", "landing pages" (see [B14]).
+- Resume, 2026-12-02 (ten changes after a recruiter-style review): title "GTM, Kartel AI"; summary
+  says "ran GTM and product marketing" and "I build voice agents on ElevenLabs Agents"; "designed
+  and coded the site" ([B2]); Newell bullet adds "trained its Outdoor division" ([B3]); Newell moved
+  above the multi-agent bullet; Founders folded into the pivot bullet; Meeple names ElevenLabs
+  Agents; Inserve cut; working paper added ([B11]); "Side Projects 2025 – Present"; skills lead with
+  Conversational AI Agents (ElevenLabs). Page 2 of the combined PDF adds linked work samples.
+  Previous version: resume/archive/Emmet_Reilly_Resume_ElevenLabs_PMMAgents_pre-10-changes-2026-12-02.docx
