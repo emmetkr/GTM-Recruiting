@@ -66,6 +66,8 @@ Adweek and AdExchanger (site). First non-founder revenue hire.
   studies, all of the pitches, all of the design on the website, all of the presentations, and the
   systems that built these things. "I'm really a go-to-market operator and deeply passionate about
   product marketing, using these systems to enable product marketing." (Positioning for PMM roles.)
+  Said 2026-12-02: "I'm a go-to-market operator and product marketer." I did the product marketing
+  for the launch of our core product, the Creative Strategy Engine. State it as fact, not as passion.
 - [B15] LinkedIn launch content. I created all the launch posts and ads with the CRO and co-founder
   Ben Kusin, incl. Ben's promoted launch post ("We just built the most powerful platform in the
   history of marketing") and the company ads (said 2026-11-28; posts read on LinkedIn that day).
