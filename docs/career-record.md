@@ -251,7 +251,9 @@ Embedded with the engineering teams in Media Orchestration, on BAMTech's media e
   record: `docs/meeple/HOW-MEEPLE-IS-BUILT.md`; read it before writing about Meeple.
 - [B11] Working paper: "Agents That Network While You Sleep: Memory, Judgement and Privacy in an
   Asynchronous Matchmaking System". Working notes, November 2026, 3 pages, on Meeple.
-  emmetreilly.com/media/agents-that-network.pdf.
+  emmetreilly.com/media/agents-that-network.pdf. Revised 2026-12-02 (4 pages, not yet on the site):
+  STE pass, a section on matching by intent, and a section on the seeding/enrichment flow. Source:
+  docs/meeple/paper/.
 - [B21] emmetreilly.com. Built around an ElevenLabs voice agent that answers visitors' questions
   about my background. Recruiters bring it up unprompted. Source: resume, my-context.
   Said 2026-12-02: the voice agent on emmetreilly.com and Meeple are one and the same. Never

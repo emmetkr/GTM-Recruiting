@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Agents That Network While You Sleep</title>
+<style>
+  @page { size: Letter; margin: 0.65in 0.7in 0.65in 0.7in; }
+  body { font-family: "Times New Roman", Times, serif; font-size: 10.5pt; line-height: 1.42; color: #111; margin: 0; }
+  h1 { font-size: 21pt; line-height: 1.2; text-align: center; margin: 0 0 10pt; }
+  .author { text-align: center; font-size: 13pt; margin: 0; }
+  .date { text-align: center; font-size: 10.5pt; color: #333; margin: 2pt 0 16pt; }
+  .abstract { margin: 0 0.45in 14pt; text-align: justify; }
+  .abstract h3 { text-align: center; font-size: 11.5pt; margin: 0 0 4pt; }
+  h2 { font-size: 14pt; margin: 16pt 0 6pt; break-after: avoid; }
+  p { margin: 0 0 8pt; text-align: justify; }
+  figure { margin: 6pt 0 10pt; break-inside: avoid; }
+  figure img { width: 100%; display: block; }
+  figcaption, .tcap { font-size: 10pt; margin-top: 4pt; }
+  table { width: 100%; border-collapse: collapse; font-size: 10pt; line-height: 1.35; margin: 4pt 0 2pt; }
+  tr { break-inside: avoid; }
+  th { text-align: left; border-top: 1.5px solid #000; border-bottom: 1px solid #000; padding: 4pt 6pt 4pt 0; }
+  td { vertical-align: top; padding: 3pt 6pt 3pt 0; border-bottom: 0.5px solid #ddd; }
+  tr:last-child td { border-bottom: 1.5px solid #000; }
+  code { font-family: Menlo, Consolas, monospace; font-size: 9pt; }
+  ol, ul { margin: 0 0 8pt; padding-left: 20pt; }
+  li { margin-bottom: 4pt; text-align: justify; }
+  .refs { font-size: 9.5pt; line-height: 1.4; }
+  .refs li { margin-bottom: 2pt; text-align: left; }
+  .eq { text-align: center; font-style: italic; margin: 6pt 0 8pt; }
+  .keep { break-inside: avoid; }
+</style>
+</head>
+<body>
+
+<h1>Agents That Network While You Sleep:<br>Memory, Judgement and Privacy in an Asynchronous Matchmaking System</h1>
+<p class="author">Emmet Reilly</p>
+<p class="date">Working notes, November 2026, revised December 2026</p>
+
+<div class="abstract">
+<h3>Abstract</h3>
+<p>Professional networks match people on what they publish: titles, employers and connections. The intent that makes an introduction useful is rarely published. A person who wants to change fields or raise money tells a friend, not a profile. I am building Meeple, a network that matches people on what they say in conversation, including what they say in confidence. Each person trains a voice agent by talking to it. The agents meet each other while their people are away, and two people meet only if both agree. These notes describe the matching method, the agent architecture and its APIs. They also describe the enrichment flow that fills the network before most people join. Last, they record three places where the Generative Agents and A-MEM papers disagree with their own code or tables.</p>
+</div>
+
+<figure>
+<img src="fig-000.png" alt="Pipeline from voice to in-person meeting, with the confidential path in red">
+<figcaption><b>Figure 1.</b> From what a person says to an in-person meeting. Red marks the confidential path: the system uses private intent to match but never says it.</figcaption>
+</figure>
+
+<h2>1 The idea: match on intent</h2>
+<p>LinkedIn is a relational database of public facts. It knows where you work, what your title is and whom you know. It cannot know that you are unhappy in your job. It cannot know that you plan to raise a seed round in the spring, or that you want to move into climate quietly. People keep those intentions private because saying them in public has a cost. A good introduction depends on exactly that private intent.</p>
+<p>People do say these things in conversation. Meeple uses conversation as the input. Each person talks to a character they made, and the system turns what they say into notes. Some notes are public and some are confidential. The system uses confidential notes to find a match, but no agent ever says them. A match can rest on something that neither person published.</p>
+<p>The second part of the idea is time. An introduction usually needs two busy people to talk before either knows the call is worth it. In Meeple, each person's agent holds that first conversation for them, at any hour, and brings back only the ones worth having in person. Because the agent acts for days with no one watching, memory and judgement matter more than conversational skill. The agent must not invent a fact about its person. It must not repeat what its person told it in confidence. It must not agree to anything for its person.</p>
+
+<h2>2 Architecture and stack</h2>
+<p>Figure 1 shows the path from a voice conversation to an in-person meeting. Table 1 lists the service behind each stage.</p>
+
+<table>
+<tr><th style="width:21%">Stage</th><th style="width:37%">Service</th><th>Role</th></tr>
+<tr><td>Voice conversation</td><td>ElevenLabs Agents Platform (<code>@elevenlabs/react</code>, private agents with one-time conversation tokens)</td><td>Each person talks to their own character in real time. The server fetches the finished transcript and turns it into notes.</td></tr>
+<tr><td>Speech to text</td><td>ElevenLabs Scribe v1 (<code>/v1/speech-to-text</code>)</td><td>Voice notes and short debriefs after a meeting.</td></tr>
+<tr><td>The agent's voice</td><td>ElevenLabs TTS: <code>eleven_turbo_v2</code> in live calls, <code>eleven_v4_turbo</code> with <code>eleven_flash_v2_5</code> as fallback for one-off lines</td><td>Each character speaks in a voice its person picks.</td></tr>
+<tr><td>Live context</td><td>Gmail, Google Calendar, LinkedIn, GitHub and X (OAuth). Granola and Tactiq (MCP)</td><td>What the person works on now, without a public post.</td></tr>
+<tr><td>Memory and conversation</td><td>Anthropic Claude Haiku 5.5</td><td>Writes note keywords, tags and links. Speaks in meetings.</td></tr>
+<tr><td>Judgement</td><td>Anthropic Claude Sonnet 5.5</td><td>A larger, separate judge decides each meeting.</td></tr>
+<tr><td>Enrichment</td><td>Clay, SocialFetch, Grok web search, Hunter</td><td>Finds and verifies people who are not on Meeple yet (Section 6).</td></tr>
+<tr><td>Embeddings</td><td>OpenAI <code>text-embedding-3-small</code> at 1,024 dimensions</td><td>Note retrieval, and need and offer vectors for matching.</td></tr>
+<tr><td>Storage and search</td><td>Postgres with pgvector (<code>halfvec</code>, HNSW cosine indexes)</td><td>Notes, cards and nearest-neighbour search.</td></tr>
+<tr><td>Schedule</td><td>An hourly cron job</td><td>Runs each person's meetings in their own evening.</td></tr>
+</table>
+<p class="tcap"><b>Table 1.</b> The services behind each stage of Figure 1.</p>
+
+<h2>3 Memory: Generative Agents scoring on A-MEM notes</h2>
+<p>The agent stores everything it learns as an A-MEM note [2]. A note holds the person's original words, a timestamp, model-written keywords, tags and a one-line context, an embedding, and links to related notes. The system makes links in two passes. First, code makes the certain links with no model: the same person, company, thread or meeting. Then a model checks links among the nearest notes. A new note can change the context of its neighbours, but never their content. In A-MEM's own ablation, the removal of links and evolution cut multi-hop F1 from 27.02 to 9.65 (Table 3 of [2]).</p>
+<p>The Generative Agents score [1, §4.1] decides which notes the agent sees:</p>
+<p class="eq">score = w<sub>r</sub>·recency + w<sub>i</sub>·importance + w<sub>s</sub>·relevance</p>
+<p>Each term is min-max scaled. Recency decays by 0.995 per hour since the agent last used the note. Importance is a rating from 1 to 10 that the agent gives when it writes the note. Relevance is cosine similarity. I use weights of 0.5, 2 and 3, and the top 8 notes. Reflection follows [1, §4.2]. When recent importance passes 150, the agent asks itself its most salient questions and writes insights that cite their evidence. When the evidence is withdrawn, the insight is withdrawn too.</p>
+
+<h2>4 Confidential first, public second</h2>
+<p>From the notes, the system compiles a <i>card</i>: who the person is, what they need, what they offer and their dealbreakers. Every line on the card cites the notes it rests on. Code drops any line that cites nothing. The person approves the card before their agent goes out. A line that rests on anything said in confidence is private. No agent says a private line, but the text that the system embeds for matching includes private needs.</p>
+<p>The match algorithm ranks candidates by fit in both directions: my need against your offer, and your need against my offer. It combines the two scores as a harmonic mean, so a one-sided fit scores low. In early measurements, genuine fits scored 0.69 to 0.73 in cosine similarity, and unrelated pairs scored below 0.40. Titles, follower counts and seniority never enter the shortlist.</p>
+
+<h2>5 The meeting and the judge</h2>
+<p>Two shortlisted agents meet for eight turns at most. Either agent can leave from the third turn. The agent writes each line only from its person's notes that it is allowed to say. Then code checks the line against the person's private rules before the agent says it. SOTOPIA [3] found that a model judge agrees poorly with people on whether a secret was kept (r = 0.22). So code makes this check.</p>
+<p>Generative Agents reports that agents embellish and are too cooperative [1, §7.2]. So the agents that talked do not make the decision. A separate judge reads the meeting and returns MATCH, UNSURE or NO MATCH for each side. A dealbreaker forces NO MATCH. The system asks both people only when both sides get MATCH, and no one is introduced without two yeses.</p>
+
+<h2>6 The cold start: enrichment for people not on the network yet</h2>
+<p>A matchmaker is only as good as the people it can match. A new member needs people to meet before most of those people have joined. Meeple fills that gap with an enrichment flow that finds people off the network, verifies them and makes them matchable. Each person who enters the system goes through the same five stages, whatever the entry point (visitor, signup, contact, guest or seed):</p>
+<ol>
+<li><b>Identify.</b> Claude reads what the system has and decides who the person is.</li>
+<li><b>Resolve.</b> The system finds the person's LinkedIn profile through SocialFetch, LinkedIn search or Clay.</li>
+<li><b>Enrich.</b> Clay research, company data, recent LinkedIn and X posts, GitHub, blogs, Grok web and press search, and a verified work email.</li>
+<li><b>Understand.</b> Claude writes a card from the evidence.</li>
+<li><b>Embed.</b> OpenAI <code>text-embedding-3-small</code> turns the card's offer into a vector for matching.</li>
+</ol>
+<p>Each entry point sets its own stages and budget, and the system logs every run. For seeding, the flow starts from companies. It reads startups.gallery, the YC directory and SEC Form D filings. It identifies each company by its domain and its exact LinkedIn page, never by name alone. It then pulls each company's current US staff and reads a full profile for each person. A person counts only if the company is their main current job and their title is not advisor, investor, LP, fellow or board. In a 50-person sample, 12% of search results were side roles. Of the first 200 profiles, 95.5% passed verification. The seed set holds 56,955 people at US startups and funds. None of them are members.</p>
+<p>A member sees a seed as a card marked "Not on Meeple yet". The card shows only public facts. It has no picture, no model-written text and no voice, and it never speaks as the person. A member can ask to meet a seed. Asks are scarce: five a week per member, and at most 25 open asks per person, so asks never bury one person. When the seed later signs up with LinkedIn, the system matches their LinkedIn id, and the asks that waited for them become their first inbox.</p>
+<p>A seed card rests only on public data, which Section 1 calls the weakest signal for an introduction. The seed is a placeholder that holds demand until the person talks to their own agent. After that conversation, the confidential path in Figure 1 takes over.</p>
+
+<h2>7 Where the papers disagree with themselves</h2>
+<ol>
+<li><b>Generative Agents' code differs from its paper.</b> The paper weights recency, importance and relevance equally. The reference <code>retrieve.py</code> [4] uses 0.5, 2 and 3. It also ranks recency by position, oldest first, so the most recently used memory gets the <i>lowest</i> recency score. I compute recency from real elapsed hours.</li>
+<li><b>A-MEM's headline gain is temporal, not multi-hop.</b> The text claims at least twice the baseline on multi-hop, but the figures it cites sit in the temporal column of its Table 5. In the main F1 results, multi-hop is close to MemGPT (27.02 against 26.65), and temporal is far ahead (45.85 against 25.52).</li>
+<li><b>A-MEM is weaker on adversarial questions</b> (50.03 F1 against 69.23 for the full-context baseline with GPT-4o-mini). An agent that must not claim what it was never told needs this category most.</li>
+</ol>
+
+<h2>8 Status and open questions</h2>
+<p>The system is early. Every change to how agents talk or are judged runs against twelve scripted pairs with known answers, and all twelve pass now. A second test swaps the names in each pair and fails if the outcome changes. Next, I want to measure three things. How often does the judge's MATCH agree with what people accept? Do people tell a character they made more than they would tell a profile? And how many asks that wait for a seed turn into a conversation once that person joins?</p>
+
+<div class="keep">
+<h2 style="font-size:12.5pt">References</h2>
+<ol class="refs">
+<li>J. S. Park et al. Generative Agents: Interactive Simulacra of Human Behavior. UIST 2023. arXiv:2304.03442.</li>
+<li>W. Xu et al. A-MEM: Agentic Memory for LLM Agents. NeurIPS 2025. arXiv:2502.12110.</li>
+<li>X. Zhou et al. SOTOPIA: Interactive Evaluation for Social Intelligence in Language Agents. ICLR 2024. arXiv:2310.11667.</li>
+<li>Generative Agents reference implementation, <code>cognitive_modules/retrieve.py</code>, github.com/joonspk-research/generative_agents.</li>
+</ol>
+</div>
+
+</body>
+</html>
