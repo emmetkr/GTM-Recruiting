@@ -44,7 +44,34 @@ description: >
 - Never fill: passwords, SSN or government IDs. Never tick arbitration agreements,
   certifications or attestations; I read and tick those myself.
 - CAPTCHA, login wall or account creation: stop and hand it to me.
-- STOP before Submit. Screenshot the filled form, tell me what's in it, and I click Submit.
+
+### How to fill it: the page tree, not pixels
+- Act by ref, never by x/y. Read the form with `read_page` (full tree, not `filter: interactive`:
+  that filter drops the question text, and the question text is what says which box is which).
+  Fill with `form_input` on the ref, upload with `file_upload` on the ref, click with `ref`.
+  Coordinates only for a control that has no ref in the tree (some custom dropdowns); say which
+  one in the end report.
+- Name check before every fill. Write down the pair first: the question as the tree words it,
+  and the answer going in. If the ref's label is not that question, don't fill; re-read the tree
+  and find the right ref. Two fields with the same label (two "Location" boxes, two "Other"
+  boxes): tell them apart by the section heading above each, or leave both and list them for me.
+- Refs go stale. After anything that changes the page (a dropdown choice that reveals new
+  questions, an upload, "Add another", a next-page button), read the tree again before the next
+  fill. Never reuse a ref from before the change.
+- Any button named Submit, Apply, Send, Finish or Confirm is off limits. Next / Continue on a
+  multi-page form is fine only when the tree shows more questions follow, not a submission.
+
+### Done check: read it back
+- When every field is filled, read the whole form back from the tree (`read_page`, or
+  `get_page_text` for long free text) and compare each value to
+  `companies/<Company>/application-<RoleShort>.md` and to "Application form answers" in
+  my-context. The form is "filled" only when every value matches.
+- Report a table: question, intended answer, what the form holds now, match or not. Include
+  the uploaded file names as the form shows them, every required field still empty, and every
+  question left for me.
+- A mismatch gets fixed and read back again. Don't report from memory of what was typed: the
+  read-back is the evidence, since autofill and input masks change values after they go in.
+- STOP before Submit. Screenshot the filled form as well, give me the table, and I click Submit.
 
 ## After I submit
 - Notion: create the Application row (Stage Applied, Applied date, Posting URL, Resume, Source,
@@ -57,5 +84,5 @@ description: >
   link, one ask. I send it.
 
 ## End with
-One line per role: files made, form state (filled, waiting on my Submit / blocked by X), HM
-found or not, draft link.
+One line per role: files made, form state (filled and read back, waiting on my Submit /
+blocked by X), any field filled by coordinates, HM found or not, draft link.
