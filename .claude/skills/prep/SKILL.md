@@ -43,3 +43,10 @@ description: >
 Then update Notion: the Contact row (full name, LinkedIn, Status = Meeting set, Next touch) and
 the Application "Next step" with the prep path. Show me the file path and the three things to
 rehearse. If the interview is within a few hours, keep the chat summary to those three things.
+
+## Put the prep on the call's Notion row (added 2026-12-02)
+After saving the prep file to `calls/`, find or create the call's row in Notion Calls with
+Status = Upcoming (Date with the start time, Interviewer, Application relation), set Writeup to the
+prep file's path, and put the three things to do on this call in Lesson, drawn from "Lessons from
+past calls" on the Job Search page. After the call, `intake` sets Status = Completed and fills the
+score, grade and lesson.
