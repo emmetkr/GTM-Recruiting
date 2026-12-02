@@ -47,7 +47,7 @@ Draft of 2026-12-02, built from Emmet's words in chat. Humanizer: run.
 
 I'd rather show you the work than describe it:
 
-- kartel.ai - the website I built end to end for the Creative Strategy Engine launch: positioning, copy and code
+- kartel.ai - I built everything on this site myself: the positioning, copy, design, code, videos, product demo and case studies
 - lookbook.kartel.ai/decks/kartel-lookbook/index.html - the presentation software I built, with the sales decks I made in it
 - kartel.ai/customers/newell/readout - the six-month pilot readout I wrote for Newell Brands
 - emmetreilly.com - my own site, built around a voice agent that answers questions about my background
