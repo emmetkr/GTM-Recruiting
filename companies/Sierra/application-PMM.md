@@ -3,18 +3,20 @@
 Posting: https://jobs.ashbyhq.com/Sierra/66324233-f3af-496a-b43d-ebe1a6a0e2d0
 Apply: https://jobs.ashbyhq.com/Sierra/66324233-f3af-496a-b43d-ebe1a6a0e2d0/application
 Checked open on the Ashby API 2026-12-01. Posted 2026-08-05. San Francisco, on-site. $170K - $220K plus equity.
-Resume: Emmet_Reilly_Resume_Sierra_PMM.pdf (built 2026-12-01 23:36; copied here from ~/Desktop)
-Facts from: docs/career-record.md v9, my-context v13.
-Humanizer: run on "Anything else?" 2026-12-01.
+Resume: Emmet_Reilly_Resume_Sierra_PMM.pdf (rebuilt 2026-12-02 from Emmet's preferred PMM resume, ~/Downloads/Emmet_Reilly_Resume_GTM.docx; the earlier version is in resume/archive/)
+Facts from: Emmet's preferred resume, docs/career-record.md v9, my-context v13.
+Humanizer: run on the added bullet and on "Anything else?" 2026-12-02.
 
 ## What the posting asks for, and where the resume answers it
 - "Positioning, messaging, launches, sales enablement, and content": summary line; bullets 1 and 2 ([B16], [B2]).
-- "Slide decks, landing pages, demos": Lookbook ([B28]), Gap deck ([B29]), website and demos ([B2]).
-- "Automations, templates, and systems that keep our work consistent across industries": Lookbook, 18 decks on one glossary ([B28]); pitches for 10 industries ([B14]).
-- "Fluency with tools like ChatGPT or Claude": multi-agent sales system on Claude Code ([B1]); Skills line.
+- "Slide decks, landing pages, demos": bullet 3, the sales playbook and Kartel Lookbook ([B4], [B28]); website and demos in bullet 2.
+- "Automations, templates, and systems that keep our work consistent across industries": Lookbook, 18 decks on one template and glossary, pitches for 10 industries ([B28], [B14]).
+- "Fluency with tools like ChatGPT or Claude": multi-agent system bullet ([B1]); Claude Code in Skills.
 - "Experience building presentations in Google Slides": Skills line ([B17], said 2026-12-01).
-- "Lean team that's still being defined": first non-founder revenue hire; two-person sales team ([B4]).
+- "Lean team that's still being defined": one-person deal desk; Head of GTM at a seed-stage company.
 - "4+ years of B2B or B2C product marketing experience": not met. One year at Kartel; Disney was program management.
+
+Changed from Emmet's preferred resume for Sierra: "sales enablement" added to the summary, the playbook and Lookbook bullet added third, Skills reordered with Positioning & Messaging, Sales Enablement and Google Slides added and lemlist dropped.
 
 ## Form answers
 From my-context "Application form answers":
@@ -48,8 +50,7 @@ I built Kartel's sales system with our CTO on Claude Code, and outside work I bu
 I'm based in Los Angeles and open to working in person in San Francisco.
 
 ## To check before submitting
-- Gap: the posting names The GAP as a Sierra customer. The resume names Gap as a pitch ([B29]); whether the deck was presented and what came of it is not on file. Be ready to say what happened.
-- "About 20 inbound demo requests ... including FanDuel": the evidence table marks the FanDuel inbound "Partly".
-- Header reads "Los Angeles, CA | San Francisco, CA"; the form's location answer should match what Emmet says about relocation.
-- Program name: resume says "Qualified Founders Program"; the record's heading says "Qualified Founder program".
+- Four figures on the resume are ones docs/career-record.md lists as off resumes since 2026-11-28: "~$1M of $2.8M+ pipeline", "~$240K in closed revenue", "8+ enterprise brands", "99% CRM accuracy". Emmet to decide.
+- "more than 500 million pounds of food" (FarmLink) and "Fortune 1000 companies" have no source in the career record.
+- Header says Los Angeles only; the role is on-site in San Francisco.
 - Hiring manager: unknown. To find out.
