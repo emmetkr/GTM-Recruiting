@@ -8,13 +8,13 @@ Humanizer: full pass run 2026-11-28, and again on the first answer 2026-11-29 (s
 
 ## What makes you excited about the ElevenLabs mission?
 
-Voice is changing how people interact with companies and their software. I have spent the past year at Kartel AI deploying marketing agents into enterprise accounts, which meant teaching non-technical C-suite executives how to put their proprietary data to work, how to give an agent the right context and how to use agentic systems in their teams' work.
+I've been drawn to voice and media technology my whole career. At Disney I worked on the media-engineering team behind Disney+, I make AI music that has passed 370,000 views on TikTok, and I built Meeple.chat on ElevenLabs Agents.
 
-I have been interested in voice and media technology for years. I spent four years on Disney's media-engineering team working on encoding and playback, I make AI songs that have passed 370,000 views on TikTok, and I built Meeple.chat on ElevenLabs Agents, where every voice conversation runs through your platform. Building it gave me a hands-on feel for what makes a voice agent work on a live call: giving it the right context, choosing a voice that sounds natural, and keeping latency low. Agents now connect that interest with the work I do best: consultative sales and product marketing.
+Agents is also where my work at Kartel comes together: consultative sales and product marketing. For the past year I've sold and deployed marketing agents for enterprise teams, and taught their executives how to give an agent the right data and context. I also ran the product marketing for our launch in September 2026, from the positioning and pricing to the website, demos and ads.
 
-Agents are at the stage where messaging, copy and positioning will decide how quickly enterprises adopt the technology. With better contextual memory, and more people talking to AI by voice, I think voice agents will change both how people use software and how they deal with businesses. That matters because these agents sit inside core business functions: sales, customer support and training.
+Voice agents sit inside core business functions: sales, customer support and training. Winning there means finding the use cases that work in each industry and explaining them clearly. That's what I did at Kartel with the Qualified Founders program, a credit-based trial I modeled on Carles Reina's go-to-market at ElevenLabs, where companies from $5M+ ARR startups to $1B+ enterprises, including Prestige Consumer Healthcare and the University of Virginia, could prove a use case before buying.
 
-The work I want to do is finding the use cases and industries where Agents win, and I did the same work at Kartel. I ran the Qualified Founders program, a credit-based trial I modeled on Carles Reina's go-to-market at ElevenLabs, where companies from $5M+ ARR startups to $1B+ enterprises, including Prestige Consumer Healthcare, Travelpro and the University of Virginia, could prove a use case before buying. I pitched brands in ten industries, including consumer healthcare, travel and tourism, retail and media agencies. I also launched our strategy platform in September 2026, from the positioning and pricing to the website, demo videos and ads. I would bring the same approach to ElevenLabs Agents, one industry at a time.
+I'd bring the same approach to ElevenLabs Agents, one industry at a time.
 
 ## Finally, tell us about a hard problem in your past!
 
