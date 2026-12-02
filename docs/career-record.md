@@ -116,6 +116,16 @@ Adweek and AdExchanger (site). First non-founder revenue hire.
   emmetreilly 192, claude 47. Don't claim sales-engine as mine alone.
   Said 2026-12-02 (launch copy Emmet pasted): the decks are "interactive web-based presentation
   decks with Claude Code", with animation and visitor tracking. Not checked against the repo.
+  Said 2026-12-02: "I basically created the Lookbook which was a custom presentation software on
+  Claude Code that used analytics to see who visited, who clicked." I built decks in it for
+  Spectrum, Instacart, Gap, Omnicom, Versant, PMG, the Los Angeles Tourism & Convention Board,
+  Prestige Brands, Horizon Media and SharkNinja. These are decks I built; name them as pitch decks,
+  not as customers, unless the company is a signed customer. Whether each was presented: not on file.
+  Lookbook index page read 2026-12-02: lists decks for Versant, Quigley-Simpson, Tracy-Locke, Oedman,
+  PMG, LA Tourism & Convention Board, RR46, Prestige Brands, Horizon Media, One Horizon Media and
+  SharkNinja, plus platform, capabilities and pricing decks; 18 live. Spectrum, Instacart and Omnicom
+  are not named on the page (Tracy-Locke is the Omnicom agency in docs/kartel-record.md). The index
+  page shows no analytics or visitor tracking; that part is from me only.
 - [B29] Gap pitch deck. I built the deck for Gap's CMO (said 2026-12-01):
   lookbook.kartel.ai/decks/kartel-x-gap-2026-10-29-e484/index.html, "Gap x Kartel: What the Data
   Says", prepared for Faby Torres, dated 2026-10-29, 20 slides. Cover line: "We read a year of
@@ -327,3 +337,4 @@ Other:
   [B26] Holley; [B27] systems for friends' startups; [B4] sales scope in my words; data and generative credits and "25 hours to minutes" confirmed under [B1].
 - v9 2026-12-01: [B17] Google Slides as a skill; [B28] Kartel Lookbook and [B29] Gap pitch deck, from Emmet in chat, the pages and GitHub.
 - v10 2026-12-02: [B28] decks are interactive, web-based, built with Claude Code, with animation and visitor tracking; [B2] launch line in my words. From Emmet in chat.
+- v10 2026-12-02 (later): [B28] Lookbook as custom presentation software with visit and click analytics; the ten companies I built decks for. From Emmet in chat.
