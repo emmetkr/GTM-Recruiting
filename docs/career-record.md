@@ -345,7 +345,10 @@ Production. GPA 3.5, Dean's List.
 - Horizon: "largest independent media agency" (their wording).
 - Spectrum / Gap / SharkNinja: only if real engagements; otherwise don't name. Don't name Netflix
   or FOX as customers.
-- Masked Singer / Fox: unverified; don't claim until confirmed.
+- Masked Singer / Fox: confirmed by me 2026-12-02 (said): Kartel was the first company to put
+  AI-generated content on national television, on Fox's The Masked Singer. Production work
+  brought in millions in revenue before the SaaS pivot (said 2026-12-02; not in kartel-record).
+  Fox may be named as an early production client in that context. Have a link or source ready.
 - Don't name live deals with dollar figures in recorded interviews.
 - Carlos is no longer at ElevenLabs. Don't use him as a reference there.
 
