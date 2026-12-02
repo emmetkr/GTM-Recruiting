@@ -245,6 +245,12 @@ Embedded with the engineering teams in Media Orchestration, on BAMTech's media e
   emmetreilly.com/media/agents-that-network.pdf.
 - [B21] emmetreilly.com. Built around an ElevenLabs voice agent that answers visitors' questions
   about my background. Recruiters bring it up unprompted. Source: resume, my-context.
+  Said 2026-12-02: the voice agent on emmetreilly.com and Meeple are one and the same. Never
+  describe them as two products.
+  Said 2026-12-02: "I embedded my meeple into my personal site as a screening mechanism." How
+  screening works is in docs/meeple/HOW-MEEPLE-IS-BUILT.md section 4.6: a visitor's call is judged
+  and becomes a brief in my inbox (who called, what they want, how they fit). Read that file
+  before writing any Meeple line.
 - [B9] AI music. My AI songs have over 370,000 views on TikTok (said 2026-11-28; site). Made with
   Suno. The track: "hey there, mamadou (hardest working man in NYC)", 2025, on Spotify. Lawrence
   Piano is my artist name; never mention it in anything written for someone else (said 2026-11-28). I also compose piano scores (site).
