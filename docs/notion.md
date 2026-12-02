@@ -106,5 +106,17 @@ need a paid plan.
 - Contacts has "Warmth": Hot (already talking to me or has acted for me), Warm (a connection or an
   introduction, not yet engaged), Cold (no relationship). Set it on every new contact.
 - Ask for the referral before applying.
+- Contacts has "Relationship": how Emmet knows the person, with dates and the source (LinkedIn
+  export, LinkedIn messages, an email thread, Clay's work history). Blank means nothing on file.
+  If the source says nothing about how you met, write "how you met is not on file; add it" and
+  never guess. View: "Who I know" (Hot and Warm, grouped by company).
+- Job Leads has "Referral contacts" (relation to Contacts) and "Referral route" (who, how warm, or
+  "No one found yet" plus the sources checked). View: "Leads and who can refer me".
+- Where relationship evidence lives: LinkedIn export (job-recommender/data/linkedin/Connections.csv
+  and messages.csv), the Gmail connector (e@emmetreilly.com only), emmet@kartel.ai in Chrome
+  (signed in as /mail/u/1), Clay work history (shared school or employer). emmetkr66@gmail.com and
+  emmetkreilly@gmail.com are not signed in anywhere; their Google Takeout mail exports go in
+  job-recommender/data/takeout/<account>/ (git-ignored). Read headers only (From, To, Cc, Date,
+  Subject), never bodies in bulk.
 The four databases and the two agent pages now live under "Data and automation" inside Job Search;
 their ids are unchanged. Meeple's pages live under "Source of record".

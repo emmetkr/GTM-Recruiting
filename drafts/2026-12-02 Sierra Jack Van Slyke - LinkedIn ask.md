@@ -21,4 +21,4 @@ Emmet
 ---
 
 To fill in before sending:
-- How Emmet and Jack know each other is not on file. Add a line on it if there is one.
+- Clay (2026-12-02) lists Cornell University for Jack, and you connected in 2018-12 while you were there. If that's how you know him, a Cornell line would fit at the top. Work email from Clay: jack.vanslyke@sierra.ai.
