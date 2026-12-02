@@ -68,6 +68,9 @@ Adweek and AdExchanger (site). First non-founder revenue hire.
   product marketing, using these systems to enable product marketing." (Positioning for PMM roles.)
   Said 2026-12-02: "I'm a go-to-market operator and product marketer." I did the product marketing
   for the launch of our core product, the Creative Strategy Engine. State it as fact, not as passion.
+  Said 2026-12-02: the Creative Strategy Engine is "the first marketing strategy engine built on
+  proprietary data of 30 million American consumers". 30 million also appears on the resumes sent
+  2026-10 (GTM Enablement, Enterprise PM). "First" rests on my word; be ready to say first by what measure.
 - [B15] LinkedIn launch content. I created all the launch posts and ads with the CRO and co-founder
   Ben Kusin, incl. Ben's promoted launch post ("We just built the most powerful platform in the
   history of marketing") and the company ads (said 2026-11-28; posts read on LinkedIn that day).
