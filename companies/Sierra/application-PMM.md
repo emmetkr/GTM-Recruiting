@@ -50,12 +50,14 @@ I'd rather show you the work than describe it:
 - kartel.ai - I built everything on this site myself: the positioning, copy, design, code, videos, product demo and case studies
 - lookbook.kartel.ai/decks/kartel-lookbook/index.html - the presentation software I built, with the sales decks I made in it
 - kartel.ai/cse/case-studies - the customer case study pages I made and shared
-- lookbook.kartel.ai/decks/kartel-x-gap-2026-10-29-e484/index.html - the pitch deck I built for Gap's CMO
+- lookbook.kartel.ai/decks/kartel-x-gap-2026-10-29-e484/index.html - the pitch deck I built for Gap's CMO, Fabiola Torres
 - kartel.ai/customers/newell/readout - the six-month pilot readout I wrote for Newell Brands
 - emmetreilly.com - my own site, built around a voice agent that answers questions about my background
-- meeple.chat - a networking community I built solo, where AI agents arrange introductions both people approve
+- meeple.chat - a networking community I built for fun, where AI agents arrange introductions both people approve
 
 Why Sierra: I'm passionate about building agents for industries. In a year of consultative sales at Kartel I trained brand teams to use AI and trained a platform to hold context about their brand and their roles. I saw the work trending toward what Sierra builds, and that's the product I want to market.
+
+I also love your outcome-based pricing. At Kartel I created a credit-based trial so companies could prove a use case before they bought, and I've wanted to work at a company that gets paid when the customer gets the outcome.
 
 I'm based in Los Angeles and open to relocating to San Francisco.
 

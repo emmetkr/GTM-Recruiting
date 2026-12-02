@@ -73,6 +73,11 @@ needs it. Change facts here only; bump the version; add a changelog line.
 - Why agents (said 2026-12-02, for Sierra): "I'm passionate about building agents for industries.
   I saw work trending in this direction by doing consultative sales and training teams to use AI
   and training a platform to have context about their brand and role."
+- Why Sierra's business model (said 2026-12-02): "I LOVE this business model" and "I've wanted to
+  work in a company that has this model". Sierra's own words (sierra.ai/blog/
+  outcome-based-pricing-for-ai-agents, 2024-12-10): "Sierra gets paid only when we complete a task
+  for you", with outcomes such as a resolved support conversation or a saved cancellation. My link
+  to it: the Qualified Founders credit-based trial, where companies prove a use case before buying.
 - Product marketing story (said 2026-12-02): I launched an entire platform. I defined the ICP and
   the strategic positioning of the strategy engine, built every single thing on the site, wrote
   the positioning copy, ad scripts and thought-leader posts, the Newell readout and the case
