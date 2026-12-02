@@ -14,9 +14,9 @@ I care about that mission because I've seen what agents do for a business. I've 
 
 I've worked in media and voice technology my whole career, from the media-engineering team behind Disney+ to AI music with 370K+ views on TikTok, and Meeple.chat, which I built on ElevenLabs Agents.
 
-At Kartel I do both halves of this job: I sell consultatively to enterprise teams across 100+ deals in ten industries, and I run the product marketing. Each side feeds the other. Every meeting tests our messaging, and the systems I built turn what buyers say into new positioning, decks, demos and case studies. A multi-agent sales system logs every objection; Kartel Lookbook builds a branded client deck in about 90 seconds.
+At Kartel I do both halves of this job: I sell consultatively to enterprise teams across 100+ deals in ten industries, and I run the product marketing. I built the flywheel that lets the two work together. In about 460 sales meetings this past year, I pressure-tested our messaging and turned what I learned into new positioning, decks, demos and case studies that drove revenue.
 
-That is the work this role needs: learning in the field which use cases win, then carrying them into new industries. I want to do that work for ElevenLabs Agents.
+I'm excited to apply the same system to selling Agents across industries for ElevenLabs, using what I know about building product marketing systems to tailor the messaging, copy and materials to each use case in quick iteration cycles. I care about messaging that resonates with the end customer, and I believe voice agents will become core to how a business runs its operations, talks to its customers and, over time, earns its revenue. My background puts me in a strong position to support that mission from the product marketing team.
 
 ## Finally, tell us about a hard problem in your past!
 
