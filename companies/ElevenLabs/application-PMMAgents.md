@@ -8,13 +8,13 @@ Humanizer: full pass run 2026-11-28, and again on the first answer 2026-11-29 (s
 
 ## What makes you excited about the ElevenLabs mission?
 
-Voice is becoming the way people use technology and the way they talk to companies. ElevenLabs is leading that shift, and Agents is where most people will feel it first, on the support and sales calls they make every day.
+Voice is becoming the way people use technology and the way they talk to companies. ElevenLabs is in a rare position: its agents sit inside the core functions of its clients, changing how they sell, how they serve customers and how they run their operations.
 
-It's also personal for me. I've worked in media and voice technology my whole career: on the media-engineering team behind Disney+, making AI music with 370K+ views on TikTok, and building Meeple.chat on ElevenLabs Agents.
+I've worked in media and voice technology my whole career, from the media-engineering team behind Disney+ to AI music with 370K+ views on TikTok. I've also built with this technology myself: Meeple.chat runs on ElevenLabs Agents.
 
-This role combines the two things I do at Kartel. I sell AI to enterprise teams, and I run the product marketing for what we sell. Across 100+ deals I learned what makes a buyer trust AI, and I turned what I heard into the positioning, website, demos and decks for our September 2026 launch.
+At Kartel I've worked on both sides of go-to-market, across 100+ deals, ten industries and C-suite buyers. I sold AI into enterprise teams, tested our messaging in every meeting, and built the systems that let us change the positioning, website, demos and decks as fast as we learned.
 
-The job now is finding the use cases where Agents win in each industry and telling that story clearly. At Kartel I built a trial program so companies could prove a use case before buying. I want to do the same work for ElevenLabs Agents.
+That is the work this role needs: learning in the field which use cases win, then carrying them into new industries. I want to do that work for ElevenLabs Agents.
 
 ## Finally, tell us about a hard problem in your past!
 
