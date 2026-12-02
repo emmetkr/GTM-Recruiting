@@ -261,6 +261,8 @@ Embedded with the engineering teams in Media Orchestration, on BAMTech's media e
 - [B22] The FarmLink Project, founding team, 2020. Food rescue nonprofit started April 2020. I
   designed the "Get Involved" portal, a three-step fundraiser flow that brought in $150K+ in
   donations. Source: site, resume.
+  FarmLink's own site (farmlinkproject.org, read 2026-12-02): "500 million lbs of food moved",
+  418 million meals. Use "500M+ pounds of food moved".
 - [B7] Inserve, co-founder, 2016–2018. A volunteer-matching app, started before college. Backed by
   Life Changing Labs, Cornell's accelerator for student founders. 2,500+ students through university
   partnerships. Pitched Sequoia Capital and 1517 Fund. Source: site, resume.
