@@ -74,6 +74,21 @@ next date, and referrals out of open deals. Everything else is read off the boar
 show Role, Company, Referral, Posting URL, Next step and Next step date. Refresh the line when a
 stage changes. No stage tables, deal tables or change logs on the dashboard.
 
+## Job Leads: roles and who to contact (set 2026-12-02)
+- Role type is finer now: PMM, Growth marketing, GTM strategy & ops, Partnerships, Marketing
+  programs (partner, customer, field, events, integrated, content, influencer), Marketing
+  leadership, GTM Enablement, Deployment / Solutions, Sales. "GTM / Growth" and "Other" are
+  retired; no open row uses them.
+- "Who to contact" (text): the likely hiring manager's title, marked as a guess from the title,
+  then the people already in Contacts at that company with warmth, Hot and Warm first. Names come
+  only from Contacts or the posting. The Scout page says how to fill it for new rows.
+- The dashboard's leads view is "All postings": one flat table, every lead not Pass or Applied,
+  sorted by Fit, with quick filters for Role type, Status and Company (Emmet: groups by role were
+  hard to scan). Shortlisted and New this week also have a Role type quick filter.
+- 2026-12-02 17:41 UTC: "Data and automation" was moved to Trash, taking Contacts, Job Leads,
+  Calls and both agent pages with it. Restored the same day. If every dashboard view says "the
+  original database has been moved to Trash", restore that page first.
+
 ## Backlog (Emmet, 2026-12-02; not started, wait for his go)
 - Outbound that finds the key people to reach at each target company, built the way Meeple's
   outbound is (see the OUTBOUND-PLAN page under Meeple in Notion). The Outbound Connector routine
