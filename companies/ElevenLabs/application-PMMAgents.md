@@ -16,7 +16,7 @@ I've worked in media and voice technology my whole career, from the media-engine
 
 At Kartel I do both halves of this job: I sell consultatively to enterprise teams across 100+ deals in ten industries, and I run the product marketing. I built the flywheel that lets the two work together. In about 460 sales meetings this past year, I pressure-tested our messaging and turned what I learned into new positioning, decks, demos and case studies that drove revenue.
 
-I'm excited to apply the same system to selling Agents across industries for ElevenLabs, using what I know about building product marketing systems to tailor the messaging, copy and materials to each use case in quick iteration cycles. I care about messaging that resonates with the end customer, and I believe voice agents will become core to how a business runs its operations, talks to its customers and, over time, earns its revenue. My background puts me in a strong position to support that mission from the product marketing team.
+I'm excited to apply the same system to selling Agents across industries for ElevenLabs, using what I know about building product marketing systems to tailor the messaging, copy and materials to each use case in quick iteration cycles. I care about messaging that resonates with the end customer, and I believe voice agents will become core to how a business runs its operations, talks to its customers and, over time, earns its revenue. My background puts me in a strong position to support that mission within the product marketing org.
 
 ## Finally, tell us about a hard problem in your past!
 
