@@ -1,4 +1,4 @@
-# Career record (v8, 2026-11-30)
+# Career record (v9, 2026-12-01)
 
 The one place my career facts live: every role, what I did, the numbers and where each fact came
 from. Resumes, cover letters, application answers, prep and outreach all draw from this file and
@@ -48,6 +48,8 @@ Adweek and AdExchanger (site). First non-founder revenue hire.
   interactive product demo, onboarding flows and case studies with demo-booking attribution (site).
   Campaigns: paid media, email and LinkedIn (resume); the site says email and influencer.
   About $1M inbound pipeline incl. Omnicom, Publicis and FanDuel.
+  Said 2026-12-01: Publicis was one of the inbound demo requests. Not checked in HubSpot; which
+  Publicis agency is not on file.
 - [B15] LinkedIn launch content. I created all the launch posts and ads with the CRO and co-founder
   Ben Kusin, incl. Ben's promoted launch post ("We just built the most powerful platform in the
   history of marketing") and the company ads (said 2026-11-28; posts read on LinkedIn that day).
@@ -81,6 +83,8 @@ Adweek and AdExchanger (site). First non-founder revenue hire.
   from small and mid-sized businesses to enterprise accounts. Customer success manager on Newell
   Brands, Kartel's first enterprise pilot. Prestige: ten or more meetings from 2026-08-04, budget
   approved 2026-09-16, not signed (docs/kartel-record.md section 5).
+  Said 2026-12-01: the sales team was me and the co-founder alone. I did the pitches, wrote the
+  playbook and made the contracts.
 - [B16] Positioning and packaging. Repositioned Kartel from services to SaaS: rebuilt the
   positioning, pricing and case studies, and converted one-off projects into software pilots with
   Fortune 1000 companies. Source: resume of 2026-11-23. In my words (said 2026-11-30): I built the
@@ -90,6 +94,30 @@ Adweek and AdExchanger (site). First non-founder revenue hire.
   run all of it: strategy, pipeline, pitching, account management, the tracking system and invoicing.
 - [B17] Sales assets. A canonical sales repo, an objection library drawn from the ~350 meetings,
   Kartel Academy for customer training, and call scoring against the playbook. Source: resume.
+  Said 2026-12-01: yes to Google Slides as a skill; which decks were built in it is not on file.
+- [B28] Kartel Lookbook (lookbook.kartel.ai/decks/kartel-lookbook/index.html). I built it (said
+  2026-12-01). Every Kartel sales deck as coded HTML, assembled from shared components and one
+  glossary; 18 decks live; a "create a deck" run clones, rebrands, registers and publishes a new
+  deck in about 90 seconds (page read 2026-12-01). The page is public and lists client names and
+  pricing decks, so the link stays off resumes unless I clear it.
+  Source in GitHub, Kartel-ai/milliondollarengine (private; read 2026-12-01): `lookbook/` has 32
+  commits, 23 mine and 9 from the deck bot; `decks/` has 114, 101 mine, 9 the bot's, 4 Luke Peterson's.
+  What it is, from the repo (lookbook/README.md, GLOSSARY.md, read 2026-12-01): the sales-deck
+  toolbox. A core template deck, shared design tokens, runtime and slide components, native
+  pricing and timeline slides, a registry of every deck, and GLOSSARY.md, the canonical product
+  vocabulary with a list of retired terms. A GitHub Action creates a client deck from a name
+  (clone, rebrand, register, publish); CI publishes every registered deck on merge to main.
+  Deck content (positioning, prices, capability claims) comes from Kartel-ai/sales-engine, the
+  content authority. That repo is shared work: contributors luke-peterson-kartel 337,
+  emmetreilly 192, claude 47. Don't claim sales-engine as mine alone.
+- [B29] Gap pitch deck. I built the deck for Gap's CMO (said 2026-12-01):
+  lookbook.kartel.ai/decks/kartel-x-gap-2026-10-29-e484/index.html, "Gap x Kartel: What the Data
+  Says", prepared for Faby Torres, dated 2026-10-29, 20 slides. Cover line: "We read a year of
+  behavior from 181,079 Gap customers overnight, then turned it into strategy and ads." One slide
+  answers questions from the call. Signed Ben Kusin. Branch deck/gap-2026-10-29: 43 commits, the
+  ones listed are mine, 2026-10-29 and 10-30; first commit says "CMO data read from the 29 Oct
+  call". Who was on the call, whether the deck was presented and what came of it: not on file.
+  Name Gap as a pitch, never as a customer.
 - [B18] Qualified Founder program. Launched it; onboarded 8+ enterprise brands ahead of purchase
   decisions. Source: resume of 2026-11-23. In my words (said 2026-11-30): I founded it as an approved
   trial program for conversion. Companies get credits to prove out their use case, with me doing the
@@ -291,3 +319,4 @@ Other:
 - v7 2026-11-29: [B12] Meeple launch month; voice cloning and account syncing noted as not in the technical record.
 - v8 2026-11-30: Newell readout results under [B3]; Qualified Founders in my words under [B18];
   [B26] Holley; [B27] systems for friends' startups; [B4] sales scope in my words; data and generative credits and "25 hours to minutes" confirmed under [B1].
+- v9 2026-12-01: [B17] Google Slides as a skill; [B28] Kartel Lookbook and [B29] Gap pitch deck, from Emmet in chat, the pages and GitHub.
