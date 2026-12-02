@@ -10,6 +10,9 @@ description: >
 # Apply
 
 ## Which roles (check before any work)
+- Referral first (2026-12-02): before building anything, check the deal's Referral field. If it
+  is "No person yet" or "Person found", find the person and draft the referral ask first, and tell
+  me. Apply cold only if I say so.
 - Only Job Leads rows with Status = Shortlisted, or a role I name in chat. New is my inbox.
 - One role per company at a time. If the company already has an open Application, or another
   lead there is Applying/Applied, stop and ask. No near-duplicate roles.

@@ -88,3 +88,23 @@ text lives on the Scout's Notion page under "Learned preferences", with rules ab
 Fit up or down by 1. The Scout reads its page each run, so the section must be replaced by hand
 (from a session) whenever an outcome is recorded. The apply, intake and pipeline-review skills each
 say to do this.
+
+## Lead to deal (rule set 2026-12-02)
+A lead leaves "Leads to triage" the moment its Status is anything but New. Marking a lead Applied
+in Notion is all Emmet has to do; the session-start rule in sessions/START-HERE.md then creates
+the Applications row and links the two. `apply` does the same when it submits. Notion's own
+database automations could do it instantly (Job Leads > lightning icon > when Status is set to
+Applied, add a page to Applications), but they cannot be created through the connector and may
+need a paid plan.
+
+## Deal model: job + person, then referral (Emmet, 2026-12-02)
+"I find the job, the person, and then merge them", then get a referral, then apply.
+- A Job Lead with no person stays a lead (Shortlisted).
+- Once a person is found, create the Applications row at Drafting with Lead and Contacts linked,
+  and set the lead to Applying.
+- Applications has "Referral": No person yet, Person found, Asked, Referred, Declined.
+- Contacts has "Warmth": Hot (already talking to me or has acted for me), Warm (a connection or an
+  introduction, not yet engaged), Cold (no relationship). Set it on every new contact.
+- Ask for the referral before applying.
+The four databases and the two agent pages now live under "Data and automation" inside Job Search;
+their ids are unchanged. Meeple's pages live under "Source of record".

@@ -14,3 +14,9 @@ Reached out or Applied whose "Last activity" is 14 or more days old, with no rep
 "Next step date" in the future, moves to Stage = Stalled with a one-line "Stalled reason" (who went
 quiet, since when, what was never followed up). Set "Last activity" whenever a deal is touched. A
 reply or a booked call moves a Stalled deal back to its real stage. Tell me which deals you moved.
+
+Leads I applied to: once per session, check Notion Job Leads for rows whose Status is Applied or
+Applying with no Application linked. For each, create the Applications row (Role = the posting
+title, Company, Stage = Applied or Drafting to match, Applied = the day I marked it unless I say
+otherwise, Posting URL, Last activity, Lead relation), link it back on the lead, record it with
+`picks.py`, and refresh the pipeline section on the Job Search page. Tell me which ones you moved.
