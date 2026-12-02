@@ -18,15 +18,15 @@ I have done this work before. At Kartel I launched our strategy platform in Sept
 
 ## Finally, tell us about a hard problem in your past!
 
-The hardest problem I've had was repositioning Kartel AI from an AI production studio to a SaaS platform for enterprise brands while I was selling to enterprise accounts.
+The hardest problem I've had was selling Kartel AI as a software platform to buyers who knew us as a production company.
 
-Kartel hired me in October 2025 to put my project management experience to work cleaning up the CRM and supporting sales ops. In under a year I was leading go-to-market: the outbound strategy, the positioning and product story, the pricing, the website, the case studies, the demos and the pilots. After each meeting I took what buyers pushed back on and changed the site, the decks and the case studies.
+Our early wins were AI production work for Fox and Newell Brands. They were real wins, but once we started selling the platform, those references made buyers think we were a video production shop. Buyers were wary of AI too: by 2026 most enterprise teams had sat through dozens of AI pitches and came in with questions about trust, security, legal and data. And we were still working out our own process: how to qualify a deal, and what a standard pilot and price looked like.
 
-The same product story had to work for very different buyers. I built landing pages and pitch decks for brands in ten industries: consumer products, consumer healthcare, fashion, travel and tourism, retail, direct-to-consumer, education, media and entertainment, ad tech and media agencies.
+Kartel hired me in October 2025 to clean up the CRM and support sales ops. Within a year I was running go-to-market: the positioning and product story, the pricing, the website, the case studies, the demos, the outbound and the pilots. After each meeting I took what buyers pushed back on and changed the site, the decks and the case studies. I built landing pages and decks for brands in ten industries so the same story worked for very different buyers.
 
-To keep up with the volume, I designed a multi-agent sales system with Kartel's CTO that automated prospecting, qualification, follow-ups and CRM updates across the 100+ deals I owned.
+We launched the Creative Strategy Engine in September 2026. I designed, wrote and coded the site myself (1,000+ commits). The launch brought inbound from Omnicom, Publicis and FanDuel, and the LA Tourism & Convention Board signed a six-month platform contract in October.
 
-We launched in September 2026. I designed, wrote and coded the site myself (1,000+ commits). About 20 inbound demo requests followed in the next three months, the LA Tourism & Convention Board signed a six-month platform contract in October, and four brands ran software pilots.
+The lesson I took: agree on the success metric before a pilot starts, and write the case study into the contract.
 
 ## To check before submitting
 - Evidence pass 2026-11-28: every Kartel claim here was checked against docs/kartel-record.md. Humanizer full pass run the same day.
