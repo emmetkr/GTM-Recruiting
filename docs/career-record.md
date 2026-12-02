@@ -58,6 +58,8 @@ Adweek and AdExchanger (site). First non-founder revenue hire.
   the current site, and did the launch positioning, copy, demo videos, presentations for key clients,
   deal cycles, closed accounts and pitches. The LinkedIn campaign led to inbound from Omnicom and
   others; 18,000 impressions is small, so lead with the inbound, not the impression count.
+  Said 2026-12-02: I built the entire website and wrote all the positioning copy, the scripts for
+  our ads and thought-leader posts, the entire Newell readout and the case studies.
 - [B15] LinkedIn launch content. I created all the launch posts and ads with the CRO and co-founder
   Ben Kusin, incl. Ben's promoted launch post ("We just built the most powerful platform in the
   history of marketing") and the company ads (said 2026-11-28; posts read on LinkedIn that day).
