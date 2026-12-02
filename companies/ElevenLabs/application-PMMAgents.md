@@ -20,11 +20,13 @@ I have done this work before. At Kartel I launched our strategy platform in Sept
 
 The hardest problem I've had was selling Kartel AI as a software platform to buyers who knew us as a production company.
 
-Our early wins were AI production work for Fox and Newell Brands. They were real wins, but once we started selling the platform, those references made buyers think we were a video production shop. Buyers were wary of AI too: by 2026 most enterprise teams had sat through dozens of AI pitches and came in with questions about trust, security, legal and data. And we were still working out our own process: how to qualify a deal, and what a standard pilot and price looked like.
+Our early wins were AI production work for Fox and Newell Brands. They were real wins, but once we started selling the platform, those references made buyers think we were a video production shop. Buyers were wary of AI too: by 2026 most enterprise teams had sat through dozens of AI pitches and came in with questions about trust, security, legal and data. And we were still working out our own process: how to qualify a deal, and what a standard pilot and price should be.
 
-Kartel hired me in October 2025 to clean up the CRM and support sales ops. Within a year I was running go-to-market: the positioning and product story, the pricing, the website, the case studies, the demos, the outbound and the pilots. After each meeting I took what buyers pushed back on and changed the site, the decks and the case studies. I built landing pages and decks for brands in ten industries so the same story worked for very different buyers.
+Kartel hired me in October 2025 to clean up the CRM and support sales ops. Within a year I was running go-to-market: the positioning and product story, the pricing, the website, the case studies, the demos, the outbound and the pilots. Because I was also in the room selling, the product marketing ran on what I heard there: after each meeting I took what buyers pushed back on and changed the site, the decks and the case studies. I built landing pages and decks for brands in ten industries so the same story worked for very different buyers.
 
-We launched the Creative Strategy Engine in September 2026. I designed, wrote and coded the site myself (1,000+ commits). The launch brought inbound from Omnicom, Publicis and FanDuel, and the LA Tourism & Convention Board signed a six-month platform contract in October.
+To keep that pace, I learned to build with AI. With Claude Code I made the tools behind the work, including the interactive product demo and Kartel Lookbook, the deck platform that holds our pitch decks.
+
+We launched the Creative Strategy Engine in September 2026 on a site I designed, wrote and coded myself (1,000+ commits). The launch brought inbound from Omnicom, Publicis and FanDuel, and the LA Tourism & Convention Board signed a six-month platform contract in October.
 
 The lesson I took: agree on the success metric before a pilot starts, and write the case study into the contract.
 
