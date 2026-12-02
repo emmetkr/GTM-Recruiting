@@ -285,6 +285,8 @@ Production. GPA 3.5, Dean's List.
 
 ## Claims to keep tight (recruiters probe these)
 - Kartel title: "Head of GTM" on resumes, forms and in interviews. Never "Director of GTM".
+  Said 2026-12-02: on the Sierra PMM resume the title line reads "Head of GTM and Product
+  Marketing". For product marketing roles only unless I say otherwise.
   The signed offer letter (2026-06-24) says Director of Customer Success, effective
   2026-03-01, contractor since 2025-10-01. If a form or background check asks for the
   official title, ask me first.
