@@ -67,12 +67,12 @@ The Notion sidebar has a "Job Search" tab laid out like a CRM: Deals (Applicatio
 view), Contacts (Contacts, "People to contact" view) and Leads (Job Leads, "Shortlisted" view), with
 shortcuts to the dashboard and the four databases. The labels are sidebar-only; the databases keep
 their names. Applications also has a "Pipeline board" view grouped by Stage. "New leads to triage"
-is grouped by Role type. The dashboard opens with a dated pipeline section that is written by hand
-and must be refreshed when a stage changes. Its format (Emmet, 2026-12-02: a CRM pipeline update,
-not a to-do list): a stage table with counts and companies; an "Active deals" table (Company,
-Role, Stage, Last activity, Days in stage, Owner of next move, Status); a "Stalled deals" table
-(Quiet since, Days quiet, Reason); and "Changes since the last update" as stage movements. State
-only; tasks belong in the "Deals: next steps" table below it.
+is grouped by Role type. The dashboard opens with ONE dated line, then the kanban board (Emmet, 2026-12-02: he scrolls
+past anything longer; tables of stages and deals above the board were "way too hard to follow").
+The line: date, counts of active deals, stalled deals and leads, the furthest-along deal with its
+next date, and referrals out of open deals. Everything else is read off the board, whose cards
+show Role, Company, Referral, Posting URL, Next step and Next step date. Refresh the line when a
+stage changes. No stage tables, deal tables or change logs on the dashboard.
 
 ## Backlog (Emmet, 2026-12-02; not started, wait for his go)
 - Outbound that finds the key people to reach at each target company, built the way Meeple's
