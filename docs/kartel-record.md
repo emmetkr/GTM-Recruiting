@@ -186,7 +186,48 @@ lost deals or what I would do differently.
 6. Which document, if any, uses "Head of GTM"?
 7. Which brands in section 9 can I name?
 
+## 14. Kartel GTM Plan: Creative Strategy Engine (2026-11-22)
+Internal plan by Kevin Reilly, 13 pages. File: `Desktop/Kartel Employment Record/plans/2026-11-22
+Kartel GTM Plan - Creative Strategy Engine.pdf`. Kartel's own document: never attach, quote or
+paraphrase it in anything sent (see the Kartel IP memory). Emmet, 2026-12-02: "I think this sums up
+the hardest problem well." It is the source for the hard-problem story.
+
+What it says (page numbers in brackets):
+- The repositioning problem: the pre-CSE platform "wasn't sharp enough to convert"; Fox and Newell
+  references "were not compelling evidence that 'we are a platform, not a production company'" [1].
+- Buyers in 2026: "headwinds on trust, security, legal, data concerns plus skeptical buyers who have
+  seen dozens of AI pitches" [1].
+- Process gaps, called "self-inflicted": no qualification criteria, weak deals alive for months, no
+  standard pilot or pricing so each deal was negotiated from scratch, no mutual action plan, no owner
+  holding a weekly review [1].
+- Pipeline: 12 active conversations at any time plus 5-10 behind them; "Fifteen active conversations
+  with two to three new deals near signing" [1, 4].
+- The CSE has been the sole product for almost four months and closed two deals: OneHorizon and LA
+  Tourism [4].
+- Team: "BK leads the pitch without a playbook; KR not clearly owning a lane in sales. ER is the only
+  sales employee, untrained in GTM" [5].
+- The founders disagree on the model: Luke product-led self-serve, Kevin enterprise and portfolio [5].
+- Four motions: multi-brand enterprise, PE portfolio, agency channel, single-brand mid-market [6-7].
+- Pricing tiers: free trial; Founders package $2,000/month per brand; Enterprise $4,000/month per
+  brand; Agency $15,000/month; Portfolio/MSA proposed [8-9].
+- 90-day plan (2026-12-01 to end of February 2027): Emmet owns "Sales operations": CRM stages and exit
+  criteria, every deal logged as a documented experiment, weekly review and pipeline report, mutual
+  action plans, a board dashboard. Ben owns narrative, value proposition and proof. Hiring decision by
+  day 45: an enterprise seller or "a fractional sales leader to mentor Emmet" [9-10].
+
+Against this record:
+- Supports "only seller": "ER is the only sales employee" (2026-11-22). "First non-founder revenue
+  hire" is still Open.
+- LA Tourism $24k six-month pilot: matches section 4.
+- Conflicts: OneHorizon is "$90k, 12 months" [5, 9] and "$90k, 6 months" [7] in the plan; section 4
+  has a $180,000 annual contract. Holley is a "$200k four-unit proposal" [5]; HubSpot has $192,000.
+  Not resolved.
+- Weak spot: the plan says the CSE value proposition "is not clearly defined" [2] as of 2026-11-22
+  and gives the narrative to Ben. A story that says I owned the positioning needs to square with that.
+
 ## Sources
+- `Desktop/Kartel Employment Record/plans/2026-11-22 Kartel GTM Plan - Creative Strategy Engine.pdf`
+  (section 14), read in full 2026-12-02.
 - `Desktop/Kartel Employment Record/year-in-review/year-in-review.md` and `timeline.md`, with the
   row-level indexes in `data/` and `spreadsheets/`.
 - `Desktop/Kartel Employment Record/kartel-work-and-pay-record-2026-11-13.md`.
@@ -199,3 +240,5 @@ lost deals or what I would do differently.
 ## Changelog
 - v1 2026-11-28: created.
 - v2 2026-11-30: 25 hours confirmed by Emmet; 95% sourced to the Newell readout.
+- v3 2026-12-02: section 14, the 2026-11-22 Kartel GTM Plan (Kevin Reilly), filed as the source for
+  the hard-problem story.
