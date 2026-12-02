@@ -1,7 +1,7 @@
 # ElevenLabs - Product Marketing, Agents - application answers (draft, not submitted)
 
 Posting: https://elevenlabs.io/careers/945abd50-09e6-4adb-b59b-0f0d17b9d507/product-marketing-agents (open 2026-11-28, published 2026-11-26)
-Resume: Emmet_Reilly_Resume_ElevenLabs_PMMAgents.pdf
+Resume: Emmet_Reilly_Resume_ElevenLabs_PMMAgents.pdf (rebuilt 2026-12-02 from companies/Sierra/Emmet_Reilly_Resume_Sierra_PMM.docx: relocation line dropped; skills add ElevenLabs Agents and Project Management, drop AI Agents, Google Slides and Enterprise Pilots. Previous version in resume/archive/*_pre-sierra-base-2026-12-02.*)
 Facts from: my-context, the resume, Emmet in chat 2026-11-28.
 Direction from Emmet 2026-11-29: first answer opens on voice agents changing how people use software, then Meeple with the technical detail. Second answer stays on Kartel.
 Humanizer: full pass run 2026-11-28, and again on the first answer 2026-11-29 (skill v4.0.0 read from disk; tells marked, drafted, checked, final). Voice sample: "How I write" in my-context.
