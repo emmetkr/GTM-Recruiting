@@ -10,7 +10,7 @@ Humanizer: full pass run 2026-11-28, and again on the first answer 2026-11-29 (s
 
 Voice is changing how people interact with software and with the companies behind it, and I think the biggest opportunity is inside the enterprise. I have spent the past year at Kartel AI deploying marketing agents into enterprise accounts, which meant teaching non-technical C-suite executives how to put their proprietary data to work, how to give an agent the right context and how to use agentic systems in their teams' work.
 
-My interest in ElevenLabs started when I used one of your agents to prepare for an interview. I have since put an agent on my personal site that answers questions about my background, and I built Meeple.chat, a voice-first networking platform where each member trains an AI agent of themselves by talking to it.
+My interest in ElevenLabs started when I used one of your agents to prepare for an interview. Since then I built Meeple.chat on ElevenLabs Agents' real-time voice. Each member trains an agent of themselves by talking to it and gets a public page where anyone can talk to that agent, like a Linktree that talks back. Overnight, the agents use that context to meet other members' agents and propose introductions both people approve. My own meeple screens callers on emmetreilly.com.
 
 Agents are at the stage where messaging, copy and positioning will decide how quickly they reach the companies that need them. A voice agent speaks directly to a company's customers on support and sales calls, so a better voice experience shows up in revenue, and that makes the value easy to explain to a buyer. Helping enterprise buyers see that is the work I want to do.
 
