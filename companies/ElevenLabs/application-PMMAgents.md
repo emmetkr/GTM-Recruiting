@@ -8,13 +8,13 @@ Humanizer: full pass run 2026-11-28, and again on the first answer 2026-11-29 (s
 
 ## What makes you excited about the ElevenLabs mission?
 
-I've been drawn to voice and media technology my whole career. At Disney I worked on the media-engineering team behind Disney+, I make AI music that has passed 370,000 views on TikTok, and I built Meeple.chat on ElevenLabs Agents.
+Voice is becoming the way people use technology and the way they talk to companies. ElevenLabs is leading that shift, and Agents is where most people will feel it first, on the support and sales calls they make every day.
 
-Agents is also where my work at Kartel comes together: consultative sales and product marketing. For the past year I've sold and deployed marketing agents for enterprise teams, across 100+ deals and about 460 meetings, and taught their executives how to give an agent the right data and context. I also ran the product marketing for our launch in September 2026, from the positioning and pricing to the website, demos and ads.
+It's also personal for me. I've worked in media and voice technology my whole career: on the media-engineering team behind Disney+, making AI music with 370K+ views on TikTok, and building Meeple.chat on ElevenLabs Agents.
 
-Voice agents sit inside core business functions: sales, customer support and training. Winning there means finding the use cases that work in each industry and explaining them clearly. That's what I did at Kartel with the Qualified Founders program, a credit-based trial I modeled on Carles Reina's go-to-market at ElevenLabs, where companies from $5M+ ARR startups to $1B+ enterprises, including Prestige Consumer Healthcare and the University of Virginia, could prove a use case before buying.
+This role combines the two things I do at Kartel. I sell AI to enterprise teams, and I run the product marketing for what we sell. Across 100+ deals I learned what makes a buyer trust AI, and I turned what I heard into the positioning, website, demos and decks for our September 2026 launch.
 
-I'd bring the same approach to ElevenLabs Agents, one industry at a time.
+The job now is finding the use cases where Agents win in each industry and telling that story clearly. At Kartel I built a trial program so companies could prove a use case before buying. I want to do the same work for ElevenLabs Agents.
 
 ## Finally, tell us about a hard problem in your past!
 
