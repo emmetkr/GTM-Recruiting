@@ -62,6 +62,10 @@ Adweek and AdExchanger (site). First non-founder revenue hire.
   our ads and thought-leader posts, the entire Newell readout and the case studies.
   Said 2026-12-02: I defined the strategic positioning of our strategy engine product (the Creative
   Strategy Engine).
+  Said 2026-12-02: I did all of the outbound, all of the copy, all of the demos, all of the case
+  studies, all of the pitches, all of the design on the website, all of the presentations, and the
+  systems that built these things. "I'm really a go-to-market operator and deeply passionate about
+  product marketing, using these systems to enable product marketing." (Positioning for PMM roles.)
 - [B15] LinkedIn launch content. I created all the launch posts and ads with the CRO and co-founder
   Ben Kusin, incl. Ben's promoted launch post ("We just built the most powerful platform in the
   history of marketing") and the company ads (said 2026-11-28; posts read on LinkedIn that day).
