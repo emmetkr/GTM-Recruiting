@@ -1,4 +1,4 @@
-# Career record (v9, 2026-12-01)
+# Career record (v10, 2026-12-02)
 
 The one place my career facts live: every role, what I did, the numbers and where each fact came
 from. Resumes, cover letters, application answers, prep and outreach all draw from this file and
@@ -50,6 +50,10 @@ Adweek and AdExchanger (site). First non-founder revenue hire.
   About $1M inbound pipeline incl. Omnicom, Publicis and FanDuel.
   Said 2026-12-01: Publicis was one of the inbound demo requests. Not checked in HubSpot; which
   Publicis agency is not on file.
+  Launch line in my words (pasted 2026-12-02): "Led Kartel's September 2026 platform launch,
+  creating messaging, interactive web-based presentation decks with Claude Code, animation, visitor
+  tracking, demo videos, onboarding flows, customer case-study pages with demo-booking attribution,
+  and email and influencer campaigns; personally coded the website with over 1,000+ commits."
 - [B15] LinkedIn launch content. I created all the launch posts and ads with the CRO and co-founder
   Ben Kusin, incl. Ben's promoted launch post ("We just built the most powerful platform in the
   history of marketing") and the company ads (said 2026-11-28; posts read on LinkedIn that day).
@@ -110,6 +114,8 @@ Adweek and AdExchanger (site). First non-founder revenue hire.
   Deck content (positioning, prices, capability claims) comes from Kartel-ai/sales-engine, the
   content authority. That repo is shared work: contributors luke-peterson-kartel 337,
   emmetreilly 192, claude 47. Don't claim sales-engine as mine alone.
+  Said 2026-12-02 (launch copy Emmet pasted): the decks are "interactive web-based presentation
+  decks with Claude Code", with animation and visitor tracking. Not checked against the repo.
 - [B29] Gap pitch deck. I built the deck for Gap's CMO (said 2026-12-01):
   lookbook.kartel.ai/decks/kartel-x-gap-2026-10-29-e484/index.html, "Gap x Kartel: What the Data
   Says", prepared for Faby Torres, dated 2026-10-29, 20 slides. Cover line: "We read a year of
@@ -320,3 +326,4 @@ Other:
 - v8 2026-11-30: Newell readout results under [B3]; Qualified Founders in my words under [B18];
   [B26] Holley; [B27] systems for friends' startups; [B4] sales scope in my words; data and generative credits and "25 hours to minutes" confirmed under [B1].
 - v9 2026-12-01: [B17] Google Slides as a skill; [B28] Kartel Lookbook and [B29] Gap pitch deck, from Emmet in chat, the pages and GitHub.
+- v10 2026-12-02: [B28] decks are interactive, web-based, built with Claude Code, with animation and visitor tracking; [B2] launch line in my words. From Emmet in chat.
