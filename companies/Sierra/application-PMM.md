@@ -33,7 +33,7 @@ Not covered in my-context; Emmet to answer:
 - "Are you able to work from a Sierra office listed for this role?" Options: based in one / "not currently based ... open to relocation" / no. my-context says Los Angeles, and "fully onsite (5 days) is fine in LA or SF". The second option fits if relocation is a yes.
 - Languages (select all that apply, or "I prefer not to answer").
 - Metaview AI notetaker may transcribe interviews: Yes / No.
-- "What's your favorite junk food?"
+- "What's your favorite junk food?" Answered 2026-12-02: "Probably the coffee almond Häagen-Dazs ice cream bar."
 - Diversity survey: age, transgender, sexual orientation, communities (my-context has "not a protected veteran; no disability").
 
 Emmet ticks himself:
@@ -47,7 +47,8 @@ Draft of 2026-12-02, built from Emmet's words in chat. Humanizer: run.
 
 I'd rather show you the work than describe it:
 
-- kartel.ai - the website I positioned, wrote and coded for the Creative Strategy Engine launch
+- kartel.ai - the website I built end to end for the Creative Strategy Engine launch: positioning, copy and code
+- lookbook.kartel.ai/decks/kartel-lookbook/index.html - the presentation software I built, with the sales decks I made in it
 - kartel.ai/customers/newell/readout - the six-month pilot readout I wrote for Newell Brands
 - emmetreilly.com - my own site, built around a voice agent that answers questions about my background
 - meeple.chat - a networking community I built solo, where AI agents arrange introductions both people approve

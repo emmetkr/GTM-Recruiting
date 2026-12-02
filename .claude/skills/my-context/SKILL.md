@@ -48,6 +48,8 @@ needs it. Change facts here only; bump the version; add a changelog line.
 - EEO / self-ID (voluntary): Male; White (Not Hispanic or Latino); not a protected veteran;
   no disability.
 - How did you hear about us: the company's careers page, unless a referral or recruiter applies.
+- Favorite junk food (Sierra asked, 2026-12-02): the coffee almond Häagen-Dazs ice cream bar.
+- Relocation: open to relocating to San Francisco (on the Sierra resume and form, 2026-12-02).
 - Never auto-accept: arbitration agreements, certifications, attestations. I check those myself.
 
 ## My story
