@@ -1,4 +1,4 @@
-# ElevenLabs - Product Marketing, Agents - application answers (draft, not submitted)
+# ElevenLabs - Product Marketing, Agents - application answers (final 2026-12-02; sent to Bence Gedai by email, portal blocked by the 90-day cap)
 
 Posting: https://elevenlabs.io/careers/945abd50-09e6-4adb-b59b-0f0d17b9d507/product-marketing-agents (open 2026-11-28, published 2026-11-26)
 Resume: Emmet_Reilly_Resume_ElevenLabs_PMMAgents.pdf (rebuilt 2026-12-02 from companies/Sierra/Emmet_Reilly_Resume_Sierra_PMM.docx: relocation line dropped; skills add ElevenLabs Agents and Project Management, drop AI Agents, Google Slides and Enterprise Pilots. Disney PM bullet merged with the 2026-11-29 roadmap line; FarmLink replaced by the AI songs and Substack line ([B9], [B10]). Previous version in resume/archive/*_pre-sierra-base-2026-12-02.*)

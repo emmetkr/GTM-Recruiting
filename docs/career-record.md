@@ -391,6 +391,9 @@ Header: Los Angeles, CA | Open to relocation to San Francisco.
 Title: Head of GTM and Product Marketing, Kartel AI.
 Summary: "Product marketer and GTM operator positioning enterprise AI platforms. Head of GTM and first non-founder revenue hire at Kartel AI, where I led the platform launch, enterprise messaging, sales enablement, and pilot programs; former technical PM at Disney Streaming delivering ad-tech infrastructure for 200M+ subscribers."
 
+Superseded for PMM roles on 2026-12-02: the final ElevenLabs PMM resume, now resume/master/Emmet_Reilly_Resume_PMM.docx,
+holds the approved wording (sent to Bence Gedai 2026-12-02). Its answers are in resume/master/PMM-application-answers.md.
+The list below stays as the source of the facts.
 Bullets as approved, in priority order for a product marketing posting:
 - Launched Kartel’s Creative Strategy Engine in September 2026, defining its strategic positioning, writing the web copy, ad scripts, and thought-leadership posts, coding the site (1,000+ commits), and producing demos and campaigns that drove ~$1M of $2.8M+ pipeline and inbound from Omnicom, Publicis, and FanDuel.
 - Led Kartel’s services-to-SaaS pivot, defining the ICP, rebuilding positioning and case studies, setting pricing with the co-founders, and converting one-off projects into software pilots with Fortune 1000 brands.

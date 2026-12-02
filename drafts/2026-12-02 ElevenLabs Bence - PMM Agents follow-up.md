@@ -1,4 +1,4 @@
-# Follow-up to Bence Gedai (ElevenLabs), PMM Agents (draft, not sent)
+# Follow-up to Bence Gedai (ElevenLabs), PMM Agents (sent 2026-12-02, cc Tanner Skenderian)
 To: bence@elevenlabs.io
 From: e@emmetreilly.com
 Send as: a reply on the thread "Re: GTM Enablement - Product update", under the 2026-11-29 email.
