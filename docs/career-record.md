@@ -60,6 +60,8 @@ Adweek and AdExchanger (site). First non-founder revenue hire.
   others; 18,000 impressions is small, so lead with the inbound, not the impression count.
   Said 2026-12-02: I built the entire website and wrote all the positioning copy, the scripts for
   our ads and thought-leader posts, the entire Newell readout and the case studies.
+  Said 2026-12-02: I defined the strategic positioning of our strategy engine product (the Creative
+  Strategy Engine).
 - [B15] LinkedIn launch content. I created all the launch posts and ads with the CRO and co-founder
   Ben Kusin, incl. Ben's promoted launch post ("We just built the most powerful platform in the
   history of marketing") and the company ads (said 2026-11-28; posts read on LinkedIn that day).
@@ -105,6 +107,8 @@ Adweek and AdExchanger (site). First non-founder revenue hire.
 - [B17] Sales assets. A canonical sales repo, an objection library drawn from the ~350 meetings,
   Kartel Academy for customer training, and call scoring against the playbook. Source: resume.
   Said 2026-12-01: yes to Google Slides as a skill; which decks were built in it is not on file.
+  Said 2026-12-02: sales at Kartel is founder-led; the playbook, objection library and decks were
+  what I armed the co-founder with.
 - [B28] Kartel Lookbook (lookbook.kartel.ai/decks/kartel-lookbook/index.html). I built it (said
   2026-12-01). Every Kartel sales deck as coded HTML, assembled from shared components and one
   glossary; 18 decks live; a "create a deck" run clones, rebrands, registers and publishes a new
