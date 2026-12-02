@@ -20,15 +20,15 @@ This is work I have already done. At Kartel I launched our strategy platform in 
 
 The hardest problem I've had was selling Kartel AI as a software platform to buyers who knew us as a production company.
 
-Our early wins were AI production work for Fox and Newell Brands. They were real wins, but once we started selling the platform, those references made buyers think we were a video production shop. Buyers were wary of AI too: by 2026 most enterprise teams had sat through dozens of AI pitches and came in with questions about trust, security, legal and data. And we were still working out our own process: how to qualify a deal, and what a standard pilot and price should be.
+Our early wins were AI production work for Fox and Newell Brands. They were real wins, but once we started selling the platform, those references made buyers think we were a video production shop. The job was to market Kartel as a strategy engine, move the company away from one-off production work, and land subscription clients for our new core product.
 
-Kartel hired me in October 2025 to clean up the CRM and support sales ops. Within a year I was running go-to-market: the positioning and product story, the pricing, the website, the case studies, the demos, the outbound and the pilots. I was also the one selling, so every objection I heard in a meeting went straight into the site, the decks and the case studies. I built landing pages and decks for brands in ten industries so the same story worked for very different buyers.
+Buyers were wary of AI too: by 2026 most enterprise teams had sat through dozens of AI pitches and came in with questions about trust, security, legal and data. And we were still working out our own process: how to qualify a deal, and what a standard pilot and price should be.
+
+Kartel hired me in October 2025 to clean up the CRM and support sales ops. Within a year I was running go-to-market: the positioning and product story, the pricing, the website, the case studies, the demos, the outbound and the pilots. Because I was also the one selling, I could test our positioning in every meeting and see whether buyers understood the product and the offer. After each meeting, the sales system I designed with our CTO logged the objections buyers raised, and those fed a product marketing loop that never switched off: the decks, case studies, demo videos, ads, ICP targeting and pricing all changed with what we heard.
 
 To keep that pace, I learned to build with AI. With Claude Code I built the interactive product demo and Kartel Lookbook, a deck system that creates a branded client deck in about 90 seconds.
 
-We launched the Creative Strategy Engine in September 2026 on a site I designed, wrote and coded myself (1,000+ commits). The launch brought inbound from Omnicom, Publicis and FanDuel, and the LA Tourism & Convention Board signed a six-month platform contract in October.
-
-The lesson I took: agree on the success metric before a pilot starts, and write the case study into the contract.
+We launched the Creative Strategy Engine in September 2026 on a site I designed, wrote and coded myself (1,000+ commits). The site brought in about $1M in pipeline, including inbound from Omnicom, Publicis and FanDuel, and the LA Tourism & Convention Board signed a six-month platform contract in October.
 
 ## To check before submitting
 - Evidence pass 2026-11-28: every Kartel claim here was checked against docs/kartel-record.md. Humanizer full pass run the same day.
