@@ -14,7 +14,7 @@ I care about that mission because I've seen what agents do for a business. I've 
 
 I've worked in media and voice technology my whole career, from the media-engineering team behind Disney+ to AI music with 370K+ views on TikTok, and Meeple.chat, which I built on ElevenLabs Agents.
 
-At Kartel I've worked on both sides of go-to-market, across 100+ deals, ten industries and C-suite buyers. I sold AI into enterprise teams, tested our messaging in every meeting, and built the systems that let us change the positioning, website, demos and decks as fast as we learned.
+At Kartel I do both halves of this job, selling AI to enterprise teams across 100+ deals and ten industries and running the product marketing.
 
 That is the work this role needs: learning in the field which use cases win, then carrying them into new industries. I want to do that work for ElevenLabs Agents.
 
@@ -30,7 +30,7 @@ Kartel hired me in October 2025 to clean up the CRM and support sales ops. Withi
 
 To keep that pace, I learned to build with AI. With Claude Code I built the interactive product demo and Kartel Lookbook, a deck system that creates a branded client deck in about 90 seconds.
 
-We launched the Creative Strategy Engine in September 2026 on a site I designed, wrote and coded myself (1,000+ commits). The site brought in about $1M in pipeline, including inbound from Omnicom, Publicis and FanDuel, and the LA Tourism & Convention Board signed a six-month platform contract in October.
+We launched the Creative Strategy Engine in September 2026 on a site I designed, wrote and coded myself (1,000+ commits). The launch brought in about $1M in pipeline, including inbound from Omnicom, Publicis and FanDuel, and the LA Tourism & Convention Board signed a six-month platform contract in October.
 
 ## To check before submitting
 - Evidence pass 2026-11-28: every Kartel claim here was checked against docs/kartel-record.md. Humanizer full pass run the same day.
