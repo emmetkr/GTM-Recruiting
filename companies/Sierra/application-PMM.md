@@ -50,6 +50,7 @@ I'd rather show you the work than describe it:
 - kartel.ai - I built everything on this site myself: the positioning, copy, design, code, videos, product demo and case studies
 - lookbook.kartel.ai/decks/kartel-lookbook/index.html - the presentation software I built, with the sales decks I made in it
 - kartel.ai/cse/case-studies - the customer case study pages I made and shared
+- lookbook.kartel.ai/decks/kartel-x-gap-2026-10-29-e484/index.html - the pitch deck I built for Gap's CMO
 - kartel.ai/customers/newell/readout - the six-month pilot readout I wrote for Newell Brands
 - emmetreilly.com - my own site, built around a voice agent that answers questions about my background
 - meeple.chat - a networking community I built solo, where AI agents arrange introductions both people approve
