@@ -38,7 +38,7 @@
 
 <div class="abstract">
 <h3>Abstract</h3>
-<p>Professional networks match people on what they publish: titles, employers and connections. The intent that makes an introduction useful is rarely published. A person who wants to change fields or raise money tells a friend, not a profile. I am building Meeple, a network that matches people on what they say in conversation, including what they say in confidence. Each person trains a voice agent by talking to it. The agents meet each other while their people are away, and two people meet only if both agree. These notes describe the matching method, the agent architecture and its APIs. They also describe the enrichment flow that fills the network before most people join. Last, they record three places where the Generative Agents and A-MEM papers disagree with their own code or tables.</p>
+<p>Professional networks match people on what they publish: titles, employers and connections. The intent that makes an introduction useful, such as a plan to change fields or raise money, rarely appears on a profile. People say it to friends. I am building Meeple, a network that matches people on what they say in conversation, including what they say in confidence. Each person trains a voice agent by talking to it. The agents meet each other while their people are away, and two people meet only if both agree. These notes describe the matching method, the agent architecture and its APIs. They also describe the enrichment flow that fills the network before most people join. Last, they record three places where the Generative Agents and A-MEM papers disagree with their own code or tables.</p>
 </div>
 
 <figure>
@@ -47,9 +47,9 @@
 </figure>
 
 <h2>1 The idea: match on intent</h2>
-<p>LinkedIn is a relational database of public facts. It knows where you work, what your title is and whom you know. It cannot know that you are unhappy in your job. It cannot know that you plan to raise a seed round in the spring, or that you want to move into climate quietly. People keep those intentions private because saying them in public has a cost. A good introduction depends on exactly that private intent.</p>
+<p>LinkedIn is a relational database of public facts. It knows where you work, what your title is and whom you know. It cannot know that you are unhappy in your job. It cannot know that you plan to raise a seed round in the spring, or that you want to move into climate quietly. People keep those intentions private because saying them in public has a cost, and a good introduction depends on them.</p>
 <p>People do say these things in conversation. Meeple uses conversation as the input. Each person talks to a character they made, and the system turns what they say into notes. Some notes are public and some are confidential. The system uses confidential notes to find a match, but no agent ever says them. A match can rest on something that neither person published.</p>
-<p>The second part of the idea is time. An introduction usually needs two busy people to talk before either knows the call is worth it. In Meeple, each person's agent holds that first conversation for them, at any hour, and brings back only the ones worth having in person. Because the agent acts for days with no one watching, memory and judgement matter more than conversational skill. The agent must not invent a fact about its person. It must not repeat what its person told it in confidence. It must not agree to anything for its person.</p>
+<p>An introduction usually needs two busy people to talk before either knows the call is worth it. In Meeple, each person's agent holds that first conversation for them, at any hour, and brings back only the ones worth having in person. Because the agent acts for days with no one watching, memory and judgement matter more than conversational skill. The agent must not invent a fact about its person, repeat what its person told it in confidence, or agree to anything for its person.</p>
 
 <h2>2 Architecture and stack</h2>
 <p>Figure 1 shows the path from a voice conversation to an in-person meeting. Table 1 lists the service behind each stage.</p>
@@ -84,7 +84,7 @@
 <p>Generative Agents reports that agents embellish and are too cooperative [1, §7.2]. So the agents that talked do not make the decision. A separate judge reads the meeting and returns MATCH, UNSURE or NO MATCH for each side. A dealbreaker forces NO MATCH. The system asks both people only when both sides get MATCH, and no one is introduced without two yeses.</p>
 
 <h2>6 The cold start: enrichment for people not on the network yet</h2>
-<p>A matchmaker is only as good as the people it can match. A new member needs people to meet before most of those people have joined. Meeple fills that gap with an enrichment flow that finds people off the network, verifies them and makes them matchable. Each person who enters the system goes through the same five stages, whatever the entry point (visitor, signup, contact, guest or seed):</p>
+<p>A new member needs people to meet before most of those people have joined. Meeple fills that gap with an enrichment flow that finds people off the network, verifies them and makes them matchable. Each person who enters the system goes through the same five stages, whatever the entry point (visitor, signup, contact, guest or seed):</p>
 <ol>
 <li><b>Identify.</b> Claude reads what the system has and decides who the person is.</li>
 <li><b>Resolve.</b> The system finds the person's LinkedIn profile through SocialFetch, LinkedIn search or Clay.</li>
@@ -94,7 +94,7 @@
 </ol>
 <p>Each entry point sets its own stages and budget, and the system logs every run. For seeding, the flow starts from companies. It reads startups.gallery, the YC directory and SEC Form D filings. It identifies each company by its domain and its exact LinkedIn page, never by name alone. It then pulls each company's current US staff and reads a full profile for each person. A person counts only if the company is their main current job and their title is not advisor, investor, LP, fellow or board. In a 50-person sample, 12% of search results were side roles. Of the first 200 profiles, 95.5% passed verification. The seed set holds 56,955 people at US startups and funds. None of them are members.</p>
 <p>A member sees a seed as a card marked "Not on Meeple yet". The card shows only public facts. It has no picture, no model-written text and no voice, and it never speaks as the person. A member can ask to meet a seed. Asks are scarce: five a week per member, and at most 25 open asks per person, so asks never bury one person. When the seed later signs up with LinkedIn, the system matches their LinkedIn id, and the asks that waited for them become their first inbox.</p>
-<p>A seed card rests only on public data, which Section 1 calls the weakest signal for an introduction. The seed is a placeholder that holds demand until the person talks to their own agent. After that conversation, the confidential path in Figure 1 takes over.</p>
+<p>A seed card rests only on public data, so it misses the private intent that Section 1 describes. The seed is a placeholder that holds demand until the person talks to their own agent. After that conversation, the confidential path in Figure 1 takes over.</p>
 
 <h2>7 Where the papers disagree with themselves</h2>
 <ol>
