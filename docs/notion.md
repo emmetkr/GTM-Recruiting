@@ -56,3 +56,17 @@ job-search contacts; it writes into Kartel's HubSpot.
 - Find a person: `clay searches query-mode create --query 'select from people where full_name contains "X" and experiences.any(is_current = true and company_name contains "Co")'` then `clay searches query-mode run <searchId>`.
 - Work email: `clay routines runs start function:t_0tnqqjc52aCaY6PFz8S --input '{"items":[{"id":"x","inputs":{"Full Name":"...","Company Name":"...","Company Domain":"...","LinkedIn URL":"..."}}]}'` then `clay routines runs get <runId>`. 11-step waterfall with validation.
 - First use: John Santorum → john@elevenlabs.io (2026-11-05).
+
+## Sidebar and CRM layout (set 2026-12-02)
+The Notion sidebar has a "Job Search" tab laid out like a CRM: Deals (Applications, "Next steps"
+view), Contacts (Contacts, "People to contact" view) and Leads (Job Leads, "Shortlisted" view), with
+shortcuts to the dashboard and the four databases. The labels are sidebar-only; the databases keep
+their names. Applications also has a "Pipeline board" view grouped by Stage. "New leads to triage"
+is grouped by Role type. The dashboard opens with a dated pipeline summary that is written by hand
+and must be refreshed when a stage changes.
+
+## Backlog (Emmet, 2026-12-02; not started, wait for his go)
+- Outbound that finds the key people to reach at each target company, built the way Meeple's
+  outbound is (see the OUTBOUND-PLAN page under Meeple in Notion). The Outbound Connector routine
+  already adds Suggested contacts on Mondays and Thursdays; this would go further.
+- A Companies database (accounts) that Deals, Contacts, Leads and Calls all relate to.
