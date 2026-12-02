@@ -1,4 +1,4 @@
-# Sierra - Product Marketing Manager - application (draft, not submitted)
+# Sierra - Product Marketing Manager - application (submitted 2026-12-02)
 
 Posting: https://jobs.ashbyhq.com/Sierra/66324233-f3af-496a-b43d-ebe1a6a0e2d0
 Apply: https://jobs.ashbyhq.com/Sierra/66324233-f3af-496a-b43d-ebe1a6a0e2d0/application
