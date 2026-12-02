@@ -1,0 +1,24 @@
+# Sierra - LinkedIn message to Jack Van Slyke (draft, not sent)
+
+To: Jack Van Slyke, Agent Strategist at Sierra (LinkedIn export of 2026-11-14)
+Profile: https://www.linkedin.com/in/jack-van-slyke-343a14136/
+Connected on LinkedIn since 2018-12-11. No past LinkedIn messages in the export.
+Role: Product Marketing Manager, https://jobs.ashbyhq.com/Sierra/66324233-f3af-496a-b43d-ebe1a6a0e2d0
+Send: 2026-12-02, from LinkedIn. Emmet sends.
+Humanizer: run 2026-12-02.
+
+---
+
+Hey Jack - hope you're doing well! I'm applying to the Product Marketing Manager role at Sierra and saw you're an Agent Strategist there.
+
+For the past year I've been the first non-founder revenue hire at Kartel AI, where I positioned and launched the platform and built the pitches and sales assets for 10 industries.
+
+Would you be open to a quick call this week? I'd love to hear how product marketing works with agent development at Sierra. If it sounds like a fit, I'd appreciate a referral or a pointer to who is hiring for the role.
+
+Best,
+Emmet
+
+---
+
+To fill in before sending:
+- How Emmet and Jack know each other is not on file. Add a line on it if there is one.
