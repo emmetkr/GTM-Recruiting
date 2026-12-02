@@ -10,7 +10,9 @@ Humanizer: full pass run 2026-11-28, and again on the first answer 2026-11-29 (s
 
 Voice is becoming the way people use technology and the way they talk to companies. ElevenLabs is in a rare position: its agents sit inside the core functions of its clients, changing how they sell, how they serve customers and how they run their operations.
 
-I've worked in media and voice technology my whole career, from the media-engineering team behind Disney+ to AI music with 370K+ views on TikTok. I've also built with this technology myself: Meeple.chat runs on ElevenLabs Agents.
+I care about that mission because I've seen what agents do for a business. I've watched them change the work of our client teams and our own day-to-day operations at Kartel, and I build with them in my free time, so I see how fast the models are improving.
+
+I've worked in media and voice technology my whole career, from the media-engineering team behind Disney+ to AI music with 370K+ views on TikTok, and Meeple.chat, which I built on ElevenLabs Agents.
 
 At Kartel I've worked on both sides of go-to-market, across 100+ deals, ten industries and C-suite buyers. I sold AI into enterprise teams, tested our messaging in every meeting, and built the systems that let us change the positioning, website, demos and decks as fast as we learned.
 
