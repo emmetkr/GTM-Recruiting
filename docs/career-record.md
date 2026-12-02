@@ -284,6 +284,15 @@ Production. GPA 3.5, Dean's List.
     "99% CRM accuracy", "8+ enterprise brands".
   - Back on resumes, 2026-11-30: "25 hours a week to minutes" (my word) and the Newell readout
     figures under [B3]. Say "95% less time" on one workflow, not "95% fewer fixes".
+  - Decided 2026-12-02 (Sierra PMM resume): "~$1M of $2.8M+ pipeline" is back on resumes in my
+    wording, next to the named inbound (Omnicom, Publicis, FanDuel). Still off: "~$240K in closed
+    revenue", "99% CRM accuracy", "8+ enterprise brands". docs/kartel-record.md shows $429,600 in
+    deals created since launch, so have the definition of pipeline ready.
+  - No small counts in copy unless a large deal size backs them (said 2026-12-02): not "about 20
+    inbound demo requests", "18 decks", "18,000 impressions", "50 beta users" or "closed six". Name
+    the companies or the outcome instead. This overrides the small figures listed above.
+  - Newell results to quote, all from the readout I wrote: 1,180 finished assets, 4.3x monthly
+    output, kickoff-to-final from 24.8 business days to 13.2.
 - AI song views: 370K+ or "over 370,000". Not 350K.
 - Kartel Academy, canonical sales repo, objection library, call scoring: the enablement proof.
 
@@ -291,6 +300,13 @@ Production. GPA 3.5, Dean's List.
 - Kartel title: "Head of GTM" on resumes, forms and in interviews. Never "Director of GTM".
   Said 2026-12-02: on the Sierra PMM resume the title line reads "Head of GTM and Product
   Marketing". For product marketing roles only unless I say otherwise.
+- Company line (said 2026-12-02): "Seed-stage ($5.5M) AI creative strategy platform for brands."
+  Say what Kartel is now; leave the pivot to the bullet that covers it.
+- Product name on resumes: Creative Strategy Engine.
+- Decks: I created them myself. Never "used to pitch"; say "created the decks for" or "built".
+- Sales at Kartel is founder-led. My enablement work armed the co-founder.
+- LinkedIn views for the open-source GTM system: not on resumes. The post is deleted and the
+  figure is unsettled (30k said 2026-12-02, 40,000 said 2026-11-30).
   The signed offer letter (2026-06-24) says Director of Customer Success, effective
   2026-03-01, contractor since 2025-10-01. If a form or background check asks for the
   official title, ask me first.
@@ -330,6 +346,57 @@ Other:
 13. Disney start: the site's summary line says 2020–2025 (it counts the internship); the title
     dates are Jun 2021 – Oct 2025.
 14. Which of the brands in [B14] were real pitches I can name?
+15. Pipeline: "~$1M of $2.8M+" is on the Sierra resume by my choice; the Kartel record shows
+    $429,600 created since launch. What definition gets to $1M and $2.8M?
+16. Instacart and Spectrum decks: I said I built them; neither is on the Lookbook index page.
+17. Visitor and click tracking in the Lookbook: from me only; not seen on the index page or checked
+    in the repo.
+18. Not on file, asked 2026-12-02: any event, webinar or panel work; which decks were built in
+    Google Slides.
+
+## Resume in use for product marketing roles (2026-12-02)
+Base file: `resume/master/Emmet_Reilly_Resume_PMM.docx`, a copy of the Sierra PMM resume as I
+approved it line by line on 2026-12-02. It started from my own preferred PMM resume
+(`~/Downloads/Emmet_Reilly_Resume_GTM.docx`, also the ElevenLabs PMM file). Start PMM tailoring from
+this file and keep my wording; do not rebuild from the older resumes in `resume/archive/`.
+For sales roles the base is my OpenAI resume (`companies/OpenAI/Emmet_Reilly_Resume_OpenAI.pdf`).
+
+Header: Los Angeles, CA | Open to relocation to San Francisco.
+Title: Head of GTM and Product Marketing, Kartel AI.
+Summary: "Product marketer and GTM operator positioning enterprise AI platforms. Head of GTM and first non-founder revenue hire at Kartel AI, where I led the platform launch, enterprise messaging, sales enablement, and pilot programs; former technical PM at Disney Streaming delivering ad-tech infrastructure for 200M+ subscribers."
+
+Bullets as approved, in priority order for a product marketing posting:
+- Launched Kartel’s Creative Strategy Engine in September 2026, defining its strategic positioning, writing the web copy, ad scripts, and thought-leadership posts, coding the site (1,000+ commits), and producing demos and campaigns that drove ~$1M of $2.8M+ pipeline and inbound from Omnicom, Publicis, and FanDuel.
+- Led Kartel’s services-to-SaaS pivot, defining the ICP, rebuilding positioning and case studies, setting pricing with the co-founders, and converting one-off projects into software pilots with Fortune 1000 brands.
+- Armed founder-led sales with a playbook, objection library, and Kartel Lookbook, custom presentation software coded with Claude Code that tracks visits and clicks; built Kartel Academy for customer training, agency landing pages, and industry decks for retail, healthcare, travel, and media, including Gap, Instacart, and SharkNinja.
+- Designed a multi-agent system with Kartel’s CTO that automated lead enrichment, qualification, follow-ups, deal documentation, and CRM updates, cutting sales operations from 25 hours a week to minutes.
+- Ran Newell Brands’ six-month pilot and wrote the readout its brand managers took to leadership: 1,180 finished assets, 4.3x monthly output, and kickoff-to-final cut from 24.8 business days to 13.2.
+- Created Kartel’s Qualified Founders program, a credit-based trial built to convert select startup ($5M+ ARR) and enterprise ($1B+ revenue) accounts, including Olive, The Joint, StarTech, Travelpro, Prestige Consumer Healthcare, and the University of Virginia.
+- Led delivery for the Disney+ ad tier across 100+ advertising partners, aligning product, engineering, content studios, and operations for the Disney+ Basic launch.
+- First program-management hire on Disney’s media-engineering team, building program frameworks and coordinating engineering delivery across Disney+, Hulu, Star+, and ESPN+.
+- Managed Hulu’s content integration into Disney+, moving 100,000+ assets through the ingest system without downtime and coordinating technical dependencies across internal and external teams.
+- Built Meeple.chat, an asynchronous networking community powered by AI agents, and launched its November 2026 beta with agent-to-agent matching, mutually opt-in introductions, and ElevenLabs’ realtime voice technology.
+- Built emmetreilly.com around an ElevenLabs voice agent that answers visitors’ questions about my background.
+- Co-founded Inserve, a Cornell-backed EdTech startup that grew to 2,500+ users through university partnerships.
+- Built FarmLink’s donations page for a grassroots food-rescue nonprofit that raised $150K+.
+
+Skills: Product Marketing · Positioning & Messaging · Product Launch · Sales Enablement · Copywriting · Pricing · AI Agents · Claude Code · Google Slides · Enterprise Pilots · GTM Engineering · HubSpot · Clay · Git/GitHub
+
+How these were chosen (my calls, 2026-12-02): launch first, then positioning, then sales assets,
+then the AI system, then customer results; five or six Kartel bullets at most; every bullet needs a
+result or named companies; industries named are the four that overlap the employer's own.
+
+## Work links and what I've cleared (2026-12-02)
+- kartel.ai: I built everything on the site (positioning, copy, design, code, videos, product demo,
+  case studies). Fine to share.
+- kartel.ai/cse/case-studies: the customer case study pages I made and shared. Fine to share.
+- lookbook.kartel.ai/decks/kartel-lookbook/index.html: cleared by me for the Sierra application.
+  It lists client names and pricing decks, so ask me again for each new company.
+- lookbook.kartel.ai/decks/kartel-x-gap-2026-10-29-e484/index.html: the Gap CMO deck. I put it in
+  the Sierra note; Claude advised cutting it because Gap is a Sierra customer. Ask each time.
+- kartel.ai/customers/newell/readout: password-protected customer document. Ask each time; I add
+  the password myself.
+- emmetreilly.com, meeple.chat, emmetreilly.com/media/agents-that-network.pdf: mine, always fine.
 
 ## Changelog
 - v1 2026-11-28: created from my-context v12 (resume bullets, canonical numbers, claims to keep
@@ -351,3 +418,4 @@ Other:
 - v10 2026-12-02: [B28] decks are interactive, web-based, built with Claude Code, with animation and visitor tracking; [B2] launch line in my words. From Emmet in chat.
 - v10 2026-12-02 (later): [B28] Lookbook as custom presentation software with visit and click analytics; the ten companies I built decks for. From Emmet in chat.
 - v10 2026-12-02 (later): [B2] ICP, agency landing pages, launch positioning and copy; lead with inbound over impressions. From Emmet in chat.
+- v10 2026-12-02 (end of session): approved PMM resume lines, PMM base file, work links and what is cleared, canonical-number decisions, new claims rules and open conflicts 15-18.

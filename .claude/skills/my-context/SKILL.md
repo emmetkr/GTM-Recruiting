@@ -8,7 +8,7 @@ description: >
   when I say "update my context" / "my comp floor is now..." / "add this bullet".
 ---
 
-# My context (v13, 2026-11-28)
+# My context (v14, 2026-12-02)
 
 Only what I have said or what is on my resume. `TODO` where I haven't said; ask when a workflow
 needs it. Change facts here only; bump the version; add a changelog line.
@@ -17,6 +17,8 @@ needs it. Change facts here only; bump the version; add a changelog line.
 - Titles: GTM Enablement, Product Marketing, Growth, Deployment / Adoption Strategist, GTM lead
   at AI-native companies. Pure quota-carrying AE is not the target (Alex George's read, 2026-10-28,
   which I accepted).
+- Also in play since 2026-12-02: Sierra (Product Marketing Manager), OpenAI (Account Director,
+  Startups | New Business) and Profound (intro to James, who runs GTM).
 - Companies in play: ElevenLabs, Suno, Simile, Subject. Scout list: ElevenLabs, Suno, Simile,
   Subject, Udio, Runway, Pika, Hedra, Captions, Descript, Cartesia, Hume, Sesame, Anthropic.
 - Location: Los Angeles. Remote fine. US + Europe hours OK.
@@ -50,6 +52,12 @@ needs it. Change facts here only; bump the version; add a changelog line.
 - How did you hear about us: the company's careers page, unless a referral or recruiter applies.
 - Favorite junk food (Sierra asked, 2026-12-02): the coffee almond Häagen-Dazs ice cream bar.
 - Relocation: open to relocating to San Francisco (on the Sierra resume and form, 2026-12-02).
+- "Are you able to work from our office?" when the office is in San Francisco: "not currently
+  based there, open to relocation".
+- AI notetaker consent (Metaview and similar): TODO, ask me.
+- Languages I'm fluent in beyond English: TODO, ask me.
+- Optional "anything else" box: I want to show, not tell. Lead with links to my work (see "Work
+  links" in docs/career-record.md), then a short why-this-company paragraph, then location.
 - Never auto-accept: arbitration agreements, certifications, attestations. I check those myself.
 
 ## My story
@@ -62,8 +70,23 @@ needs it. Change facts here only; bump the version; add a changelog line.
   follow up → I pitch. The site runs an ElevenLabs agent recruiters bring up unprompted.
 - Gaps I own: no enablement title (I ran the function); enterprise revenue is recent and small
   (first contracts in 2026); selling-to-developers motion is new to me.
+- Why agents (said 2026-12-02, for Sierra): "I'm passionate about building agents for industries.
+  I saw work trending in this direction by doing consultative sales and training teams to use AI
+  and training a platform to have context about their brand and role."
+- Product marketing story (said 2026-12-02): I launched an entire platform. I defined the ICP and
+  the strategic positioning of the strategy engine, built every single thing on the site, wrote
+  the positioning copy, ad scripts and thought-leader posts, the Newell readout and the case
+  studies, and built the decks. "I'm perfect for this role. We just have to sell it."
 - Weakness I name: timing on usage-based pricing / "product-market fit is also the business
   model". Stop at the lesson.
+
+## How I want resumes worked on (said 2026-12-02)
+- Start from my own latest resume for that kind of role and edit it; don't rebuild from scratch.
+- When I flag a line, fix it and show me the new line. Keep the point, tighten the words.
+- Results and named companies over activity lists. No small numbers.
+- Not too many bullets: five or six for Kartel. Order them by what the posting asks for first.
+- Scan the posting for anything the resume doesn't back up, and ask me before assuming I haven't
+  done it.
 
 ## Career facts: moved to `docs/career-record.md`
 My roles, resume bullets by id ([B1]...), canonical numbers, "Claims to keep tight" and the open
@@ -89,3 +112,5 @@ my-context for a career fact, a number or a claim. This file keeps who I am as a
 - v11 2026-11-28: [B14] industry pitches across 10 industries, from Emmet's screenshot.
 - v12 2026-11-28: pointer to docs/meeple/HOW-MEEPLE-IS-BUILT.md under [B12].
 - v13 2026-11-28: career facts, canonical numbers and claims moved to docs/career-record.md.
+- v14 2026-12-02: Sierra, OpenAI and Profound in play; relocation and office answers; junk food;
+  "anything else" approach; why agents; product marketing story; how I want resumes worked on.
