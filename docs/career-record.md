@@ -54,6 +54,10 @@ Adweek and AdExchanger (site). First non-founder revenue hire.
   creating messaging, interactive web-based presentation decks with Claude Code, animation, visitor
   tracking, demo videos, onboarding flows, customer case-study pages with demo-booking attribution,
   and email and influencer campaigns; personally coded the website with over 1,000+ commits."
+  Said 2026-12-02: I defined our ICP, made the agency landing pages and then the final iteration of
+  the current site, and did the launch positioning, copy, demo videos, presentations for key clients,
+  deal cycles, closed accounts and pitches. The LinkedIn campaign led to inbound from Omnicom and
+  others; 18,000 impressions is small, so lead with the inbound, not the impression count.
 - [B15] LinkedIn launch content. I created all the launch posts and ads with the CRO and co-founder
   Ben Kusin, incl. Ben's promoted launch post ("We just built the most powerful platform in the
   history of marketing") and the company ads (said 2026-11-28; posts read on LinkedIn that day).
@@ -338,3 +342,4 @@ Other:
 - v9 2026-12-01: [B17] Google Slides as a skill; [B28] Kartel Lookbook and [B29] Gap pitch deck, from Emmet in chat, the pages and GitHub.
 - v10 2026-12-02: [B28] decks are interactive, web-based, built with Claude Code, with animation and visitor tracking; [B2] launch line in my words. From Emmet in chat.
 - v10 2026-12-02 (later): [B28] Lookbook as custom presentation software with visit and click analytics; the ten companies I built decks for. From Emmet in chat.
+- v10 2026-12-02 (later): [B2] ICP, agency landing pages, launch positioning and copy; lead with inbound over impressions. From Emmet in chat.
