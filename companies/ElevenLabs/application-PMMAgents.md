@@ -10,7 +10,7 @@ Humanizer: full pass run 2026-11-28, and again on the first answer 2026-11-29 (s
 
 I've been drawn to voice and media technology my whole career. At Disney I worked on the media-engineering team behind Disney+, I make AI music that has passed 370,000 views on TikTok, and I built Meeple.chat on ElevenLabs Agents.
 
-Agents is also where my work at Kartel comes together: consultative sales and product marketing. For the past year I've sold and deployed marketing agents for enterprise teams, and taught their executives how to give an agent the right data and context. I also ran the product marketing for our launch in September 2026, from the positioning and pricing to the website, demos and ads.
+Agents is also where my work at Kartel comes together: consultative sales and product marketing. For the past year I've sold and deployed marketing agents for enterprise teams, across 100+ deals and about 460 meetings, and taught their executives how to give an agent the right data and context. I also ran the product marketing for our launch in September 2026, from the positioning and pricing to the website, demos and ads.
 
 Voice agents sit inside core business functions: sales, customer support and training. Winning there means finding the use cases that work in each industry and explaining them clearly. That's what I did at Kartel with the Qualified Founders program, a credit-based trial I modeled on Carles Reina's go-to-market at ElevenLabs, where companies from $5M+ ARR startups to $1B+ enterprises, including Prestige Consumer Healthcare and the University of Virginia, could prove a use case before buying.
 
