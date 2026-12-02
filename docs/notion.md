@@ -82,6 +82,10 @@ stage changes. No stage tables, deal tables or change logs on the dashboard.
 - "Who to contact" (text): the likely hiring manager's title, marked as a guess from the title,
   then the people already in Contacts at that company with warmth, Hot and Warm first. Names come
   only from Contacts or the posting. The Scout page says how to fill it for new rows.
+- Company is a select (was text, converted 2026-12-02 with values kept) so it filters from a
+  dropdown. Industry (select) is set per company: Voice & audio AI, Music AI, Creative & video AI,
+  AI labs, Customer service AI agents, AI dev tools, AI infrastructure, AI apps, Marketing tech,
+  AI simulation.
 - The dashboard's leads view is "All postings": one flat table, every lead not Pass or Applied,
   sorted by Fit, with quick filters for Role type, Status and Company (Emmet: groups by role were
   hard to scan). Shortlisted and New this week also have a Role type quick filter.
