@@ -122,6 +122,9 @@ Adweek and AdExchanger (site). First non-founder revenue hire.
   website and everything to facilitate these sales that drove pipeline, and the whole enrichment
   flows." Resume wording: "main point of contact for key accounts Holley and Prestige"; "helped
   source and close Newell Brands with a Kartel co-founder". Which co-founder: not on file.
+  Pipeline on resumes (said 2026-12-03): "$1M+ in pipeline". "$4.4M" or "deals worth $4.4M" reads as
+  closed, and none of those deals closed. $4.4M is every deal I owned, including production
+  (services) deals, not platform pipeline. Keep it off resumes; have it ready only as "all deals I owned".
 - [B16] Positioning and packaging. Repositioned Kartel from services to SaaS: rebuilt the
   positioning, pricing and case studies, and converted one-off projects into software pilots with
   Fortune 1000 companies. Source: resume of 2026-11-23. In my words (said 2026-11-30): I built the

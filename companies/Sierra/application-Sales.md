@@ -9,7 +9,7 @@ Humanizer: run 2026-12-03. Rewritten 2026-12-03 (second pass): key accounts name
 Order: account executive work first (pipeline, closing, the Newell account), then sales engineering (strategy presentations and demos, the site and product demo, the AI sales engine).
 
 ## Flags (one line each)
-- Pipeline is $4.4M (deals owned since 2025-10-01, verified). The PMM resume Sierra already has says "~$1M of $2.8M+". Be ready to explain both: $4.4M is everything you owned; ~$1M is what came from the launch.
+- Pipeline now reads "$1M+" (Emmet, 2026-12-03: "$4.4M" read as closed, and none of those deals closed). This matches the "~$1M" on the PMM resume Sierra already has. $4.4M is every deal owned, production deals included; it stays off resumes.
 - Newell: "helped source and close... with a Kartel co-founder" is your wording from 2026-12-03. LA Tourism (signed) is no longer named.
 - Holley is now named next to the $192K figure. Customer name plus deal size on a resume: your call.
 - Gap: Ben Kusin found the insights; the bullet credits Kartel's read and says you built the deck.
