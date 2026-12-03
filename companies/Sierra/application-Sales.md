@@ -10,7 +10,7 @@ Order: account executive work first (pipeline, closing, the Newell account), the
 
 ## Flags (one line each)
 - Pipeline now reads "$1M+" (Emmet, 2026-12-03: "$4.4M" read as closed, and none of those deals closed). This matches the "~$1M" on the PMM resume Sierra already has. $4.4M is every deal owned, production deals included; it stays off resumes.
-- Newell: "helped source and close... with a Kartel co-founder" is your wording from 2026-12-03. LA Tourism (signed) is no longer named.
+- Newell: "helped close" (inbound lead, not sourced by you; said 2026-12-03). LA Tourism (signed) is no longer named.
 - Holley is now named next to the $192K figure. Customer name plus deal size on a resume: your call.
 - Gap: Ben Kusin found the insights; the bullet credits Kartel's read and says you built the deck.
 - "$192K": order form, not signed; HubSpot doesn't say whether it is annual.

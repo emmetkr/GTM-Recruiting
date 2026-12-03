@@ -124,7 +124,7 @@ Adweek and AdExchanger (site). First non-founder revenue hire.
   [the] founder. I built the systems, case studies, decks, did all the demos and pitches, the
   website and everything to facilitate these sales that drove pipeline, and the whole enrichment
   flows." Resume wording: "main point of contact for key accounts Holley and Prestige"; "helped
-  source and close Newell Brands with a Kartel co-founder". Which co-founder: not on file.
+  close Newell Brands". Newell came in inbound (said 2026-12-03); I did not source it, so never "source".
   Said 2026-12-03: "I also built the entire Newell case study sent to executive leadership, I built
   the Instacart deck to get in the qualified vendors program (ignored), the website." The Instacart
   deck got no reply; never imply a result. Resume wording: "the Newell case study for its executive
