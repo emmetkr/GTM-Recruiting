@@ -136,6 +136,8 @@ Adweek and AdExchanger (site). First non-founder revenue hire.
   Fortune 1000 companies like Prestige and Holley across 10 industries." Resume wording: "sold on a
   two-person team". Prestige and Holley are below Fortune 1000 (see [B14] notes);
   only Newell is Fortune 1000, so never call those two Fortune 1000.
+  Said 2026-12-03 (Newell): I worked with forward-deployed engineering and production teams to build
+  the custom workflow. No product team involved; say "forward-deployed engineering and production teams".
   Pipeline on resumes (said 2026-12-03): "$1M+ in pipeline". "$4.4M" or "deals worth $4.4M" reads as
   closed, and none of those deals closed. $4.4M is every deal I owned, including production
   (services) deals, not platform pipeline. Keep it off resumes; have it ready only as "all deals I owned".
