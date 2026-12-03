@@ -400,7 +400,9 @@ Base file: `resume/master/Emmet_Reilly_Resume_PMM.docx`, a copy of the Sierra PM
 approved it line by line on 2026-12-02. It started from my own preferred PMM resume
 (`~/Downloads/Emmet_Reilly_Resume_GTM.docx`, also the ElevenLabs PMM file). Start PMM tailoring from
 this file and keep my wording; do not rebuild from the older resumes in `resume/archive/`.
-For sales roles the base is my OpenAI resume (`companies/OpenAI/Emmet_Reilly_Resume_OpenAI.pdf`).
+For sales roles (AE, SE, sales director) the base since 2026-12-03 is `resume/master/Emmet_Reilly_Resume_Sales.docx`,
+a copy of the Sierra sales resume (AE and SE in one). The OpenAI resume sent 2026-11-30
+(`companies/OpenAI/Emmet_Reilly_Resume_OpenAI.pdf`) is the older sales version. `resume/README.md` lists what is current.
 
 Header: Los Angeles, CA | Open to relocation to San Francisco.
 Title: Head of GTM and Product Marketing, Kartel AI.

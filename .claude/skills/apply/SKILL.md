@@ -23,7 +23,10 @@ description: >
   or a "Head of" / 8+ years ask.
 
 ## The resume and cover letter
-- Start from `resume/master/Emmet_Reilly_Resume_GTM.docx` and the cover letter layout in
+- Start from the master for the role type in `resume/README.md` (sales:
+  `resume/master/Emmet_Reilly_Resume_Sales.docx`; product marketing / GTM:
+  `resume/master/Emmet_Reilly_Resume_PMM.docx`), add the new file to that README's "As sent"
+  table once it is submitted, and use the cover letter layout in
   `companies/ElevenLabs/Emmet_Reilly_Cover_Letter_ElevenLabs_EnterprisePM.docx`. Edit with
   python-docx; remove `w:hyperlink` elements from a paragraph before rewriting it, or the old
   link text is left behind. PDF: `soffice --headless --convert-to pdf`. Resume stays one page:
