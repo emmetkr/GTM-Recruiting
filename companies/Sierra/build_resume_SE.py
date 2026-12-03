@@ -24,16 +24,12 @@ set_text(P[5], "Seed-stage ($5.5M) growth intelligence platform for brands: the 
 bullets = [
  "Brought Kartel’s strategy platform to market in September 2026, coding the website and product demo (1,000+ commits) and creating onboarding flows, case studies, and campaigns that generated $1M+ in pipeline.",
  "Built Kartel Lookbook, presentation software coded with Claude Code, plus the sales playbook, objection library, Kartel Academy for customer training, and pitch decks for brands including Gap, Instacart, and SharkNinja.",
- "Managed Newell Brands’ six-month pilot with weekly executive syncs and team training, and wrote the readout its brand managers took to leadership: 4.3x monthly output and 47% faster kickoff-to-final.",
- "Worked with forward-deployed engineering and production teams to build a custom workflow for Newell that cut product-accuracy fix time by 95%, and opened Marmot and Newell Canada upsells.",
+ "Managed Newell Brands’ six-month pilot through weekly executive syncs, working with forward-deployed engineering and production teams on a custom workflow that cut product-accuracy fix time by 95%. Wrote the leadership readout (4.3x output, 47% faster kickoff-to-final) and opened Marmot and Newell Canada upsells.",
  "Main point of contact for Prestige Consumer Healthcare ($1B+ over-the-counter health) through budget approval and contract redlines, and took Holley ($600M+ auto parts) to order form on a $192K deal.",
  "Designed a multi-agent system with Kartel’s CTO that automated lead enrichment, qualification, follow-ups, deal documentation, and CRM updates, cutting sales operations from 25 hours a week to minutes.",
  "Led GTM through Kartel’s services-to-SaaS pivot for Fortune 500 and 1000 brands, and created the Qualified Founders program, a credit-based trial where companies prove a use case before they buy.",
 ]
-import copy
-extra = copy.deepcopy(P[11]._p); P[11]._p.addnext(extra)
-KB = [P[6], P[7], P[8], P[9], P[10], P[11], docx.text.paragraph.Paragraph(extra, P[11]._parent)]
-for p_, b in zip(KB, bullets): set_text(p_, b)
+for i, b in zip(range(6, 12), bullets): set_text(P[i], b)
 disney = [
  "Led engineering delivery for the Disney+ ad tier with 100+ ad partners and shipped the ad insertion technology behind Disney+ Basic in December 2022.",
  "First program management hire on the media engineering team. Built the roadmap for encoding, ad insertion, ingest, and playback with the engineering leads, and explained each roadmap to non-technical executives.",
