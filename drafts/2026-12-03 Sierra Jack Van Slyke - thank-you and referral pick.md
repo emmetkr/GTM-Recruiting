@@ -5,7 +5,7 @@ Send: 2026-12-04, morning (Jack's pong tournament is that day). Emmet sends.
 Roles named (both checked open on the Ashby API 2026-12-03):
 - Enterprise Sales Director, Retail (US remote, $280K-$315K plus equity and commission).
 - Enterprise Sales Engineer, Consumer Business Services (SF, $230K-$240K plus equity and commission).
-Resume for either: companies/Sierra/Emmet_Reilly_Resume_Sierra_Sales.pdf
+Resume for either: companies/Sierra/Emmet_Reilly_Resume.pdf (send copy of Emmet_Reilly_Resume_Sierra_SE.pdf, SE plus account management, 2026-12-03)
 Humanizer: run 2026-12-03 (third version: no "seat", no "straight read", founder-led wording). Every sentence checked for endings.
 
 ---
