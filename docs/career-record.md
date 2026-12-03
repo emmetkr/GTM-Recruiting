@@ -68,16 +68,19 @@ Adweek and AdExchanger (site). First non-founder revenue hire.
   product marketing, using these systems to enable product marketing." (Positioning for PMM roles.)
   Said 2026-12-02: "I'm a go-to-market operator and product marketer." I did the product marketing
   for the launch of our core product, the Creative Strategy Engine. State it as fact, not as passion.
-  Said 2026-12-02: the Creative Strategy Engine is "the first marketing strategy engine built on
+  Said 2026-12-02: the Creative Strategy Engine is "the first business strategy engine built on
   proprietary data of 30 million American consumers". 30 million also appears on the resumes sent
   2026-10 (GTM Enablement, Enterprise PM). "First" rests on my word; be ready to say first by what measure.
   Said 2026-12-03 (Sierra sales resumes): company line "Seed-stage ($5.5M) growth intelligence
-  platform for brands: the first marketing strategy engine built on proprietary data of 30 million
+  platform for brands: the first business strategy engine built on proprietary data of 30 million
   American consumers."
   Said 2026-12-03: "Fortune 500 and 1000 brands across 10 industries." Fortune 500 rests on Gap (a
   pitch; Gap has a Fortune 500 page at fortune.com/company/gap/fortune500). Fortune 1000 rests on
   Newell ([B16]; D&B lists a Fortune 1000 revenue rank of 487, undated). Holley ($613.5M) and
   Prestige are below Fortune 1000. 10 industries is [B14], from a file scan not re-checked.
+  Checked 2026-12-03: Instacart (Maplebear) is about #862 on the 2025 list (trueup.io, not Fortune
+  itself), so Fortune 1000, not 500. SharkNinja: no Fortune rank found. Only Gap is Fortune 500;
+  the Gap/Instacart/SharkNinja decks read "large consumer brands".
 - [B15] LinkedIn launch content. I created all the launch posts and ads with the CRO and co-founder
   Ben Kusin, incl. Ben's promoted launch post ("We just built the most powerful platform in the
   history of marketing") and the company ads (said 2026-11-28; posts read on LinkedIn that day).
@@ -423,7 +426,7 @@ The list below stays as the source of the facts.
 Bullets as approved, in priority order for a product marketing posting:
 - Launched Kartel’s Creative Strategy Engine in September 2026, defining its strategic positioning, writing the web copy, ad scripts, and thought-leadership posts, coding the site (1,000+ commits), and producing demos and campaigns that drove ~$1M of $2.8M+ pipeline and inbound from Omnicom, Publicis, and FanDuel.
 - Led Kartel’s services-to-SaaS pivot, defining the ICP, rebuilding positioning and case studies, setting pricing with the co-founders, and converting one-off projects into software pilots with Fortune 1000 brands.
-- Armed founder-led sales with a playbook, objection library, and Kartel Lookbook, custom presentation software coded with Claude Code that tracks visits and clicks; built Kartel Academy for customer training, agency landing pages, and industry decks for retail, healthcare, travel, and media, including Gap, Instacart, and SharkNinja.
+- Armed founder-led sales with a playbook, objection library, and Kartel Lookbook, custom presentation software coded with Claude Code that tracks visits and clicks; built Kartel Academy for customer training, agency landing pages, and industry pitch decks for large consumer brands, including Gap, Instacart, and SharkNinja.
 - Designed a multi-agent system with Kartel’s CTO that automated lead enrichment, qualification, follow-ups, deal documentation, and CRM updates, cutting sales operations from 25 hours a week to minutes.
 - Ran Newell Brands’ six-month pilot and wrote the readout its brand managers took to leadership: 1,180 finished assets, 4.3x monthly output, and kickoff-to-final cut from 24.8 business days to 13.2.
 - Created Kartel’s Qualified Founders program, a credit-based trial built to convert select startup ($5M+ ARR) and enterprise ($1B+ revenue) accounts, including Olive, The Joint, StarTech, Travelpro, Prestige Consumer Healthcare, and the University of Virginia.

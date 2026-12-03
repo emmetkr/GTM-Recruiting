@@ -19,7 +19,7 @@ set_text(P[2], "Account executive and sales engineer at a seed-stage agentic mar
 t = P[4].runs
 t[0].text = ""
 t[1].text = "GTM, Kartel "
-set_text(P[5], "Seed-stage ($5.5M) growth intelligence platform for brands: the first marketing strategy engine built on proprietary data of 30 million American consumers.", keep_bullet=False)
+set_text(P[5], "Seed-stage ($5.5M) growth intelligence platform for brands: the first business strategy engine built on proprietary data of 30 million American consumers.", keep_bullet=False)
 bullets = [
  "Ran about 460 external meetings, worked 100+ deals, and generated $1M+ in pipeline as Kartel’s only non-founder revenue hire, with companies from small businesses to Fortune 500 and 1000 brands across 10 industries.",
  "Helped source and close Newell Brands with a Kartel co-founder, then managed the account through a six-month technical pilot, working with engineering on a custom workflow that cut product-accuracy fix time by 95% and opened Marmot and Newell Canada upsells.",
