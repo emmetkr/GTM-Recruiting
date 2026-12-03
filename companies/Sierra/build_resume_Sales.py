@@ -35,6 +35,6 @@ disney = [
  "Managed Hulu’s content integration into Disney+, moving 100,000+ assets through ingest without downtime.",
 ]
 for i, b in zip(range(14, 17), disney): set_text(P[i], b)
-set_text(P[20], "Built FarmLink’s donations page for a grassroots food-rescue nonprofit that raised $150K+.")
+set_text(P[20], "Built the donations page that raised $150K+ for FarmLink, a food-rescue nonprofit that has since moved 500M+ pounds of food.")
 set_text(P[25], "Enterprise Sales · Demo Building · Sales Strategy · Consultative Selling · Enterprise Pilots · Pricing · AI Agents · Claude Code · Git/GitHub · HubSpot · Clay", keep_bullet=False)
 d.save(out)
