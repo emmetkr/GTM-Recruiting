@@ -19,8 +19,9 @@ set_text(P[2], "Enterprise seller who builds the strategy, the deck, and the pit
 t = P[4].runs
 t[0].text = ""
 t[1].text = "GTM, Kartel "
+set_text(P[5], "Seed-stage ($5.5M) growth intelligence platform for brands: the first marketing strategy engine built on proprietary data of 30 million American consumers.", keep_bullet=False)
 bullets = [
- "Ran about 460 external meetings and owned 100+ deals worth $4.4M in pipeline as Kartel’s only non-founder revenue hire, with brands from small businesses to enterprise accounts in 10 industries.",
+ "Ran about 460 external meetings and owned 100+ deals worth $4.4M in pipeline as Kartel’s only non-founder revenue hire, with companies from small businesses to Fortune 500 and 1000 brands across 10 industries.",
  "Built the pitch deck for Gap’s CMO from Kartel’s read of a year of behavior across 181,079 Gap customers, in Kartel Lookbook, presentation software I coded with Claude Code.",
  "Created Kartel’s Qualified Founders program, a credit-based trial where companies prove a use case before purchase, and took a multi-hundred-million-dollar auto parts company from trial to order form on a $192K deal, including a demo across its teams for its VP and CMO.",
  "Led Kartel’s services-to-SaaS pivot, rebuilding positioning, pricing, and case studies, and owned enterprise relationships with Prestige, Holley, and Newell across consumer, healthcare, and automotive brands.",

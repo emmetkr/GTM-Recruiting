@@ -71,6 +71,13 @@ Adweek and AdExchanger (site). First non-founder revenue hire.
   Said 2026-12-02: the Creative Strategy Engine is "the first marketing strategy engine built on
   proprietary data of 30 million American consumers". 30 million also appears on the resumes sent
   2026-10 (GTM Enablement, Enterprise PM). "First" rests on my word; be ready to say first by what measure.
+  Said 2026-12-03 (Sierra sales resumes): company line "Seed-stage ($5.5M) growth intelligence
+  platform for brands: the first marketing strategy engine built on proprietary data of 30 million
+  American consumers."
+  Said 2026-12-03: "Fortune 500 and 1000 brands across 10 industries." Fortune 500 rests on Gap (a
+  pitch; Gap has a Fortune 500 page at fortune.com/company/gap/fortune500). Fortune 1000 rests on
+  Newell ([B16]; D&B lists a Fortune 1000 revenue rank of 487, undated). Holley ($613.5M) and
+  Prestige are below Fortune 1000. 10 industries is [B14], from a file scan not re-checked.
 - [B15] LinkedIn launch content. I created all the launch posts and ads with the CRO and co-founder
   Ben Kusin, incl. Ben's promoted launch post ("We just built the most powerful platform in the
   history of marketing") and the company ads (said 2026-11-28; posts read on LinkedIn that day).
