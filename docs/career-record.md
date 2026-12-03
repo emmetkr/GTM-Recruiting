@@ -219,6 +219,9 @@ Adweek and AdExchanger (site). First non-founder revenue hire.
 - [B26] Holley Performance Brands: a multi-hundred-million-dollar auto parts company (said
   2026-11-30). $192,000 deal I own, three order forms drafted (2026-10-14, 10-23, 11-20), 60% in
   HubSpot on 2026-11-28 (docs/kartel-record.md sections 4 and 5). Not signed.
+  Started as a $4K deal and expanded to the $192K proposal, which is in negotiation and not signed
+  (said 2026-12-03). I facilitated the deal. Resume wording: "grew a $4K first deal into a $192K
+  expansion now in negotiation". Never "order form on a $192K deal" or anything that reads as signed.
   Came through a private equity partner (said 2026-12-03), not the Qualified Founders trial; never link
   the two. I ran a demo across several of its teams for its VP and
   CMO (said 2026-11-30; exact titles not on file). I describe it as a "$200K ARR opportunity" (said
