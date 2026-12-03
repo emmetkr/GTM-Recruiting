@@ -15,7 +15,7 @@ def set_text(p, text, keep_bullet=True):
         runs[start].text = text; rest = runs[start+1:]
     for r in rest: r._r.getparent().remove(r._r)
 
-set_text(P[2], "Account executive and sales engineer with a technical background. At Kartel AI, a seed-stage agentic marketing company, I sold on a two-person team, ran about 460 external meetings across 10 industries, and owned key accounts in automotive, CPG, and consumer health. Before that, Technical Project Manager at Disney Streaming.")
+set_text(P[2], "Account executive and sales engineer who builds the pitch, the demo, and the AI tools behind each deal. At Kartel AI, a seed-stage agentic marketing company, I sold on a two-person team, ran about 460 meetings across 10 industries, and owned key accounts in automotive, CPG, and consumer health. Before that, TPM at Disney Streaming.")
 # title line: 'Head of ' + 'GTM and Product Marketing' + ', Kartel ' + 'AI' + tab + dates
 t = P[4].runs
 t[0].text = ""
