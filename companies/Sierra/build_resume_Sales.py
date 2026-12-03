@@ -15,13 +15,13 @@ def set_text(p, text, keep_bullet=True):
         runs[start].text = text; rest = runs[start+1:]
     for r in rest: r._r.getparent().remove(r._r)
 
-set_text(P[2], "Account executive and sales engineer with a technical background. At Kartel AI, a seed-stage agentic marketing company selling into Fortune 1000 brands, I built the sales motion with the founders, from pipeline to enterprise pilots. Before that, Technical Project Manager at Disney Streaming serving 200M+ subscribers.")
+set_text(P[2], "Account executive and sales engineer with a technical background. At Kartel AI, a seed-stage agentic marketing company, I sold on a two-person team with a co-founder, ran about 460 external meetings across 10 industries, and owned key accounts including Newell Brands, Prestige, and Holley. Before that, Technical Project Manager at Disney Streaming serving 200M+ subscribers.")
 t = P[4].runs
 t[0].text = ""
 t[1].text = "GTM, Kartel "
 set_text(P[5], "Seed-stage ($5.5M) growth intelligence platform for brands: the first business strategy engine built on proprietary data of 30 million American consumers.", keep_bullet=False)
 bullets = [
- "Ran about 460 external meetings, worked 100+ deals, and generated $1M+ in pipeline as Kartel’s only non-founder revenue hire, with companies from small businesses to Fortune 500 and 1000 brands across 10 industries.",
+ "Generated $1M+ in pipeline across 100+ deals as Kartel’s only non-founder revenue hire, with companies from small businesses to Fortune 500 and 1000 brands.",
  "Helped source and close Newell Brands with a Kartel co-founder, then managed the account through a six-month technical pilot, working with engineering on a custom workflow that cut product-accuracy fix time by 95% and opened Marmot and Newell Canada upsells.",
  "Main point of contact for key accounts Holley and Prestige Consumer Healthcare, and created the Qualified Founders trial that took Holley to order form on a $192K deal after a demo across its teams for its VP and CMO.",
  "Coded Kartel Lookbook, presentation software made with Claude Code, and created the decks and case studies for enterprise deals, including the pitch to Gap’s CMO, the Newell case study for its executive leadership, and the deck to join Instacart’s vendor program.",
