@@ -9,7 +9,7 @@ Facts from: docs/career-record.md, my-context v14. Humanizer: run 2026-12-03.
 ## What the posting asks for, and where the resume answers it
 - "Prospecting & lead generation": bullet 1 (about 460 external meetings, 100+ deals, $4.4M owned pipeline, founder-led) and bullet 5 (outbound agents).
 - "Manage relationships... primary point of contact": bullets 4 and 6 (Prestige, Holley, Newell).
-- "Negotiating & closing complex deal cycles": bullet 3 (Holley, trial to order form on $192K). Thin: no signed six-figure contract.
+- "Negotiating & closing complex deal cycles": bullet 3 (Holley, order form on $192K; came through a PE partner, not Qualified Founders). Thin: no signed six-figure contract.
 - "Sales strategy & planning... Craft tailored sales presentations and proposals": summary; bullet 2 (Gap CMO deck) [B29]; bullet 4 (positioning and pricing).
 - "Operate as an AI-native seller... account research, personalized outreach, call summarization, pipeline forecasting": bullet 5 (sales engine: outbound, enrichment, call scoring, deal updates).
 - Retail team: consumer brands (Gap pitch, Newell, Prestige).

@@ -138,6 +138,8 @@ Adweek and AdExchanger (site). First non-founder revenue hire.
   only Newell is Fortune 1000, so never call those two Fortune 1000.
   Said 2026-12-03 (Newell): I worked with forward-deployed engineering and production teams to build
   the custom workflow. No product team involved; say "forward-deployed engineering and production teams".
+  Said 2026-12-03: Qualified Founders is a separate program of trials we run; most have yet to convert.
+  Describe it as a program, never as the source of a deal.
   Pipeline on resumes (said 2026-12-03): "$1M+ in pipeline". "$4.4M" or "deals worth $4.4M" reads as
   closed, and none of those deals closed. $4.4M is every deal I owned, including production
   (services) deals, not platform pipeline. Keep it off resumes; have it ready only as "all deals I owned".
@@ -216,7 +218,8 @@ Adweek and AdExchanger (site). First non-founder revenue hire.
 - [B26] Holley Performance Brands: a multi-hundred-million-dollar auto parts company (said
   2026-11-30). $192,000 deal I own, three order forms drafted (2026-10-14, 10-23, 11-20), 60% in
   HubSpot on 2026-11-28 (docs/kartel-record.md sections 4 and 5). Not signed.
-  Came through the Qualified Founders trial. I ran a demo across several of its teams for its VP and
+  Came through a private equity partner (said 2026-12-03), not the Qualified Founders trial; never link
+  the two. I ran a demo across several of its teams for its VP and
   CMO (said 2026-11-30; exact titles not on file). I describe it as a "$200K ARR opportunity" (said
   2026-11-30); HubSpot shows $192,000 and does not say whether it is annual.
 - [B25] Progression. Joined as a sales coordinator booking meetings for Ben Kusin (signature "Sales

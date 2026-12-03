@@ -8,7 +8,7 @@ Facts from: docs/career-record.md, my-context v14. Humanizer: run 2026-12-03.
 
 ## What the posting asks for, and where the resume answers it
 - "Past experience in demo building, and presenting": summary; bullets 1 (site and product demo), 2 (Lookbook), 3 (demo for Holley's VP and CMO) and 6.
-- "Leading the sales process with Enterprise customers with deal sizes ranging $200-$500k": bullet 3, the $192K Holley deal [B26]. Order forms drafted, not signed; the resume says "trial to order form".
+- "Leading the sales process with Enterprise customers with deal sizes ranging $200-$500k": bullet 3, the $192K Holley deal [B26]. Order forms drafted, not signed; the resume says "order form".
 - "Relationship-building with prospects, including executives and technical leaders": bullets 3, 4, 6; Disney bullet 2 (roadmaps explained to non-technical executives) [B6].
 - "Connect a prospect's specific business problems and Sierra's solutions... technical and non-technical": bullet 4 (Newell workflow into a custom solution) [B3].
 - "Leverage AI tools... demo and prototype building, technical proposals": bullets 2 (Lookbook coded with Claude Code) and 5 (multi-agent system) [B1], [B28].
