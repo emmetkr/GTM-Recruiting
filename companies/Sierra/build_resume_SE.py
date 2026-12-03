@@ -25,7 +25,7 @@ bullets = [
  "Brought Kartel’s strategy platform to market in September 2026, coding the website and product demo (1,000+ commits) and creating onboarding flows, case studies, and campaigns that generated $1M+ in pipeline.",
  "Built Kartel Lookbook, presentation software coded with Claude Code, plus the sales playbook, objection library, Kartel Academy for customer training, and pitch decks for brands including Gap, Instacart, and SharkNinja.",
  "Managed Newell Brands’ six-month pilot through weekly executive syncs, working with forward-deployed engineering and production teams on a custom workflow that cut product-accuracy fix time by 95%. Wrote the leadership readout (4.3x output, 47% faster kickoff-to-final) and opened Marmot and Newell Canada upsells.",
- "Main point of contact for Prestige Consumer Healthcare ($1B+ over-the-counter health) through budget approval and contract redlines, and ran Holley ($600M+ auto parts) from first pitch and an executive demo for its VP and CMO, growing a $4K first deal into a $192K expansion now in negotiation.",
+ "Main point of contact for Prestige Consumer Healthcare ($1B+ over-the-counter health) through budget approval and contract redlines, and ran Holley ($600M+ auto parts) from first pitch and an executive demo for its VP and CMO to a $192K expansion now in negotiation.",
  "Designed a multi-agent system with Kartel’s CTO that automated lead enrichment, qualification, follow-ups, deal documentation, and CRM updates, cutting sales operations from 25 hours a week to minutes.",
  "Led GTM through Kartel’s services-to-SaaS pivot and created Qualified Founders, a credit-based trial that lets companies like The Joint Chiropractic, Travelpro, and the University of Virginia prove a use case before buying.",
 ]
@@ -38,4 +38,5 @@ disney = [
 for i, b in zip(range(14, 17), disney): set_text(P[i], b)
 set_text(P[20], "Built the donations page that raised $150K+ for FarmLink, a food-rescue nonprofit that has since moved 500M+ pounds of food.")
 set_text(P[25], "Demo Building · Enterprise Pilots · Consultative Selling · Usage-Based SaaS · AI Agents · Claude Code · Git/GitHub · HubSpot · Clay", keep_bullet=False)
+set_text(P[18], "Built Meeple.chat, an asynchronous networking community where AI agents match people and facilitate mutually opt-in introductions; launched its November 2026 beta using ElevenLabs’ real-time voice technology and embedded an agent on emmetreilly.com to screen inbound.")
 d.save(out)

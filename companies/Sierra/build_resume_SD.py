@@ -21,11 +21,11 @@ t[0].text = ""
 t[1].text = "GTM, Kartel "
 set_text(P[5], "Seed-stage ($5.5M) growth intelligence platform for brands: the first business strategy engine built on proprietary data of 30 million American consumers.", keep_bullet=False)
 bullets = [
- "Ran about 460 external meetings, worked 100+ deals, and generated $1M+ in pipeline as Kartel’s only non-founder revenue hire, with companies from small businesses to Fortune 500 and 1000 brands across 10 industries.",
+ "Ran 450+ external meetings, worked 100+ deals, and generated $1M+ in pipeline as Kartel’s only non-founder revenue hire, with companies from small businesses to Fortune 1000 brands across 10 industries.",
  "Coded Kartel Lookbook, presentation software made with Claude Code, and created the decks and case studies for enterprise deals, including the pitch to Gap’s CMO, the Newell case study for its executive leadership, and the deck to join Instacart’s vendor program.",
- "Grew a multi-hundred-million-dollar auto parts company from a $4K first deal into a $192K expansion now in negotiation after a demo across its teams for its VP and CMO. Also created Kartel’s Qualified Founders program, a credit-based trial where companies prove a use case before they buy.",
+ "Expanded a multi-hundred-million-dollar auto parts company into a $192K deal now in negotiation after a demo across its teams for its VP and CMO. Also created Kartel’s Qualified Founders program, a credit-based trial where companies prove a use case before they buy.",
  "Led Kartel’s services-to-SaaS pivot, rebuilding positioning, pricing, and case studies, and owned enterprise relationships with Prestige, Holley, and Newell across consumer, healthcare, and automotive brands.",
- "Built Kartel’s sales engine with the CTO, a set of AI agents that run outbound, lead enrichment, call scoring, deal updates, and follow-ups, cutting sales operations from 25 hours a week to minutes.",
+ "Built Kartel’s sales engine with the CTO: AI agents that run outbound, lead enrichment, call scoring, deal updates, and follow-ups, cutting sales operations from 25 hours a week to minutes.",
  "Served as Newell Brands’ main point of contact during a six-month pilot, translating its production workflow into a custom solution that cut product-accuracy fix time by 95% and opened Marmot and Newell Canada upsells.",
 ]
 for i, b in zip(range(6, 12), bullets): set_text(P[i], b)
@@ -37,4 +37,5 @@ disney = [
 for i, b in zip(range(14, 17), disney): set_text(P[i], b)
 set_text(P[20], "Built the donations page that raised $150K+ for FarmLink, a food-rescue nonprofit that has since moved 500M+ pounds of food.")
 set_text(P[25], "Enterprise Sales · Sales Strategy · Consultative Selling · Account Management · Pricing · Enterprise Pilots · AI Agents · Claude Code · HubSpot · Clay", keep_bullet=False)
+set_text(P[18], "Built Meeple.chat, an asynchronous networking community where AI agents match people and facilitate mutually opt-in introductions; launched its November 2026 beta using ElevenLabs’ real-time voice technology and embedded an agent on emmetreilly.com to screen inbound.")
 d.save(out)

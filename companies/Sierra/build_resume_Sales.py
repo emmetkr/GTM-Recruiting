@@ -15,18 +15,18 @@ def set_text(p, text, keep_bullet=True):
         runs[start].text = text; rest = runs[start+1:]
     for r in rest: r._r.getparent().remove(r._r)
 
-set_text(P[2], "Account executive and sales engineer with a technical background. At Kartel AI, a seed-stage agentic marketing company, I sold on a two-person team, ran about 460 external meetings across 10 industries, and owned key accounts in automotive, CPG, and consumer health. Before that, Technical Project Manager at Disney Streaming.")
+set_text(P[2], "Account executive and sales engineer with a technical background. At Kartel AI, a seed-stage agentic marketing company, I sold on a two-person team, ran 450+ external meetings across 10 industries, and owned key accounts in automotive, CPG, and consumer health. Before that, Technical Project Manager at Disney Streaming.")
 t = P[4].runs
 t[0].text = ""
 t[1].text = "GTM, Kartel "
 set_text(P[5], "Seed-stage ($5.5M) growth intelligence platform for brands: the first business strategy engine built on proprietary data of 30 million American consumers.", keep_bullet=False)
 bullets = [
- "Generated $1M+ in pipeline across 100+ deals as Kartel’s only non-founder revenue hire, with companies from small businesses to Fortune 500 and 1000 brands.",
+ "Generated $1M+ in pipeline across 100+ deals as Kartel’s only non-founder revenue hire, with companies from small businesses to Fortune 1000 brands.",
  "Built the pitch for Newell Brands, then managed the account through a six-month technical pilot, working with forward-deployed engineering and production teams on a custom workflow that cut product-accuracy fix time by 95% and opened Marmot and Newell Canada upsells.",
- "Main point of contact for key accounts Holley ($600M+ auto parts) and Prestige Consumer Healthcare ($1B+ over-the-counter health), and grew Holley from a $4K first deal into a $192K expansion now in negotiation after a demo for its VP and CMO.",
+ "Main point of contact for key accounts Holley ($600M+ auto parts) and Prestige Consumer Healthcare ($1B+ over-the-counter health), and expanded Holley into a $192K deal now in negotiation after a demo for its VP and CMO.",
  "Coded Kartel Lookbook, presentation software made with Claude Code, and created the decks and case studies for enterprise deals, including the pitch to Gap’s CMO, the Newell case study for its executive leadership, and the deck to join Instacart’s vendor program.",
  "Designed and coded Kartel’s website (1,000+ commits) and product demo for the September 2026 launch.",
- "Built Kartel’s sales engine with the CTO, a set of AI agents that run outbound, lead enrichment, call scoring, deal updates, and follow-ups, cutting sales operations from 25 hours a week to minutes.",
+ "Built Kartel’s sales engine with the CTO: AI agents that run outbound, lead enrichment, call scoring, deal updates, and follow-ups, cutting sales operations from 25 hours a week to minutes.",
 ]
 for i, b in zip(range(6, 12), bullets): set_text(P[i], b)
 disney = [
@@ -37,4 +37,5 @@ disney = [
 for i, b in zip(range(14, 17), disney): set_text(P[i], b)
 set_text(P[20], "Built the donations page that raised $150K+ for FarmLink, a food-rescue nonprofit that has since moved 500M+ pounds of food.")
 set_text(P[25], "Enterprise Sales · Demo Building · Sales Strategy · Consultative Selling · Enterprise Pilots · Pricing · AI Agents · Claude Code · Git/GitHub · HubSpot · Clay", keep_bullet=False)
+set_text(P[18], "Built Meeple.chat, an asynchronous networking community where AI agents match people and facilitate mutually opt-in introductions; launched its November 2026 beta using ElevenLabs’ real-time voice technology and embedded an agent on emmetreilly.com to screen inbound.")
 d.save(out)
