@@ -22,7 +22,7 @@ t[1].text = "GTM, Kartel "
 set_text(P[5], "Seed-stage ($5.5M) growth intelligence platform for brands: the first business strategy engine built on proprietary data of 30 million American consumers.", keep_bullet=False)
 bullets = [
  "Generated $1M+ in pipeline across 100+ deals as Kartel’s only non-founder revenue hire, with companies from small businesses to Fortune 500 and 1000 brands.",
- "Helped close Newell Brands, then managed the account through a six-month technical pilot, working with forward-deployed engineering and production teams on a custom workflow that cut product-accuracy fix time by 95% and opened Marmot and Newell Canada upsells.",
+ "Built the pitch for Newell Brands, then managed the account through a six-month technical pilot, working with forward-deployed engineering and production teams on a custom workflow that cut product-accuracy fix time by 95% and opened Marmot and Newell Canada upsells.",
  "Main point of contact for key accounts Holley ($600M+ auto parts) and Prestige Consumer Healthcare ($1B+ over-the-counter health), and took Holley to order form on a $192K deal after a demo for its VP and CMO.",
  "Coded Kartel Lookbook, presentation software made with Claude Code, and created the decks and case studies for enterprise deals, including the pitch to Gap’s CMO, the Newell case study for its executive leadership, and the deck to join Instacart’s vendor program.",
  "Designed and coded Kartel’s website (1,000+ commits) and product demo for the September 2026 launch.",
