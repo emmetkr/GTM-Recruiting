@@ -15,12 +15,12 @@ def set_text(p, text, keep_bullet=True):
         runs[start].text = text; rest = runs[start+1:]
     for r in rest: r._r.getparent().remove(r._r)
 
-set_text(P[2], "Enterprise seller who builds the strategy, the deck, and the pitch. Head of GTM and first non-founder revenue hire at Kartel AI, where I built the sales process from zero to one and run the full cycle, from strategy and pipeline to closing and account management; former Technical Project Manager at Disney Streaming serving 200M+ subscribers.")
+set_text(P[2], "Enterprise seller who builds the strategy, the deck, and the pitch. Head of GTM at Kartel AI, where I built the sales process from zero to one and run strategy, pipeline, pitching, and account management alongside the founders; former Technical Project Manager at Disney Streaming serving 200M+ subscribers.")
 t = P[4].runs
 t[1].text = "GTM, Kartel "
 bullets = [
- "Ran about 460 external meetings and owned 100+ deals worth $4.4M in pipeline from first touch to close as Kartel’s only seller, with brands from small businesses to enterprise accounts in 10 industries.",
- "Built the pitch deck for Gap’s CMO: a year of behavior from 181,079 Gap customers, read overnight and turned into strategy and ads, in Kartel Lookbook, presentation software I coded with Claude Code.",
+ "Ran about 460 external meetings and owned 100+ deals worth $4.4M in pipeline as Kartel’s only non-founder revenue hire, with brands from small businesses to enterprise accounts in 10 industries.",
+ "Built the pitch deck for Gap’s CMO from Kartel’s read of a year of behavior across 181,079 Gap customers, in Kartel Lookbook, presentation software I coded with Claude Code.",
  "Created Kartel’s Qualified Founders program, a credit-based trial where companies prove a use case before purchase, and took a multi-hundred-million-dollar auto parts company from trial to order form on a $192K deal, including a demo across its teams for its VP and CMO.",
  "Led Kartel’s services-to-SaaS pivot, rebuilding positioning, pricing, and case studies, and owned enterprise relationships with Prestige, Holley, and Newell across consumer, healthcare, and automotive brands.",
  "Built Kartel’s sales engine with the CTO, a set of AI agents that run outbound, lead enrichment, call scoring, deal updates, and follow-ups, cutting sales operations from 25 hours a week to minutes.",

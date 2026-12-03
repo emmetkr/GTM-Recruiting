@@ -106,6 +106,9 @@ Adweek and AdExchanger (site). First non-founder revenue hire.
   approved 2026-09-16, not signed (docs/kartel-record.md section 5).
   Said 2026-12-01: the sales team was me and the co-founder alone. I did the pitches, wrote the
   playbook and made the contracts.
+  Said 2026-12-03: the founders helped with a lot of the selling; I was the only person on the
+  revenue side who wasn't a founder, so it was founder-led sales. Say "only non-founder revenue
+  hire" or "alongside the founders". Never "only seller" or "every deal from first touch to close".
 - [B16] Positioning and packaging. Repositioned Kartel from services to SaaS: rebuilt the
   positioning, pricing and case studies, and converted one-off projects into software pilots with
   Fortune 1000 companies. Source: resume of 2026-11-23. In my words (said 2026-11-30): I built the
@@ -153,6 +156,9 @@ Adweek and AdExchanger (site). First non-founder revenue hire.
   ones listed are mine, 2026-10-29 and 10-30; first commit says "CMO data read from the 29 Oct
   call". Who was on the call, whether the deck was presented and what came of it: not on file.
   Name Gap as a pitch, never as a customer.
+  Said 2026-12-03: Ben Kusin found the insights. I put the materials together and made them clean
+  and sharp so Ben had what he needed to send to Gap. Credit the insights to Kartel or Ben, never
+  to me; my part is the deck and Kartel Lookbook.
 - [B18] Qualified Founder program. Launched it; onboarded 8+ enterprise brands ahead of purchase
   decisions. Source: resume of 2026-11-23. In my words (said 2026-11-30): I founded it as an approved
   trial program for conversion. Companies get credits to prove out their use case, with me doing the

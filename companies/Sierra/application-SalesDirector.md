@@ -7,7 +7,7 @@ Resume: Emmet_Reilly_Resume_Sierra_SalesDirector.pdf, built 2026-12-03 with buil
 Facts from: docs/career-record.md, my-context v14. Humanizer: run 2026-12-03.
 
 ## What the posting asks for, and where the resume answers it
-- "Prospecting & lead generation": bullet 1 (about 460 external meetings, 100+ deals, $4.4M owned pipeline) and bullet 5 (outbound agents).
+- "Prospecting & lead generation": bullet 1 (about 460 external meetings, 100+ deals, $4.4M owned pipeline, founder-led) and bullet 5 (outbound agents).
 - "Manage relationships... primary point of contact": bullets 4 and 6 (Prestige, Holley, Newell).
 - "Negotiating & closing complex deal cycles": bullet 3 (Holley, trial to order form on $192K). Thin: no signed six-figure contract.
 - "Sales strategy & planning... Craft tailored sales presentations and proposals": summary; bullet 2 (Gap CMO deck) [B29]; bullet 4 (positioning and pricing).
@@ -17,6 +17,6 @@ Facts from: docs/career-record.md, my-context v14. Humanizer: run 2026-12-03.
 
 ## Flags (one line each)
 - Pipeline: this resume uses $4.4M (deals you own since 2025-10-01, verified in the Kartel record) and drops "~$1M of $2.8M+". Don't quote both numbers.
-- Gap is a Sierra Retail customer; the resume names it as a pitch only. Whether the deck was presented, and what came of it, is not on file: expect the question.
+- Gap: Ben Kusin found the insights; you built the deck so Ben could send it (said 2026-12-03). The bullet credits the read to Kartel. Gap is a Sierra Retail customer; the resume names it as a pitch only. Whether the deck was presented, and what came of it, is not on file: expect the question.
 - "$192K deal": not signed, and HubSpot doesn't say whether it is annual.
-- "Kartel's only seller": your words (the sales team was you and the co-founder; you did the pitches).
+- Founder-led sales (said 2026-12-03): the founders helped with much of the selling; you were the only non-founder on the revenue side. The resume says "only non-founder revenue hire" and "alongside the founders", never "only seller".
