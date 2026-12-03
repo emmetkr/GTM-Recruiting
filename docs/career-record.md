@@ -130,11 +130,11 @@ Adweek and AdExchanger (site). First non-founder revenue hire.
   deck got no reply; never imply a result. Resume wording: "the Newell case study for its executive
   leadership" and "the deck to join Instacart's vendor program". The Gap bullet drops 181,079 on
   resumes (Emmet: "oddly specific"); keep the number for interviews.
-  Said 2026-12-03: "I pitched it solo or with one founder." Resume wording: "pitched accounts on my
-  own or with a co-founder". Avoid "with the founders" for pitching; it reads as a group pitch.
+  Said 2026-12-03: "I pitched it solo or with one founder." Context only: don't put "solo" or "with a
+  co-founder" in copy. Avoid "with the founders" for pitching; it reads as a group pitch.
   Said 2026-12-03: "a team of 2 selling, taking over 400 meetings and owning relationships at
   Fortune 1000 companies like Prestige and Holley across 10 industries." Resume wording: "sold on a
-  two-person team with a co-founder". Prestige and Holley are below Fortune 1000 (see [B14] notes);
+  two-person team". Prestige and Holley are below Fortune 1000 (see [B14] notes);
   only Newell is Fortune 1000, so never call those two Fortune 1000.
   Pipeline on resumes (said 2026-12-03): "$1M+ in pipeline". "$4.4M" or "deals worth $4.4M" reads as
   closed, and none of those deals closed. $4.4M is every deal I owned, including production

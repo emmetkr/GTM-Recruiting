@@ -12,7 +12,7 @@ Humanizer: run 2026-12-03 (third version: no "seat", no "straight read", founder
 
 Hey Jack - great catching up today, and thanks for being honest about where the revenue work happens at Sierra. Good luck at the tournament tomorrow. Bring the title home for the old heads.
 
-I looked at both roles. At Kartel I've been doing both jobs, building the strategy and the demo and then pitching the account, on my own or with one of the founders. My first pick is Enterprise Sales Director, Retail, since consumer brands are the accounts I've been pitching all year:
+I looked at both roles. At Kartel I've been doing both jobs, building the strategy and the demo and then pitching the account. My first pick is Enterprise Sales Director, Retail, since consumer brands are the accounts I've been pitching all year:
 https://jobs.ashbyhq.com/Sierra/ae852ea8-a4fb-40b2-a390-e06f34622d9e
 
 I'd be glad to start as a Sales Engineer on Consumer Business Services if the team sees that as the better fit:
