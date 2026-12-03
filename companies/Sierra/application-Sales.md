@@ -3,7 +3,7 @@
 Resume: Emmet_Reilly_Resume_Sierra_Sales.pdf, built 2026-12-03 with build_resume_Sales.py
 (python3 build_resume_Sales.py Emmet_Reilly_Resume_Sierra_PMM.docx Emmet_Reilly_Resume_Sierra_Sales.docx).
 Use it for whichever seat Jack refers Emmet into. The role-specific versions (SalesDirector, SE) stay as backups.
-Positioning (Emmet, 2026-12-03): account executive and sales engineer in one seat at a small company selling into Fortune 1000 brands; drove pipeline, helped the founders close, built the strategy presentations and demos.
+Positioning (Emmet, 2026-12-03): account executive and sales engineer at a small company selling into Fortune 1000 brands; drove pipeline, helped the founders close, built the strategy presentations and demos.
 Humanizer: run 2026-12-03.
 
 Order: account executive work first (pipeline, closing, the Newell account), then sales engineering (strategy presentations and demos, the site and product demo, the AI sales engine).
