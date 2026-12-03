@@ -27,7 +27,7 @@ bullets = [
  "Managed Newell Brands’ six-month pilot through weekly executive syncs, working with forward-deployed engineering and production teams on a custom workflow that cut product-accuracy fix time by 95%. Wrote the leadership readout (4.3x output, 47% faster kickoff-to-final) and opened Marmot and Newell Canada upsells.",
  "Main point of contact for Prestige Consumer Healthcare ($1B+ over-the-counter health) through budget approval and contract redlines, and took Holley ($600M+ auto parts) to order form on a $192K deal.",
  "Designed a multi-agent system with Kartel’s CTO that automated lead enrichment, qualification, follow-ups, deal documentation, and CRM updates, cutting sales operations from 25 hours a week to minutes.",
- "Led GTM through Kartel’s services-to-SaaS pivot for Fortune 500 and 1000 brands, and created the Qualified Founders program, a credit-based trial where companies prove a use case before they buy.",
+ "Led GTM through Kartel’s services-to-SaaS pivot for Fortune 500 and 1000 brands, and created the Qualified Founders program, a credit-based trial where companies like The Joint Chiropractic, Travelpro, and the University of Virginia prove a use case before they buy.",
 ]
 for i, b in zip(range(6, 12), bullets): set_text(P[i], b)
 disney = [
