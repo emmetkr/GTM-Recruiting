@@ -21,12 +21,12 @@ t = P[4].runs
 t[0].text = ""
 t[1].text = "GTM, Kartel "
 bullets = [
- "Led GTM through Kartel’s services-to-SaaS pivot, turning technical workflows into demos, pilots, and customer-facing materials for a usage-based SaaS platform; set pricing with the co-founders and owned enterprise relationships with Prestige, Holley, and Newell across consumer, healthcare, and automotive brands.",
+ "Brought Kartel’s strategy platform to market in September 2026, coding the website and product demo (1,000+ commits) and creating onboarding flows, case studies, and campaigns that generated ~$1M of $2.8M+ pipeline.",
+ "Built Kartel Lookbook, custom presentation software coded with Claude Code that tracks visits and clicks, and armed founder-led sales with a playbook, objection library, Kartel Academy for customer training, and industry decks for retail, healthcare, travel, and media, including Gap, Instacart, and SharkNinja.",
  "Created Kartel’s Qualified Founders program, a credit-based trial where companies prove a use case before purchase, and took a multi-hundred-million-dollar auto parts company from trial to order form on a $192K deal, including a demo across its teams for its VP and CMO.",
- "Armed founder-led sales with a playbook, objection library, and Kartel Lookbook, custom presentation software coded with Claude Code that tracks visits and clicks; built Kartel Academy for customer training, agency landing pages, and industry decks for retail, healthcare, travel, and media, including Gap, Instacart, and SharkNinja.",
- "Served as Newell Brands’ main point of contact during a six-month technical pilot, translating its production workflow into a custom solution that cut product-accuracy fix time by 95% and opened Marmot and Newell Canada upsells.",
+ "As Newell Brands’ main point of contact for a six-month technical pilot, translated its production workflow into a custom solution that cut product-accuracy fix time by 95% and opened Marmot and Newell Canada upsells.",
  "Designed a multi-agent system with Kartel’s CTO that automated lead enrichment, qualification, follow-ups, deal documentation, and CRM updates, cutting sales operations from 25 hours a week to minutes.",
- "Brought Kartel’s strategy platform to market in September 2026, coding the website with 1,000+ commits and creating demos, onboarding flows, case studies, and campaigns that generated ~$1M of $2.8M+ pipeline.",
+ "Led GTM through Kartel’s services-to-SaaS pivot, turning technical workflows into demos, pilots, and customer-facing materials for a usage-based platform, and owned enterprise relationships with Prestige, Holley, and Newell across consumer, healthcare, and automotive brands.",
 ]
 for i, b in zip(range(6, 12), bullets): set_text(P[i], b)
 disney = [
