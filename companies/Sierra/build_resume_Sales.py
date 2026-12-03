@@ -24,8 +24,8 @@ bullets = [
  "Ran about 460 external meetings, worked 100+ deals, and generated $1M+ in pipeline as Kartel’s only non-founder revenue hire, with companies from small businesses to Fortune 500 and 1000 brands across 10 industries.",
  "Helped source and close Newell Brands with a Kartel co-founder, then managed the account through a six-month technical pilot, working with engineering on a custom workflow that cut product-accuracy fix time by 95% and opened Marmot and Newell Canada upsells.",
  "Main point of contact for key accounts Holley and Prestige Consumer Healthcare, and created the Qualified Founders trial that took Holley to order form on a $192K deal after a demo across its teams for its VP and CMO.",
- "Built the pitch deck for Gap’s CMO in Kartel Lookbook, presentation software I coded with Claude Code, using a year of behavior data from 181,079 Gap customers.",
- "Coded Kartel’s website (1,000+ commits) and product demo for the September 2026 launch, and built the case studies and decks behind every pitch.",
+ "Coded Kartel Lookbook, presentation software made with Claude Code, and created the decks and case studies for enterprise deals, including the pitch to Gap’s CMO, the Newell case study for its executive leadership, and the deck to join Instacart’s vendor program.",
+ "Designed and coded Kartel’s website (1,000+ commits) and product demo for the September 2026 launch.",
  "Built Kartel’s sales engine with the CTO, a set of AI agents that run outbound, lead enrichment, call scoring, deal updates, and follow-ups, cutting sales operations from 25 hours a week to minutes.",
 ]
 for i, b in zip(range(6, 12), bullets): set_text(P[i], b)

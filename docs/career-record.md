@@ -125,6 +125,11 @@ Adweek and AdExchanger (site). First non-founder revenue hire.
   website and everything to facilitate these sales that drove pipeline, and the whole enrichment
   flows." Resume wording: "main point of contact for key accounts Holley and Prestige"; "helped
   source and close Newell Brands with a Kartel co-founder". Which co-founder: not on file.
+  Said 2026-12-03: "I also built the entire Newell case study sent to executive leadership, I built
+  the Instacart deck to get in the qualified vendors program (ignored), the website." The Instacart
+  deck got no reply; never imply a result. Resume wording: "the Newell case study for its executive
+  leadership" and "the deck to join Instacart's vendor program". The Gap bullet drops 181,079 on
+  resumes (Emmet: "oddly specific"); keep the number for interviews.
   Pipeline on resumes (said 2026-12-03): "$1M+ in pipeline". "$4.4M" or "deals worth $4.4M" reads as
   closed, and none of those deals closed. $4.4M is every deal I owned, including production
   (services) deals, not platform pipeline. Keep it off resumes; have it ready only as "all deals I owned".
