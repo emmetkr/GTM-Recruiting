@@ -6,7 +6,9 @@ an old version or draft, kept for history only.
 ## Current (start here)
 | Role type | File | Notes |
 |---|---|---|
-| Sales: AE, SE, sales director | `master/Emmet_Reilly_Resume_Sales.docx` (+ `.pdf`) | Copy of the Sierra sales resume, 2026-12-03. AE and SE in one. |
+| Sales: AE and SE in one | `master/Emmet_Reilly_Resume_Sales.docx` (+ `.pdf`) | Copy of the Sierra sales resume, 2026-12-03. The default for sales roles. |
+| Sales engineer | `master/Emmet_Reilly_Resume_SE.docx` (+ `.pdf`) | Copy of the Sierra SE resume, 2026-12-03. Build work first. |
+| Sales director / AE | `master/Emmet_Reilly_Resume_SalesDirector.docx` (+ `.pdf`) | Copy of the Sierra Sales Director resume, 2026-12-03. Selling work first. |
 | Product marketing / GTM | `master/Emmet_Reilly_Resume_PMM.docx` | The Sierra PMM resume as approved line by line, 2026-12-02. Form answers in `master/PMM-application-answers.md`. |
 
 ## As sent, per company (don't edit; these are the record)
@@ -24,10 +26,6 @@ an old version or draft, kept for history only.
 | Simile | Deployment Strategist | `companies/Simile/Emmet_Reilly_Resume_Simile_DeploymentStrategist.pdf` | 2026-10 |
 
 Sent dates for the October and November files come from file dates; Notion has the exact ones.
-
-## Backups, not in use
-- `companies/Sierra/alternates/`: the role-specific Sierra SE and Sales Director versions (2026-12-03).
-  Use only if Sierra asks for a role-specific resume.
 
 ## Rules
 - New version of a master: copy the old one into `archive/` as `<name>_pre-<what changed>-<YYYY-MM-DD>`
