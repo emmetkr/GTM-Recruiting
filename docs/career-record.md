@@ -116,6 +116,12 @@ Adweek and AdExchanger (site). First non-founder revenue hire.
   Said 2026-12-03: the founders helped with a lot of the selling; I was the only person on the
   revenue side who wasn't a founder, so it was founder-led sales. Say "only non-founder revenue
   hire" or "alongside the founders". Never "only seller" or "every deal from first touch to close".
+  Said 2026-12-03: "I was the point for key accounts such as Holley and Prestige. I was the key
+  account manager that worked with engineering on Newell and helped source and close that deal with
+  [the] founder. I built the systems, case studies, decks, did all the demos and pitches, the
+  website and everything to facilitate these sales that drove pipeline, and the whole enrichment
+  flows." Resume wording: "main point of contact for key accounts Holley and Prestige"; "helped
+  source and close Newell Brands with a Kartel co-founder". Which co-founder: not on file.
 - [B16] Positioning and packaging. Repositioned Kartel from services to SaaS: rebuilt the
   positioning, pricing and case studies, and converted one-off projects into software pilots with
   Fortune 1000 companies. Source: resume of 2026-11-23. In my words (said 2026-11-30): I built the

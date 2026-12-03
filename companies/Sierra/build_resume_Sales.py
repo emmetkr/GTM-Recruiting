@@ -15,17 +15,17 @@ def set_text(p, text, keep_bullet=True):
         runs[start].text = text; rest = runs[start+1:]
     for r in rest: r._r.getparent().remove(r._r)
 
-set_text(P[2], "Account executive and sales engineer at a seed-stage agentic marketing company selling into Fortune 1000 brands. I drive pipeline, help the founders close, and build the strategy presentations, demos, and AI systems behind each deal. Before Kartel AI, Technical Project Manager at Disney Streaming serving 200M+ subscribers.")
+set_text(P[2], "Account executive and sales engineer at a seed-stage agentic marketing company selling into Fortune 1000 brands. I run the demos and pitches with the founders, build the decks and sales systems, and manage key accounts with engineering. Before Kartel AI, Technical Project Manager at Disney Streaming serving 200M+ subscribers.")
 t = P[4].runs
 t[0].text = ""
 t[1].text = "GTM, Kartel "
 set_text(P[5], "Seed-stage ($5.5M) growth intelligence platform for brands: the first marketing strategy engine built on proprietary data of 30 million American consumers.", keep_bullet=False)
 bullets = [
- "Drove pipeline as Kartel’s only non-founder revenue hire: ran about 460 external meetings and owned 100+ deals worth $4.4M, with companies from small businesses to Fortune 500 and 1000 brands across 10 industries.",
- "Helped the founders close Kartel’s first enterprise contracts, including Newell Brands and the LA Tourism & Convention Board, and created the Qualified Founders trial that took a multi-hundred-million-dollar auto parts company to order form on a $192K deal.",
- "As Newell Brands’ main point of contact for a six-month technical pilot, translated its production workflow into a custom solution that cut product-accuracy fix time by 95% and opened Marmot and Newell Canada upsells.",
- "Built the strategy presentations and demos for enterprise pitches, including the deck for Gap’s CMO from Kartel’s read of 181,079 Gap customers and a demo across Holley’s teams for its VP and CMO, in Kartel Lookbook, software I coded with Claude Code.",
- "Brought Kartel’s platform to market in September 2026, coding the website and product demo (1,000+ commits) and creating the case studies and campaigns that drew inbound from Omnicom, Publicis, and FanDuel.",
+ "Ran about 460 external meetings and owned 100+ deals worth $4.4M in pipeline as Kartel’s only non-founder revenue hire, from small businesses to Fortune 500 and 1000 brands across 10 industries.",
+ "Helped source and close Newell Brands with a Kartel co-founder, then managed the account through a six-month technical pilot, working with engineering on a custom workflow that cut product-accuracy fix time by 95% and opened Marmot and Newell Canada upsells.",
+ "Main point of contact for key accounts Holley and Prestige Consumer Healthcare, and created the Qualified Founders trial that took Holley to order form on a $192K deal after a demo across its teams for its VP and CMO.",
+ "Built the pitch deck for Gap’s CMO on a year of behavior from 181,079 Gap customers, in Kartel Lookbook, presentation software I coded with Claude Code.",
+ "Coded Kartel’s website (1,000+ commits) and product demo for the September 2026 launch, and built the case studies and decks behind every pitch.",
  "Built Kartel’s sales engine with the CTO, a set of AI agents that run outbound, lead enrichment, call scoring, deal updates, and follow-ups, cutting sales operations from 25 hours a week to minutes.",
 ]
 for i, b in zip(range(6, 12), bullets): set_text(P[i], b)
