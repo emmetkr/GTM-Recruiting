@@ -329,6 +329,8 @@ Production. GPA 3.5, Dean's List.
   summary says "At Kartel AI I ran GTM and product marketing". In my words: "I really did product
   marketing, if not in an official capacity." The product marketing claim is made through the work
   (positioning, launch, copy, enablement), not the title.
+  Said 2026-12-03 (Sierra Sales Director and Sales Engineer resumes): title line "GTM, Kartel AI",
+  not "Head of GTM". Same on sales resumes going forward unless I say otherwise.
 - Company line (said 2026-12-02): "Seed-stage ($5.5M) AI creative strategy platform for brands."
   Say what Kartel is now; leave the pivot to the bullet that covers it.
 - Product name on resumes: Creative Strategy Engine.
