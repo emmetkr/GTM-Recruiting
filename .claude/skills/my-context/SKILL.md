@@ -87,7 +87,8 @@ needs it. Change facts here only; bump the version; add a changelog line.
   large Fortune 1000 brands." I've mainly driven pipeline and helped close, with founder-led sales,
   and I build the strategy presentations and use my engineering skills to position each deal. I like
   thinking about strategy and positioning, building the angle and the presentation with Claude Code,
-  then pitching it. Resume: companies/Sierra/Emmet_Reilly_Resume_Sierra_Sales.pdf.
+  then pitching it. Headline (said 2026-12-03): "Full-stack GTM engineer and account executive". Resume
+  sent for Sierra sales: companies/Sierra/Emmet_Reilly_Resume.pdf.
 - Weakness I name: timing on usage-based pricing / "product-market fit is also the business
   model". Stop at the lesson.
 
