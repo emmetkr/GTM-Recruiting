@@ -82,6 +82,12 @@ needs it. Change facts here only; bump the version; add a changelog line.
   the strategic positioning of the strategy engine, built every single thing on the site, wrote
   the positioning copy, ad scripts and thought-leader posts, the Newell readout and the case
   studies, and built the decks. "I'm perfect for this role. We just have to sell it."
+- Sales positioning (said 2026-12-03, for Sierra): "I'm both a sales engineer and an account
+  executive because I've been having to play that role at a small company that's been selling into
+  large Fortune 1000 brands." I've mainly driven pipeline and helped close, with founder-led sales,
+  and I build the strategy presentations and use my engineering skills to position each deal. I like
+  thinking about strategy and positioning, building the angle and the presentation with Claude Code,
+  then pitching it. Resume: companies/Sierra/Emmet_Reilly_Resume_Sierra_Sales.pdf.
 - Weakness I name: timing on usage-based pricing / "product-market fit is also the business
   model". Stop at the lesson.
 
