@@ -1,3 +1,5 @@
+Files moved 2026-12-03: the resume to send is Emmet_Reilly_Resume.pdf in this folder. Variants are in resume/master/, build scripts in resume/build/, and the PMM resume as sent is resume/archive/Emmet_Reilly_Resume_Sierra_PMM_sent-2026-12-02.pdf. See resume/README.md.
+
 # Sierra - combined sales resume (Sales Director or Sales Engineer)
 
 Resume: Emmet_Reilly_Resume_Sierra_Sales.pdf, built 2026-12-03 with build_resume_Sales.py

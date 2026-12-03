@@ -23,7 +23,7 @@ set_text(P[5], "Seed-stage ($5.5M) growth intelligence platform for brands: the 
 bullets = [
  "Ran 450+ external meetings, worked 100+ deals, and generated $1M+ in pipeline as Kartel’s only non-founder revenue hire, with companies from small businesses to Fortune 1000 brands across 10 industries.",
  "Coded Kartel Lookbook, presentation software made with Claude Code, and created the decks and case studies for enterprise deals, including the pitch to Gap’s CMO, the Newell case study for its executive leadership, and the deck to join Instacart’s vendor program.",
- "Expanded a multi-hundred-million-dollar auto parts company into a $192K deal now in negotiation after a demo across its teams for its VP and CMO. Also created Kartel’s Qualified Founders program, a credit-based trial where companies prove a use case before they buy.",
+ "Expanded a multi-hundred-million-dollar auto parts company into a $192K deal in negotiation after a demo across its teams for its VP and CMO. Also created Kartel’s Qualified Founders program, a credit-based trial where companies prove a use case before they buy.",
  "Led Kartel’s services-to-SaaS pivot, rebuilding positioning, pricing, and case studies, and owned enterprise relationships with Prestige, Holley, and Newell across consumer, healthcare, and automotive brands.",
  "Built Kartel’s sales engine with the CTO: AI agents that run outbound, lead enrichment, call scoring, deal updates, and follow-ups, cutting sales operations from 25 hours a week to minutes.",
  "Served as Newell Brands’ main point of contact during a six-month pilot, translating its production workflow into a custom solution that cut product-accuracy fix time by 95% and opened Marmot and Newell Canada upsells.",

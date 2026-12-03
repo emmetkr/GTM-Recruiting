@@ -1,3 +1,5 @@
+Files moved 2026-12-03: the resume to send is Emmet_Reilly_Resume.pdf in this folder. Variants are in resume/master/, build scripts in resume/build/, and the PMM resume as sent is resume/archive/Emmet_Reilly_Resume_Sierra_PMM_sent-2026-12-02.pdf. See resume/README.md.
+
 # Sierra - Product Marketing Manager - application (submitted 2026-12-02)
 
 Posting: https://jobs.ashbyhq.com/Sierra/66324233-f3af-496a-b43d-ebe1a6a0e2d0

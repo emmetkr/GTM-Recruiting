@@ -14,8 +14,8 @@ an old version or draft, kept for history only.
 ## As sent, per company (don't edit; these are the record)
 | Company | Role | File | Sent |
 |---|---|---|---|
-| Sierra | Enterprise Sales Director, Retail / Sales Engineer, CBS | `companies/Sierra/Emmet_Reilly_Resume_Sierra_Sales.pdf` | Not yet: after Jack's referral |
-| Sierra | Product Marketing Manager | `companies/Sierra/Emmet_Reilly_Resume_Sierra_PMM.pdf` | 2026-12-02 |
+| Sierra | Enterprise Sales Director, Retail / Sales Engineer, CBS | `companies/Sierra/Emmet_Reilly_Resume.pdf` (the SE resume; the only resume in that folder) | Not yet: goes with the Jack note |
+| Sierra | Product Marketing Manager | `archive/Emmet_Reilly_Resume_Sierra_PMM_sent-2026-12-02.pdf` | 2026-12-02 |
 | ElevenLabs | PMM, Agents | `companies/ElevenLabs/Emmet_Reilly_Resume_ElevenLabs_PMMAgents.pdf` (with answers) and `_ResumeOnly.pdf` | 2026-12-02 |
 | ElevenLabs | GTM Enablement | `companies/ElevenLabs/Emmet_Reilly_Resume_ElevenLabs_GTMEnablement.docx` | 2026-10 |
 | OpenAI | Account Director, Startups / New Business | `companies/OpenAI/Emmet_Reilly_Resume_OpenAI.pdf` | 2026-11-30 |
@@ -31,3 +31,8 @@ Sent dates for the October and November files come from file dates; Notion has t
 - New version of a master: copy the old one into `archive/` as `<name>_pre-<what changed>-<YYYY-MM-DD>`
   first, then edit the master.
 - Nothing goes in the repo root. A resume for a company lives in `companies/<Company>/`.
+- One resume per company folder, named `Emmet_Reilly_Resume.pdf`: the one to send. Variants live in
+  `master/`, build scripts in `build/` (said 2026-12-03: "it gets too confusing").
+- Rebuild: `cd resume/build && python3 build_resume_SE.py base_Sierra_PMM_sent-2026-12-02.docx ../master/Emmet_Reilly_Resume_SE.docx`
+  (same for `_Sales` and `_SD` → `SalesDirector`), convert with `soffice --headless --convert-to pdf --outdir ../master`,
+  then copy the SE PDF to `companies/Sierra/Emmet_Reilly_Resume.pdf`.
