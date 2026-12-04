@@ -6,6 +6,9 @@ description: >
   claims to keep tight are in docs/career-record.md; read that file with this one. Every other job-search skill
   READS this and never restates it. Invoke to check a fact before it goes in a draft or script, or
   when I say "update my context" / "my comp floor is now..." / "add this bullet".
+metadata:
+  needs: none
+  runs-in: local cloud
 ---
 
 # My context (v16, 2026-12-04)

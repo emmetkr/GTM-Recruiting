@@ -5,6 +5,11 @@ description: >
   round at [company]", "build a plan for my onsite". Finds the round in Gmail/Calendar and Notion,
   reads the prior scorecards for that company, researches the role and product from citable
   sources, and writes a plan to calls/. Reads my-context, interview-playbook, scoring-rubric.
+metadata:
+  needs: notion-api gmail web
+  optional: google-calendar agent-reach notion-mcp
+  uses-skills: notion-crm my-context interview-playbook scoring-rubric humanizer
+  runs-in: local cloud
 ---
 
 # Prep
@@ -12,15 +17,17 @@ description: >
 ## Find the round (do this first, in parallel)
 - Gmail: search the company name since the last writeup; read the invite/confirmation for the
   exact time, interviewer full name, title, link, format, recording notice. Check authuser.
-- Notion: `notion-search` company on the Job Search page → fetch the Application row (Next step,
-  Notes), the Contacts rows (hiring manager), prior Calls rows.
+- Notion, through `notion-crm`: `notion.py query applications --where "Company=<Company>"`
+  (Next step, Notes), `query contacts --where "Company=<Company>"` (hiring manager), `query calls`
+  for prior rows. No NOTION_TOKEN (a local session): `notion-search` on the Job Search page, then fetch.
 - `calls/<Company>/`: read every prior scorecard. Their flags and "next steps before the next
   call" are the spine of this plan.
 - Posting: Ashby API first (`docs/notion.md`), then the careers page, then a mirror. Quote lines.
 - Product: official changelog, pricing page, launch posts. Numbers verbatim with the source.
 - Interviewer: only public professional info (LinkedIn title, location, talks). Pronouns
   they/them unless confirmed.
-- Signal beyond the company's own pages: the `agent-reach` CLI (public access, no logins).
+- Signal beyond the company's own pages: the `agent-reach` CLI (public access, no logins; on this
+  Mac only, so a cloud run skips it and says so).
   `agent-reach reddit search "<Company> <role> interview" --backend public-web` for
   interview reports and culture; `agent-reach youtube search "<interviewer full name>"` for
   talks and podcasts (then `agent-reach read <url>` for the transcript); `agent-reach twitter

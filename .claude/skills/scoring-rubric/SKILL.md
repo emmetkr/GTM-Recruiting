@@ -5,6 +5,9 @@ description: >
   eight weighted dimensions with evidence quotes, what landed, what hurt, an accuracy check of my
   claims, the interviewer's read in their words, company intel, next steps, thank-you draft. Read
   by intake. Invoke to see it or when I say "change the rubric".
+metadata:
+  needs: none
+  runs-in: local cloud
 ---
 
 # Scoring rubric (v2, 2026-11-05)

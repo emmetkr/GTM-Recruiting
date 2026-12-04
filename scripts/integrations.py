@@ -38,7 +38,7 @@ def parse_skill(text, path):
         if m:
             s["name"] = m.group(1)
         if re.match(r"^metadata:\s*$", l):
-            in_meta, s["has_metadata"] = True, True
+            in_meta = True
             continue
         if in_meta:
             if l and not l[0].isspace():
@@ -46,6 +46,7 @@ def parse_skill(text, path):
                 continue
             m = re.match(r"^\s+([a-z-]+):\s*(.*)$", l)
             if m and m.group(1) in FIELDS:
+                s["has_metadata"] = s["has_metadata"] or m.group(1) in ("needs", "runs-in")
                 s[FIELDS[m.group(1)]] = [v for v in m.group(2).replace(",", " ").split() if v != "none"]
     return s
 

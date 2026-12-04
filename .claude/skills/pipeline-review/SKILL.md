@@ -4,6 +4,10 @@ description: >
   Every open Application in Notion: healthy, needs a nudge (drafted), stalled, or dead, with one
   move each. Use for "pipeline review", "how's my search going", "what needs attention", "who
   should I follow up with". Reads Notion and calls/; writes drafts/ and digests/; never sends.
+metadata:
+  needs: notion-api gmail
+  uses-skills: crm-sync notion-crm humanizer job-recommender
+  runs-in: local cloud
 ---
 
 # Pipeline review

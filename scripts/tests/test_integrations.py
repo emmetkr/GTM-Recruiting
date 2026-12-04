@@ -79,6 +79,11 @@ class Checker(unittest.TestCase):
         f = self.I.check(load(skill("bare", meta=False)), REG)
         self.assertIn(("error", "bare", "no metadata block"), f)
 
+    def test_metadata_without_needs_is_error(self):
+        text = "---\nname: versioned\ndescription: x\nmetadata:\n  version: \"4.0.0\"\n---\n\n# v\n"
+        f = self.I.check(load(text), REG)
+        self.assertIn(("error", "versioned", "no metadata block"), f)
+
     def test_unknown_id_suggests(self):
         e = errors(self.I.check(load(skill("typo", needs="gmial")), REG))
         self.assertEqual(len(e), 1)

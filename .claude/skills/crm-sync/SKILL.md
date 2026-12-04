@@ -7,13 +7,18 @@ description: >
   needs a reply. Use at the start of every session before any pipeline work, for "sync", "what
   needs a reply", "update the pipeline", and in the weekday CRM Sync cloud routine. Reads email
   only; never sends, drafts, labels or deletes.
+metadata:
+  needs: notion-api gmail
+  optional: google-calendar notion-mcp
+  uses-skills: notion-crm job-recommender
+  runs-in: local cloud
 ---
 
 # CRM sync
 
-Needs: the `notion-crm` skill (read it first; every Notion read and write goes through its script
-and its rules), the Gmail connector signed in as e@emmetreilly.com, and the Google Calendar
-connector if one is attached. Two modes:
+Read `notion-crm` first: every Notion read and write goes through its script and its rules. Gmail
+must be signed in as e@emmetreilly.com; the Calendar connector is emmet@kartel.ai (see step 2).
+Integrations are declared in the frontmatter. Two modes:
 - **full** (the cloud routine, or "sync"): Gmail for the last 4 days, then everything below.
 - **quick** (session start): the open deals only, Gmail since each deal's Last activity. Same steps.
 

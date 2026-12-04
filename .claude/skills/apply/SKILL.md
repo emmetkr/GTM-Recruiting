@@ -5,6 +5,11 @@ description: >
   Chrome up to (not including) Submit, the Application row in Notion, and a drafted note to the
   hiring manager in Gmail. Use for "apply to [role]", "apply to my shortlist", "send in an
   application at [company]". Reads my-context and interview-playbook. Never submits or sends.
+metadata:
+  needs: chrome gmail notion-mcp docx-tools ats-boards
+  optional: clay
+  uses-skills: my-context interview-playbook humanizer job-recommender warm-connections notion-crm
+  runs-in: local
 ---
 
 # Apply

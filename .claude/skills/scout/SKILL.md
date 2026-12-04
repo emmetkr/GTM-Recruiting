@@ -5,12 +5,16 @@ description: >
   and adjusted by what he has applied to, passed on and got screens for. Use for the weekday Job
   Search Scout cloud routine and for "run the scout", "find me new roles", "anything new on the
   boards". Writes only to Job Leads. Never applies, emails or messages anyone.
+metadata:
+  needs: notion-api ats-boards web
+  uses-skills: notion-crm job-recommender my-context
+  runs-in: local cloud
 ---
 
 # Scout
 
-Needs: `notion-crm` (read it first), the `job-recommender` scripts (`boards.py`, `picks.py`), web
-search. Moved here from the Notion page "Agent: Job Search Scout" on 2026-12-04; that page now
+Read `notion-crm` first; the board scripts are `job-recommender`'s (`boards.py`, `picks.py`).
+Integrations are declared in the frontmatter. Moved here from the Notion page "Agent: Job Search Scout" on 2026-12-04; that page now
 points to this file. Edit this file to change what the Scout looks for.
 
 ## What to look for

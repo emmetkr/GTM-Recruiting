@@ -5,6 +5,9 @@ description: >
   questions I ask, and the coaching themes my scorecards keep surfacing. Read by prep (to build the
   plan) and intake (to check whether I ran the plays). Invoke to see it or when I say "add a play"
   / "change how I answer X". My facts come from my-context; this file only says how to use them.
+metadata:
+  needs: none
+  runs-in: local cloud
 ---
 
 # Interview playbook (v2, 2026-11-05)

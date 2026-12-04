@@ -6,11 +6,16 @@ description: >
   Notion Requests cloud routine and for "check my requests", "anything in the queue". This is how
   Emmet asks the engine for work from Notion, his phone or anywhere without opening VS Code.
   Never sends anything.
+metadata:
+  needs: notion-api
+  uses-skills: notion-crm crm-sync prep pipeline-review weekly-prep weekly-recap job-recommender humanizer my-context
+  runs-in: local cloud
 ---
 
 # Requests
 
-Needs: `notion-crm` (read it first). Each Type runs another skill from this repo. Database id and
+Read `notion-crm` first. Each Type runs another skill from this repo; integrations are declared in
+the frontmatter, and a skill that needs something a cloud run cannot reach makes the row Needs you. Database id and
 fields: `notion-crm/references/schema.md`.
 
 ## Steps

@@ -8,6 +8,8 @@ description: |
 license: MIT
 metadata:
   version: "4.0.0"
+  needs: none
+  runs-in: local cloud
 ---
 
 # Humanizer: remove AI writing patterns

@@ -7,6 +7,11 @@ description: >
   against my-context, says yes, close or no with the reasons quoted, finds who I know there, and
   drafts the ask. A yes hands off to `apply`. Also holds optional sources ("what's new", "find me
   roles"). Reads my-context, BRIEF.md and SCORING.md. Sends nothing.
+metadata:
+  needs: ats-boards notion-api
+  optional: linkedin-export gmail clay fantastic-jobs chrome notion-mcp google-calendar tactiq
+  uses-skills: my-context
+  runs-in: local cloud
 ---
 
 # Job recommender

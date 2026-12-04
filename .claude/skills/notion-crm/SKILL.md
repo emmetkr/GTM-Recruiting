@@ -5,11 +5,16 @@ description: >
   Requests) with one script, and the stage rules that every write must follow. Use whenever a
   skill or a cloud routine needs to query, create or update a Notion row, check what is open, or
   decide whether a deal is booked, stalled or due a nudge. The other skills call this one.
+metadata:
+  needs: notion-api
+  optional: notion-mcp gmail google-calendar
+  runs-in: local cloud
 ---
 
 # Notion CRM
 
-Needs: `NOTION_TOKEN` (the "Emmet Reilly Recruiting Engine" integration) in the environment or in
+Integrations are declared in the frontmatter (`docs/integrations.md` has the full map). The token
+is `NOTION_TOKEN` (the "Emmet Reilly Recruiting Engine" integration), in the environment or in
 `.env`. Python 3.9, standard library only. No MCP server needed, so it works in cloud routines and
 on any Notion plan. If the token is missing the script says so: stop and report it, never look for
 the token anywhere else and never print it.

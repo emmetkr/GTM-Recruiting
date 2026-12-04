@@ -5,6 +5,11 @@ description: >
   link, or say "I just got off a call with [company]", "score this", "log this interview". Scores
   against scoring-rubric, writes the scorecard to calls/, adds the Notion Calls row and updates the
   Application and Contacts, drafts the thank-you, lists follow-ups. Never sends anything.
+metadata:
+  needs: notion-api
+  optional: notion-mcp tactiq
+  uses-skills: scoring-rubric interview-playbook my-context humanizer notion-crm job-recommender
+  runs-in: local
 ---
 
 # Intake

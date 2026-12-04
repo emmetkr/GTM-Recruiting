@@ -6,11 +6,17 @@ description: >
   follow-ups that are due. Use for the Monday and Thursday Outbound Connector cloud routine and for
   "who should I reach out to", "find the hiring manager at [company]". Recommends only: never
   sends, never drafts in Gmail, never changes an existing contact's status.
+metadata:
+  needs: notion-api web
+  optional: gmail
+  uses-skills: notion-crm my-context
+  runs-in: local cloud
 ---
 
 # Outbound
 
-Needs: `notion-crm` (read it first), web search, `my-context` for voice and facts. Moved here from
+Read `notion-crm` first, and `my-context` for voice and facts. Integrations are declared in the
+frontmatter. Moved here from
 the Notion page "Agent: Outbound Connector" on 2026-12-04; that page now points to this file.
 
 ## Who to recommend

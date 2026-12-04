@@ -7,6 +7,10 @@ description: >
   this week", "Friday digest", "weekly update", and in the Friday Weekly Recap cloud task. Reads
   Notion, Gmail sent, calls/, companies/, drafts/, recommendations/, git log and sessions/chats;
   writes digests/. Sends nothing.
+metadata:
+  needs: notion-api gmail
+  uses-skills: notion-crm crm-sync humanizer
+  runs-in: local cloud
 ---
 
 # Weekly recap (Friday morning)

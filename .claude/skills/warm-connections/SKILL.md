@@ -7,6 +7,11 @@ description: >
   `apply` (the deal model asks for a person, then a referral, then the application). Searches the
   LinkedIn export, Notion Contacts, Gmail, the calendar, Tactiq and Clay (shared school or
   employer). Finds and records people only: never drafts in Gmail, never sends.
+metadata:
+  needs: linkedin-export contacts-index notion-api gmail
+  optional: google-calendar tactiq clay notion-mcp
+  uses-skills: notion-crm job-recommender
+  runs-in: local
 ---
 
 # Warm connections
