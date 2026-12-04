@@ -90,7 +90,8 @@ def checks(role):
         notes.append("asks %d+ years" % ys[0] if len(set(ys)) == 1 else "years mentioned: %s" % ", ".join(str(y) for y in sorted(set(ys))))
     if len(_DEV.findall(t)) >= 2: notes.append("developer audience")
     if len(_QUOTA.findall(t)) >= 2: notes.append("carries a quota")
-    if _LEAD.search(role.get("title") or ""): notes.append("leadership title")
+    # An enterprise "Sales Director" is an individual seller, not a manager (2026-12-03).
+    if _LEAD.search(role.get("title") or "") and classify(role.get("title")) != "sales-side": notes.append("leadership title")
     skip = None
     if ys and min(ys) >= 7: skip = "asks %d+ years" % min(ys)
     return notes, skip
@@ -175,7 +176,7 @@ def cmd_poll(a):
             if age_h is not None and age_h > (72 if baseline else 24 * 7): continue
             total_new += 1
             fn = classify(r["title"]); pl = place(r["loc"], r["arr"])
-            if fn not in ("outward", "gtm-eng") or pl == "other" or excluded(u["company"], r["title"]): continue
+            if fn not in ("sales-side", "outward", "gtm-eng") or pl == "other" or excluded(u["company"], r["title"]): continue
             notes, skip = checks(r)
             fresh.append(dict(detected=stamp, company=u["company"], title=r["title"], url=r["url"], fn=fn, place=pl, loc=r["loc"],
                               arr=r["arr"], pay=r["pay"], published=r["pub"], age_hours=round(age_h, 1) if age_h is not None else None,

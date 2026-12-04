@@ -11,11 +11,12 @@ against the posting's duties.
 
 | Tag | Meaning | Track |
 |---|---|---|
+| sales-side | sales director, sales engineer, solutions engineer or consultant, enterprise AE, account director (main track since 2026-12-03) | sales-side |
 | outward | product marketing, growth, founding marketing, go-to-market lead: customers, story, launches | outward |
 | gtm-eng | GTM or growth engineer | gtm-eng |
 | deploy | deployment, adoption, delivery | shown only if I ask, or on the watch list |
 | enablement | sales or product enablement | not shown (named gap), unless the posting says it is the first hire |
-| internal, specialist, sales, other | operations, analytics, paid or SEO or events specialists, quota roles, everything else | not shown |
+| internal, specialist, sales, other | operations, analytics, paid or SEO or events specialists, SDR, BDR, inside sales, head of sales, everything else | not shown |
 
 Building is how I work, not what the job is. "Builder" wording may break a tie between two
 roles that both passed. It may never lift a role past this gate or above a better-fitting one.

@@ -113,7 +113,7 @@ def cmd_jobs(a):
             company, _, role = i["title"].partition(": ") if f.get("title_style") == "Company: Role" else ("", "", i["title"])
             role = role or company
             fn = classify(role)
-            if fn not in ("outward", "gtm-eng") or excluded(company, role) or not keep(i["link"]): continue
+            if fn not in ("sales-side", "outward", "gtm-eng") or excluded(company, role) or not keep(i["link"]): continue
             body = text_of(i["body"])
             if re.search(r"\b(emea|europe only|uk only|latam only|apac)\b", body[:600], re.I): continue
             shown += 1

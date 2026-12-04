@@ -140,7 +140,7 @@ def cmd_watch(a):
     for w in wl:
         rows = _list(w["ats"], w["slug"])
         rx = re.compile(w.get("want", "."), re.I)
-        fns = set(w.get("functions", ["outward", "gtm-eng"]))
+        fns = set(w.get("functions", ["sales-side", "outward", "gtm-eng"]))
         hits = [r for r in rows if rx.search(r["title"]) and classify(r["title"]) in fns
                 and not excluded(w["company"], r["title"]) and place(r["loc"], r["arr"]) != "other"]
         print("%s (%d open): %s" % (w["company"], len(rows), "nothing matching yet" if not hits else ""))

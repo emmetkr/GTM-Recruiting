@@ -8,15 +8,17 @@ description: >
   when I say "update my context" / "my comp floor is now..." / "add this bullet".
 ---
 
-# My context (v14, 2026-12-02)
+# My context (v15, 2026-12-03)
 
 Only what I have said or what is on my resume. `TODO` where I haven't said; ask when a workflow
 needs it. Change facts here only; bump the version; add a changelog line.
 
 ## Target roles
-- Titles: GTM Enablement, Product Marketing, Growth, Deployment / Adoption Strategist, GTM lead
-  at AI-native companies. Pure quota-carrying AE is not the target (Alex George's read, 2026-10-28,
-  which I accepted).
+- Titles, main (since 2026-12-03, after the Sierra call): Sales Director and Sales Engineer, and
+  close kin (Solutions Engineer, Enterprise AE, Account Director) at AI-native companies, best
+  where the buyer is brand, CX or marketing teams. Quota is fine.
+- Titles, second: Product Marketing, Growth, GTM lead, Deployment / Adoption Strategist.
+  (Alex George's 2026-10-28 read, "pure quota-carrying AE is not the target", is superseded.)
 - Also in play since 2026-12-02: Sierra (Product Marketing Manager), OpenAI (Account Director,
   Startups | New Business) and Profound (intro to James, who runs GTM).
 - Companies in play: ElevenLabs, Suno, Simile, Subject. Scout list: ElevenLabs, Suno, Simile,
@@ -126,3 +128,4 @@ my-context for a career fact, a number or a claim. This file keeps who I am as a
 - v13 2026-11-28: career facts, canonical numbers and claims moved to docs/career-record.md.
 - v14 2026-12-02: Sierra, OpenAI and Profound in play; relocation and office answers; junk food;
   "anything else" approach; why agents; product marketing story; how I want resumes worked on.
+- v15 2026-12-03: target roles: Sales Director and Sales Engineer become the main track.

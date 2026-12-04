@@ -146,7 +146,7 @@ def row(j):
 
 def cmd_show(a):
     jobs = load_json(JOBS, {})
-    wanted = {"outward": ("outward",), "gtm-eng": ("gtm-eng",), "all": None}[a.track]
+    wanted = {"sales-side": ("sales-side",), "outward": ("outward",), "gtm-eng": ("gtm-eng",), "all": None}[a.track]
     places = set(a.place.split(",")) if a.place else None
     today = datetime.date.today().isoformat()
     rows = []
@@ -191,7 +191,7 @@ if __name__ == "__main__":
     sub = ap.add_subparsers(dest="cmd", required=True)
     for name in ("counts", "run", "show"):
         sp = sub.add_parser(name)
-        sp.add_argument("--track", default="all", choices=["outward", "gtm-eng", "all"])
+        sp.add_argument("--track", default="all", choices=["sales-side", "outward", "gtm-eng", "all"])
         sp.add_argument("--since", default=None, help="only 6-month searches: posted on or after this date")
         sp.add_argument("--feed", default="all" if name == "show" else "ats", choices=["ats", "jb", "all"],
                         help="ats = company career sites, jb = LinkedIn, Wellfound and Y Combinator")

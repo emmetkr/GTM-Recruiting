@@ -1,4 +1,4 @@
-# Brief (v2, 2026-11-14)
+# Brief (v3, 2026-12-03)
 
 What the recommender looks for. Search criteria only: facts about me are in `my-context` and are
 cited by id. Change this file only when I agree; add a changelog line.
@@ -16,11 +16,18 @@ cited by id. Change this file only when I agree; add a changelog line.
   phase via funding", with "smart, ambitious people with driven founders, a young team with a
   clear product vision".
 
-## Track 1: outward (main)
+## Track 1: sales-side (main since 2026-12-03)
+Sales Director and Sales Engineer first, then their close kin: Solutions Engineer or Consultant,
+Enterprise Account Executive, Account Director. Quota is fine. Not SDR, BDR or inside sales.
+Why: after the 2026-12-03 Sierra call with Jack Van Slyke, I position as a full-stack GTM engineer
+and account executive (B4, B26, Newell). Best fit: AI companies selling agents or AI products to
+brand, CX and marketing teams (Sierra, Decagon, Parloa, Cresta, Giga, Profound and similar).
+
+## Track 2: outward
 Product marketing, growth, founding marketing, go-to-market lead. The work faces customers:
 positioning, launches, demos, case studies, the website, getting sellers ready (B1, B2, B3).
 
-## Track 2: gtm-eng (a guess under test since 2026-11-14)
+## Track 3: gtm-eng (a guess under test since 2026-11-14)
 Founding or first GTM engineer at a small company. See SCORING.md for the kind to keep.
 
 ## Company
@@ -39,7 +46,8 @@ B5, B6). Selling to developers is new to me (`my-context` "Gaps I own").
 ## Named gaps (treat as must-haves I do not meet)
 - Years in a product marketing title. I have done the work for a year without the title.
 - Formal sales enablement: learning plans, certification programmes, measured adoption.
-- Enterprise selling at scale; developer audiences.
+- Developer audiences. (Enterprise selling at scale was a named gap; since 2026-12-03 it is the
+  main track, so a posting asking for it is judged on B4, B26 and Newell, not hidden.)
 
 ## Place
 LA or SF; remote fine; NY only if hybrid; nowhere else in person. Outside the US: no.
@@ -67,3 +75,5 @@ in Sam Sklar's org and had no US opening on 2026-11-13.
 ## Changelog
 - v1 2026-11-14: created from the ElevenLabs conversations and the first night's searches.
 - v2 2026-11-14: level, pay floor, equity, San Francisco and Indeed, answered by me in chat.
+- v3 2026-12-03: sales-side (Sales Director, Sales Engineer and kin) becomes the main track; quota no
+  longer a minus; 12 agent and brand-AI companies added to my list. Agreed by me in chat.

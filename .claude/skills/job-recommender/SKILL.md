@@ -68,8 +68,9 @@ boards, and bring me a list. No schedule is set up yet; until one is, a run stil
    this company I already wrote to or was offered an introduction to, and say so.
 
 ## D. My list ("what's new", "what should I look at", "show me my list")
-The default source of suggestions: 64 companies chosen by hand (creative and video AI; voice,
-audio and music AI; go-to-market tools; AI platforms), read from their own boards. I said on
+The default source of suggestions: 76 companies chosen by hand (creative and video AI; voice,
+audio and music AI; go-to-market tools; AI platforms; since 2026-12-03, AI agents and AI for
+brands), read from their own boards. Sales-side roles (Sales Director, Sales Engineer) rank first. I said on
 2026-11-14 that this list was the one that worked.
 1. `python3 scripts/picks.py list --new` (or without `--new` for everything). It gates by function,
    place, already tried and the 7-year wall, then orders by what I have opened, applied to and passed.

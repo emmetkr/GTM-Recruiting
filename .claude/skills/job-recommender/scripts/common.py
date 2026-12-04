@@ -66,6 +66,11 @@ def append_jsonl(path, obj):
 # The gate in SCORING.md: a role is judged first by what the job IS, never by how
 # fashionable its wording is. "Builder" words are deliberately not used here.
 _GTM_ENG = re.compile(r"gtm engineer|growth engineer|go.to.market engineer|gtm engineering|marketing engineer", re.I)
+# Sales-side (added 2026-12-03, main track): sales engineer and sales director, and their close kin.
+# Checked before _ENGINEER, or "Sales Engineer" would be read as an engineering job.
+_SALESIDE = re.compile(r"sales engineer|solutions? engineer|solutions (consultant|architect)|pre.?sales|"
+                       r"sales director|director,? (of )?(enterprise )?sales|enterprise sales|"
+                       r"account executive|account director|\bae\b", re.I)
 _SALES = re.compile(r"account executive|\bsdr\b|\bbdr\b|sales development|business development rep|"
                     r"\bae\b|inside sales|sales manager|sales director|head of sales|vp,? sales", re.I)
 _INTERNAL = re.compile(r"marketing operations|revenue operations|\brevops\b|sales operations|"
@@ -88,10 +93,12 @@ _SPECIALIST = re.compile(r"paid (social|search|media)|performance market|\bseo\b
 
 def classify(title):
     """Return the function of a role from its title: one of
-    outward, gtm-eng, enablement, deploy, sales, internal, specialist, other."""
+    sales-side, outward, gtm-eng, enablement, deploy, sales, internal, specialist, other."""
     t = title or ""
     if _GTM_ENG.search(t):
         return "gtm-eng"
+    if _SALESIDE.search(t) and not re.search(r"\b(sdr|bdr)\b|sales development|business development rep|inside sales|enablement|operations", t, re.I):
+        return "sales-side"
     if _ENGINEER.search(t):
         return "other"
     if _SPECIALIST.search(t):

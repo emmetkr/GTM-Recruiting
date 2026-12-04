@@ -382,5 +382,77 @@
   "ats": "ashby",
   "slug": "langchain",
   "field": "AI platforms and agents"
+ },
+ {
+  "company": "Sierra",
+  "ats": "ashby",
+  "slug": "sierra",
+  "field": "AI agents and AI for brands"
+ },
+ {
+  "company": "Parloa",
+  "ats": "ashby",
+  "slug": "parloa",
+  "field": "AI agents and AI for brands"
+ },
+ {
+  "company": "Cresta",
+  "ats": "greenhouse",
+  "slug": "cresta",
+  "field": "AI agents and AI for brands"
+ },
+ {
+  "company": "Lorikeet",
+  "ats": "ashby",
+  "slug": "lorikeet",
+  "field": "AI agents and AI for brands"
+ },
+ {
+  "company": "Retell AI",
+  "ats": "ashby",
+  "slug": "retell-ai",
+  "field": "AI agents and AI for brands"
+ },
+ {
+  "company": "Giga",
+  "ats": "ashby",
+  "slug": "gigaml",
+  "field": "AI agents and AI for brands"
+ },
+ {
+  "company": "Profound",
+  "ats": "ashby",
+  "slug": "profound",
+  "field": "AI agents and AI for brands"
+ },
+ {
+  "company": "AirOps",
+  "ats": "ashby",
+  "slug": "airops",
+  "field": "AI agents and AI for brands"
+ },
+ {
+  "company": "Siena AI",
+  "ats": "ashby",
+  "slug": "siena",
+  "field": "AI agents and AI for brands"
+ },
+ {
+  "company": "Gorgias",
+  "ats": "ashby",
+  "slug": "gorgias",
+  "field": "AI agents and AI for brands"
+ },
+ {
+  "company": "Scrunch",
+  "ats": "ashby",
+  "slug": "scrunch",
+  "field": "AI agents and AI for brands"
+ },
+ {
+  "company": "Daydream",
+  "ats": "ashby",
+  "slug": "daydream",
+  "field": "AI agents and AI for brands"
  }
 ]

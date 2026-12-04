@@ -44,10 +44,12 @@ WEIGHT = {"applied": 3, "shortlist": 2, "open": 1, "pass": -2,
 ACTIONS = ("applied", "open", "pass", "shortlist")                        # what `mark` accepts
 OUTCOMES = ("screen", "interview", "offer", "rejected")
 WORDS = ["product marketing", "founding", "growth", "marketer", "brand", "content", "community", "partner",
-         "lifecycle", "creative", "strateg", "gtm", "engineer", "lead", "senior", "head", "manager", "enterprise"]
+         "lifecycle", "creative", "strateg", "gtm", "engineer", "lead", "senior", "head", "manager", "enterprise",
+         "sales engineer", "solutions", "sales director", "account executive"]
 # Where the order starts before I have acted: the named gaps in BRIEF.md.
 PRIOR = {"years asked: 4 to 5": -1.5, "years asked: 6 or more": -3.0, "flag: leadership title": -2.0,
-         "flag: developer audience": -1.5, "flag: carries a quota": -1.5, "function: gtm-eng": -0.5,
+         "flag: developer audience": -1.5, "function: gtm-eng": -0.5,
+         "function: sales-side": 2.0,   # main track since 2026-12-03; quota is no longer a minus
          "years asked: none stated": 0.5, "years asked: 1 to 3": 0.5}
 STATED = {"lower": -4.0, "raise": 4.0}
 
@@ -98,7 +100,7 @@ def gather(show_all=False, only_new=False):
         if not ok: failed.append(c["company"]); continue
         for r in roles:
             fn = classify(r["title"])
-            if fn not in ("outward", "gtm-eng"): continue
+            if fn not in ("sales-side", "outward", "gtm-eng"): continue
             pl = place(r["loc"], r["arr"])
             if pl == "other": dropped["outside my places"] += 1; continue
             if excluded(c["company"], r["title"]) or excluded(c["slug"], r["title"]): dropped["already tried"] += 1; continue
