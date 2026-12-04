@@ -92,8 +92,7 @@ def checks(role):
     if len(_QUOTA.findall(t)) >= 2: notes.append("carries a quota")
     # An enterprise "Sales Director" is an individual seller, not a manager (2026-12-03).
     if _LEAD.search(role.get("title") or "") and classify(role.get("title")) != "sales-side": notes.append("leadership title")
-    skip = None
-    if ys and min(ys) >= 7: skip = "asks %d+ years" % min(ys)
+    skip = None   # years never hide a role (2026-12-03): judge the work, not the years line
     return notes, skip
 
 

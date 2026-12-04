@@ -46,8 +46,8 @@ AI summaries as evidence: read the posting.
 - **exact**: no stated must-have is missed.
 - **close**: exactly one is missed, and it is named. This is how an adjacent role gets in.
 - Two or more missed: not shown.
-Years of experience count as a must-have unless the posting itself softens it ("scope matters
-more than exact years", "less interested in checking boxes"): then quote the softening.
+Years of experience are not a must-have. Count only gaps in what the work needs (skills, scale,
+licences). See section 9.
 
 ## 6. What raises a role, in this order
 1. The buyer is one I know (marketing, creative, media, brand, sales teams). Developers as the
@@ -68,8 +68,12 @@ more than exact years", "less interested in checking boxes"): then quote the sof
 No scores out of 10 or 100. Verdicts are exact or close, in order, with the reasons. If two
 roles are hard to separate, say so and let me choose.
 
-## 9. The years line
-Most of what puts me off a role is "5+ years". Read it properly before treating it as a wall:
+## 9. The years line (a tiebreaker, never the verdict; rewritten 2026-12-03)
+I said: "why are you overindexing on years rather than qualifications?" Judge the work: what the
+job does day to day, quoted, against what I have done (career-record ids). A years line never
+makes a verdict no, never hides a role, and is mentioned once at most. The real gaps are skills
+or scale I have not shown (for example "manage SDRs", "seven-figure deals", "security clearance").
+How to read a years line, for the one mention:
 - **Firm:** years in the exact title or function, stated as a requirement ("5+ years of product
   marketing experience"). I have about one year of that work. It is a real gap: name it.
 - **Counts related work:** "in product marketing, product, growth, strategy, or another ..." or
@@ -77,7 +81,7 @@ Most of what puts me off a role is "5+ years". Read it properly before treating 
   Kartel since 2025, Inserve 2016 to 2018). Say how many years I have by their own wording.
 - **Softened by the posting itself:** "scope matters more than exact years", "less interested in
   checking boxes", "or equivalent", "grow into the rest". Quote the softening. Not a gap.
-- Seven or more years in the title, or a "Head of" role: say no unless I ask otherwise.
+- Seven or more years: still judged on the work. Mention it once.
 A years gap is where a person matters most: a cold application gets filtered on it, an
 introduction does not. So when the only gap is years, section C of the skill is the next step.
 

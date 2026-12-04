@@ -47,7 +47,8 @@ WORDS = ["product marketing", "founding", "growth", "marketer", "brand", "conten
          "lifecycle", "creative", "strateg", "gtm", "engineer", "lead", "senior", "head", "manager", "enterprise",
          "sales engineer", "solutions", "sales director", "account executive"]
 # Where the order starts before I have acted: the named gaps in BRIEF.md.
-PRIOR = {"years asked: 4 to 5": -1.5, "years asked: 6 or more": -3.0, "flag: leadership title": -2.0,
+PRIOR = {"years asked: 4 to 5": -0.25, "years asked: 6 or more": -0.5,   # tiebreak only (2026-12-03)
+         "flag: leadership title": -2.0,
          "flag: developer audience": -1.5, "function: gtm-eng": -0.5,
          "function: sales-side": 2.0,   # main track since 2026-12-03; quota is no longer a minus
          "years asked: none stated": 0.5, "years asked: 1 to 3": 0.5}
