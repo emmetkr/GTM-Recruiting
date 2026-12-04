@@ -1,11 +1,14 @@
-# Distyl AI Strategist resume, built from the SE master (resume of record). 2026-12-04.
-# Summary: the SE resume of record's, word for word (Emmet, 2026-12-04).
-# v2 2026-12-04: consultative sales, use-case definition and Newell customer success up front;
-# Newell readout figures; feedback-to-workflow bullet; "$1M+ in pipeline" cut (kartel-record: Not supported).
+# Distyl AI Strategist resume. 2026-12-04, v3 (Emmet: "base it on the Sierra one").
+# The Sierra SE resume of record (resume/master/Emmet_Reilly_Resume_SE.docx), word for word, with two
+# changes only: Kartel bullets reordered so the customer-engagement work leads (Newell, then
+# Prestige/Holley, then Qualified Founders), and Skills led by Consultative Sales, Use Case
+# Definition and Customer Success (Emmet, 2026-12-04). No bullet text is rewritten.
+# Usage: python3 build_resume_Distyl.py ../master/Emmet_Reilly_Resume_SE.docx <out.docx>
 import docx, sys
 from docx.oxml.ns import qn
 src, out = sys.argv[1], sys.argv[2]
 d = docx.Document(src); P = d.paragraphs
+
 def set_text(p, text, keep_bullet=True):
     for h in p._p.findall(qn('w:hyperlink')): p._p.remove(h)
     runs = p.runs
@@ -15,19 +18,15 @@ def set_text(p, text, keep_bullet=True):
     else:
         runs[start].text = text; rest = runs[start+1:]
     for r in rest: r._r.getparent().remove(r._r)
-assert P[6].text.startswith('•\tBrought'), P[6].text
-set_text(P[2], "Full-stack GTM engineer and account executive at Kartel AI. I’ve run 450+ sales meetings with companies from startups to Fortune 1000 enterprises, taken enterprise deals from first pitch to contract, and built agentic GTM systems that help teams run sales, enablement, and product marketing end-to-end. Formerly TPM at Disney Streaming.")
-bullets = [
- "Ran Newell Brands’ six-month pilot as customer success manager: trained its Outdoor division, held weekly executive syncs, and wrote the readout its brand managers took to leadership (1,180 finished assets, 4.3x monthly output, kickoff-to-final cut from 24.8 business days to 13.2). Opened Marmot and Newell Canada upsells.",
- "Turned Newell’s product-accuracy feedback into a custom workflow built with forward-deployed engineering and production teams, cutting fix time by 95%.",
- "Ran consultative sales of agentic products as Kartel’s only non-founder revenue hire, across 450+ meetings with mid-sized businesses and enterprise accounts. Main point of contact for Prestige Consumer Healthcare ($1B+ over-the-counter health) through budget approval and contract redlines; took Holley ($600M+ auto parts) from first pitch through an executive demo to a $192K expansion opportunity.",
- "Created Qualified Founders, a credit-based trial where companies such as The Joint Chiropractic, Travelpro, and the University of Virginia prove out their use case with me doing the work.",
- "Designed a multi-agent system with Kartel’s CTO that automated lead enrichment, qualification, follow-ups, deal documentation, and CRM updates, cutting sales operations from 25 hours a week to minutes.",
- "Brought Kartel’s strategy platform to market in September 2026: coded the website and product demo (1,000+ commits) and built onboarding flows, case studies, and Kartel Academy for customer training.",
-]
-for i, b in zip(range(6, 12), bullets): set_text(P[i], b)
-set_text(P[25], "Consultative Sales · Use Case Definition · Customer Success · Enterprise Pilots · User Adoption · Demo Building · AI Agents · Claude Code", keep_bullet=False)
-# One page: FarmLink side project cut for this role.
-for p_ in list(d.paragraphs):
-    if p_.text.startswith("•\tBuilt the donations page"): p_._p.getparent().remove(p_._p)
+
+def body(p): return p.text[2:] if p.text.startswith('•\t') else p.text
+
+kartel = [body(P[i]) for i in range(6, 12)]
+starts = ["Brought", "Built Kartel Lookbook", "Managed Newell", "Main point of contact", "Designed a multi-agent", "Led GTM through"]
+for t, s in zip(kartel, starts): assert t.startswith(s), (s, t[:40])
+launch, lookbook, newell, prestige, agents, qf = kartel
+for i, t in zip(range(6, 12), [newell, prestige, qf, agents, launch, lookbook]): set_text(P[i], t)
+
+assert P[25].text.startswith("Demo Building"), P[25].text
+set_text(P[25], "Consultative Sales · Use Case Definition · Customer Success · Enterprise Pilots · Demo Building · AI Agents · Claude Code", keep_bullet=False)
 d.save(out)
