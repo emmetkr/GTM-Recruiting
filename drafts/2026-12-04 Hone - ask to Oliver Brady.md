@@ -1,4 +1,14 @@
-# Ask to Oliver Brady about Hone GTM Engineer (draft, not sent)
+# Ask to Oliver Brady about Hone GTM Engineer (sent by Emmet in his own words, 2026-12-04)
+
+Sent 2026-12-04 11:34 by iMessage (delivered), with the posting link:
+
+> Hey Oli,
+>
+> Hope you're doing well man. I'm looking for my next gig right now and found this role at Hone -
+> This is the exact system / I built at my current start up, along with selling into the accounts
+> myself. Worth a chat?
+
+The draft below was not used. Kept for reference.
 
 Channel: email to oliver@hone.com (the address his 2026-10-28 calendar invite came from).
 Why Oliver: Hone founder, by your word. Hone's hiring process starts with "Intro with a co-founder".
