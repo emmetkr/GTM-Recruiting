@@ -54,6 +54,8 @@ pre-Notion list kept for history only.
   reads the real posting against `my-context`, answers yes, close or no with quotes, finds who I
   know there from my LinkedIn export, and drafts the ask. A yes hands off to `apply`. Its `data/`
   folder is git-ignored and stays local.
+- `warm-connections`: a company in; everyone I could reach there, ranked (direct, named by me,
+  shared school or employer via Clay, mutuals, cold), recorded in Notion Contacts and the lead.
 - `pipeline-review`: every open Application: healthy, nudge, stalled, dead, with the nudge drafted.
 - `weekly-recap`: Friday morning. What got done this week, graded against Sunday's plan, plus
   every live Application. Replaced `weekly-update`.

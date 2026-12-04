@@ -55,6 +55,9 @@ boards, and bring me a list. The weekday Scout routine (`scout` skill) does that
 4. Offer to add the company to `state/watchlist.json` when the role I want is not posted yet.
 
 ## C. "Who do I know at [company]?"
+For the full search (Notion Contacts, Gmail, the calendar, Tactiq, Clay secondaries by school or
+employer, mutuals) and recording people in Notion, hand off to `warm-connections`; it hands back
+here for step 4, the ask. The steps below are the quick version.
 1. `python3 scripts/ties.py company "<Company>"`: direct connections with message history, people
    whose messages mention it, and mutual connections I recorded by hand.
 2. If nobody: ask me to do the check the export cannot. LinkedIn > People > filter "1st" and
