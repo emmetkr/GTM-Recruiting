@@ -1,26 +1,23 @@
 # LinkedIn post: a sessions folder for Claude Code
 
 Sources: .claude/hooks/save-chat.py, .claude/settings.json, sessions/START-HERE.md (all read in full).
-No Kartel or job-engine content (IP hold). The prompt is generic: no names, paths or repo details.
+Emmet's draft 2026-12-04, tightened. No Kartel or job-engine content (IP hold).
 Humanizer pass run 2026-12-04. Every sentence checked for endings.
+To check: spelling of Fillip Isgro; tag the profile.
 
 ---
 
-I save every Claude Code chat to my repo as a markdown file: my prompts, Claude's replies and one line per tool call, rewritten after every turn. Claude Code already keeps transcripts, but as JSON files in a hidden folder that are hard to read.
+This is the dumbest / most helpful tip I've gotten building with AI (shoutout Fillip Isgro).
 
-The setup is a sessions folder with two parts.
+Paste the prompt below into Claude Code and it saves every chat to a markdown file in your repo as you work. When a task is done I /clear and start the next one, or open a new window, and Claude picks up from the saved chat instead of me explaining everything again.
 
-1. sessions/chats/ gets one file per chat, named by date and session id. A Stop hook writes it after each turn and leaves out tool output and thinking, so the files stay short enough to read.
+I work faster, keep the context window small, and stop losing details to compaction on long chats.
 
-2. sessions/START-HERE.md holds standing rules, and a hook prints the file into every prompt. Change a rule there and every new session follows the change.
-
-Since the chats are plain files in the repo, Claude can search old chats. Ask what you decided last week and it reads the files to answer.
-
-Paste this into Claude Code and it builds the whole setup in your repo:
+Prompt:
 
 Set up a sessions/ folder in this repo that saves every Claude Code chat and gives every session the same standing rules.
 
-1. Create sessions/START-HERE.md, a plain-text file of standing rules. First line: "Printed into every prompt by a hook in .claude/settings.json." Add one rule: "Chats are saved to sessions/chats/ after every turn."
+1. Create sessions/START-HERE.md, a plain-text file of standing rules. First line: "Printed into every prompt by a hook in .claude/settings.json." Add two rules: "Chats are saved to sessions/chats/ after every turn." and "When I say 'pick up where we left off', read the newest file in sessions/chats/ before doing anything else."
 
 2. In .claude/settings.json, add a UserPromptSubmit hook that runs: cat "$CLAUDE_PROJECT_DIR"/sessions/START-HERE.md. Merge with any hooks already there.
 
