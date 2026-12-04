@@ -33,6 +33,16 @@ Run the sources for tiers 1 and 2 in parallel. Each person gets one line of evid
 the date, what it shows.
 
 ### 1. Direct: someone I already talk to who works there
+- My contacts index, first: `python3 .claude/skills/warm-connections/scripts/contacts.py company
+  "<Company>" --domain <domain>` and `contacts.py person "<Name>"`. One local file merging Google
+  Takeout contacts, Mac Contacts vCards, WhatsApp (counts and last date, never text), the LinkedIn
+  export and mailbox headers from Takeout Mail. Warmth words: close (two-way, 20+ messages),
+  talked, one-way, saved only. Employer is known only for LinkedIn connections, cards with an
+  organization and work email domains, so a phone-only friend who works there will not show up by
+  company: ask me. Rebuild with `contacts.py build` when a new export lands in
+  `warm-connections/data/imports/`; I browse it with `contacts.py open`. The index and panel live
+  in git-ignored `data/` and never leave this Mac: never paste rows into Notion, Clay or a draft
+  beyond the one person being recorded.
 - LinkedIn export: `python3 .claude/skills/job-recommender/scripts/ties.py company "<Company>"
   [--alias "<other spellings>"]`. Tie words: real, light, one-way, none. It lists current
   employers only and respects every NOTE on a person (`ties.py mark`); obey them.

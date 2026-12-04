@@ -7,3 +7,5 @@
 .claude/skills/job-recommender/data/
 __pycache__/
 .venv/
+# warm-connections: the merged contacts index and its panel stay on this Mac
+.claude/skills/warm-connections/data/
