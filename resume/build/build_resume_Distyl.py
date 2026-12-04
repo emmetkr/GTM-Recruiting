@@ -15,7 +15,7 @@ def set_text(p, text, keep_bullet=True):
         runs[start].text = text; rest = runs[start+1:]
     for r in rest: r._r.getparent().remove(r._r)
 assert P[6].text.startswith('•\tBrought'), P[6].text
-set_text(P[2], "Customer-facing AI operator who leads enterprise engagements from consultative sale and use-case definition through adoption. At Kartel AI I ran Newell Brands’ six-month pilot, managed key accounts through procurement, and built agentic GTM systems with our CTO. Formerly TPM at Disney Streaming.")
+set_text(P[2], "Customer-facing AI operator who leads enterprise engagements from first meeting to adoption. At Kartel AI I ran Newell Brands’ six-month pilot, managed key accounts through procurement, and built agentic GTM systems with our CTO. Formerly TPM at Disney Streaming.")
 bullets = [
  "Ran Newell Brands’ six-month pilot as customer success manager: trained its Outdoor division, held weekly executive syncs, and wrote the readout its brand managers took to leadership (1,180 finished assets, 4.3x monthly output, kickoff-to-final cut from 24.8 business days to 13.2). Opened Marmot and Newell Canada upsells.",
  "Turned Newell’s product-accuracy feedback into a custom workflow built with forward-deployed engineering and production teams, cutting fix time by 95%.",
