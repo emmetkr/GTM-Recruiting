@@ -84,6 +84,19 @@ class Checker(unittest.TestCase):
         f = self.I.check(load(text), REG)
         self.assertIn(("error", "versioned", "no metadata block"), f)
 
+    def test_unknown_metadata_key_is_error(self):
+        text = "---\nname: k\ndescription: x\nmetadata:\n  need: linkedin-export\n  runs-in: local cloud\n---\n\n# k\n"
+        e = errors(self.I.check(load(text), REG))
+        self.assertEqual(len(e), 1)
+        self.assertIn("'need'", e[0][2])
+        self.assertIn("needs", e[0][2])
+
+    def test_missing_runs_in_is_error(self):
+        text = "---\nname: r\ndescription: x\nmetadata:\n  needs: gmail\n---\n\n# r\ngmail\n"
+        e = errors(self.I.check(load(text), REG))
+        self.assertEqual(len(e), 1)
+        self.assertIn("runs-in", e[0][2])
+
     def test_unknown_id_suggests(self):
         e = errors(self.I.check(load(skill("typo", needs="gmial")), REG))
         self.assertEqual(len(e), 1)
@@ -156,6 +169,18 @@ class Checker(unittest.TestCase):
         write(os.path.join(d, "skills", "bare", "SKILL.md"), skill("bare"))
         r = subprocess.run(cmd, capture_output=True, text=True)
         self.assertEqual((r.returncode, r.stdout), (0, ""))
+
+    def test_hook_survives_broken_registry(self):
+        import subprocess, tempfile
+        d = tempfile.mkdtemp()
+        os.makedirs(os.path.join(d, "skills", "a"))
+        write(os.path.join(d, "skills", "a", "SKILL.md"), skill("a"))
+        write(os.path.join(d, "reg.json"), '{"integrations": {')
+        cmd = [sys.executable, os.path.join(ROOT, "scripts", "integrations.py"), "hook",
+               "--skills", os.path.join(d, "skills"), "--registry", os.path.join(d, "reg.json"), "--out", os.path.join(d, "out.md")]
+        r = subprocess.run(cmd, capture_output=True, text=True)
+        self.assertEqual(r.returncode, 0)
+        self.assertTrue(json.loads(r.stdout)["systemMessage"].startswith("integrations hook crashed"))
 
 
 if __name__ == "__main__":
