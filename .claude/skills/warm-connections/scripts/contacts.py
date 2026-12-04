@@ -5,6 +5,7 @@
   python3 contacts.py company "Distyl" [--domain distyl.ai] [--alias "Distyl AI"]
   python3 contacts.py person "Arjun Prakash"
   python3 contacts.py stats                 # what each source added
+  python3 contacts.py mark "<Name>" "<why>" --hide   # keep someone out of every list, for good
   python3 contacts.py open                  # open the panel in the browser (a local file)
 
 Sources (each one is skipped, with a line saying so, if it is not there):
@@ -29,6 +30,7 @@ IMPORTS = os.path.join(DATA, "imports")
 DROP = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(SKILL))), "contacts-import")  # visible, git-ignored
 INDEX = os.path.join(DATA, "contacts.json")
 PANEL = os.path.join(DATA, "panel.html")
+NOTES = os.path.join(DATA, "notes.json")  # my private notes on people: hide, why
 LI = os.path.join(os.path.dirname(SKILL), "job-recommender", "data", "linkedin")
 TAKEOUT = os.path.expanduser("~/Downloads/Takeout/Contacts/All Contacts/All Contacts.vcf")
 WA = os.path.expanduser("~/Library/Group Containers/group.net.whatsapp.WhatsApp.shared")
@@ -226,8 +228,14 @@ class DSU:
     def u(s, a, b): s.p[s.f(a)] = s.f(b)
 
 
+LAPSED_DAYS = 730  # a two-way thread older than this is "lapsed", whatever its size
+
+
 def warmth(p):
     two_way = p["me"] > 0 and p["them"] > 0
+    cutoff = (datetime.date.today() - datetime.timedelta(days=LAPSED_DAYS)).isoformat()
+    if two_way and p["last"] and p["last"] < cutoff:
+        return "lapsed"
     if two_way and p["me"] + p["them"] >= 20:
         return "close"
     if two_way:
@@ -237,7 +245,7 @@ def warmth(p):
     return "saved only"
 
 
-ORDER = {"close": 0, "talked": 1, "one-way": 2, "saved only": 3}
+ORDER = {"close": 0, "talked": 1, "lapsed": 2, "one-way": 3, "saved only": 4}
 
 
 def merge(records):
@@ -299,7 +307,7 @@ input[type=search]{width:340px}
 table{border-collapse:collapse;width:100%;background:#fff}
 th,td{text-align:left;padding:6px 8px;border-bottom:1px solid #eee;vertical-align:top}
 th{background:#f0f0f0;cursor:pointer;font-weight:600}
-.w-close{color:#0a6b2d;font-weight:600}.w-talked{color:#1d4ed8}.w-one-way{color:#92400e}.w-saved{color:#888}
+.w-close{color:#0a6b2d;font-weight:600}.w-talked{color:#1d4ed8}.w-one-way{color:#92400e}.w-saved{color:#888}.w-lapsed{color:#6b7280}
 .src{display:inline-block;font-size:11px;padding:1px 6px;border-radius:9px;background:#eef;margin:0 2px 2px 0}
 .muted{color:#888;font-size:12px}a{color:#1d4ed8}
 </style></head><body>
@@ -307,14 +315,14 @@ th{background:#f0f0f0;cursor:pointer;font-weight:600}
 <div class="sub">__SUMMARY__</div>
 <div class="bar">
 <input type="search" id="q" placeholder="Search name, company, title, email domain" autofocus>
-<select id="w"><option value="">Any warmth</option><option>close</option><option>talked</option><option>one-way</option><option>saved only</option></select>
+<select id="w"><option value="">Any warmth</option><option>close</option><option>talked</option><option>lapsed</option><option>one-way</option><option>saved only</option></select>
 <select id="s"><option value="">Any source</option>__SOURCES__</select>
 <select id="c"><option value="">Company known or not</option><option value="has">Company known</option><option value="none">No company</option></select>
 <span id="n" class="muted"></span>
 </div>
 <table><thead><tr><th data-k="name">Name</th><th data-k="warmth">Warmth</th><th data-k="company">Company / title</th><th data-k="total">Messages, me / them</th><th data-k="last">Last</th><th>Reach</th><th>Sources</th></tr></thead><tbody id="t"></tbody></table>
 <script>
-const P=__DATA__;const W={"close":0,"talked":1,"one-way":2,"saved only":3};
+const P=__DATA__;const W={"close":0,"talked":1,"lapsed":2,"one-way":3,"saved only":4};
 let key="warmth",dir=1;const $=id=>document.getElementById(id);
 const esc=s=>String(s||"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 P.forEach(p=>{p.total=p.me+p.them;p._h=[p.name,...p.aka,p.company,p.title,...p.emails,p.note].join(" ").toLowerCase()});
@@ -350,6 +358,35 @@ def write_panel(people, notes):
     os.chmod(PANEL, 0o600)
 
 
+# ---------- my notes on people ----------
+def load_notes():
+    return json.load(open(NOTES, encoding="utf-8")) if os.path.exists(NOTES) else {}
+
+
+def apply_notes(people):
+    notes, n = load_notes(), 0
+    for p in people:
+        for nm in [p["name"]] + p["aka"]:
+            got = notes.get(norm_name(nm))
+            if got:
+                p["mynote"] = got.get("note", "")
+                if got.get("hide"):
+                    p["hide"] = True; n += 1
+                break
+    return n
+
+
+def mark(args):
+    notes = load_notes()
+    notes[norm_name(args.name)] = {"note": args.note, "hide": bool(args.hide),
+                                   "date": datetime.date.today().isoformat()}
+    os.makedirs(DATA, exist_ok=True)
+    with open(NOTES, "w", encoding="utf-8") as f:
+        json.dump(notes, f, ensure_ascii=False, indent=1)
+    os.chmod(NOTES, 0o600)
+    print("noted %s%s. Rebuild to apply: contacts.py build" % (args.name, " (hidden)" if args.hide else ""))
+
+
 # ---------- commands ----------
 def build(_args):
     os.makedirs(IMPORTS, exist_ok=True)
@@ -368,6 +405,10 @@ def build(_args):
         notes[name] = str(len(got))
         records += got
     people = merge(records)
+    hidden = apply_notes(people)
+    people = [p for p in people if not p.get("hide")]
+    if hidden:
+        print("hidden by my notes: %d (kept out of the index, the panel and every lookup)" % hidden)
     with open(INDEX, "w", encoding="utf-8") as f:
         json.dump({"built": datetime.datetime.now().isoformat(timespec="seconds"), "sources": notes,
                    "people": people}, f, ensure_ascii=False)
@@ -437,11 +478,13 @@ def main():
     sp.add_parser("build")
     c = sp.add_parser("company"); c.add_argument("name"); c.add_argument("--alias"); c.add_argument("--domain")
     p = sp.add_parser("person"); p.add_argument("name")
+    m = sp.add_parser("mark"); m.add_argument("name"); m.add_argument("note")
+    m.add_argument("--hide", action="store_true", help="never show this person: not a job-search route")
     sp.add_parser("stats"); sp.add_parser("open")
     a = ap.parse_args()
     if a.cmd == "open":
         subprocess.run(["open", PANEL]); return
-    {"build": build, "company": company, "person": person, "stats": stats}[a.cmd](a)
+    {"build": build, "company": company, "person": person, "stats": stats, "mark": mark}[a.cmd](a)
 
 
 if __name__ == "__main__":

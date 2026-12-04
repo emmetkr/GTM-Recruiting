@@ -36,8 +36,11 @@ the date, what it shows.
 - My contacts index, first: `python3 .claude/skills/warm-connections/scripts/contacts.py company
   "<Company>" --domain <domain>` and `contacts.py person "<Name>"`. One local file merging Google
   Takeout contacts, Mac Contacts vCards, WhatsApp (counts and last date, never text), the LinkedIn
-  export and mailbox headers from Takeout Mail. Warmth words: close (two-way, 20+ messages),
-  talked, one-way, saved only. Employer is known only for LinkedIn connections, cards with an
+  export and mailbox headers from Takeout Mail. Warmth words: close (two-way, 20+ messages,
+  within two years), talked, lapsed (two-way but over two years ago), one-way, saved only.
+  When I say someone is not a route (family, an ex, anyone personal), run `contacts.py mark
+  "<Name>" "<my words, short>" --hide` and `ties.py mark` with the same note, then rebuild.
+  Hidden people never appear in a list, a draft or Notion. Keep the reason vague in the note. Employer is known only for LinkedIn connections, cards with an
   organization and work email domains, so a phone-only friend who works there will not show up by
   company: ask me. Rebuild with `contacts.py build` when a new export lands in
   `job-search/contacts-import/` (git-ignored; data/imports/ also works); I browse it with `contacts.py open`. The index and panel live
