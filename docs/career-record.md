@@ -106,6 +106,10 @@ Adweek and AdExchanger (site). First non-founder revenue hire.
   results as a team; I ran the account and wrote the readout.
   2026-11-30: I said I was the customer success manager on Newell, not the builder of the workflows;
   the workflow claim above is under review.
+  Said 2026-12-04: the product-accuracy workflow is my example of turning customer feedback into a
+  product change ("this is literally from the product accuracy workflow example"). Newell's
+  feedback on product accuracy became the custom workflow. Resume wording: "Turned Newell's
+  product-accuracy feedback into a custom workflow ... cutting fix time by 95%".
 - [B4] Sales. Closed the first enterprise contracts: Newell Brands, Prestige Consumer Healthcare,
   LA Tourism & Convention Board. About 350 consultative enterprise meetings; every deal from first
   touch to close, incl. Prestige procurement with Horizon Media's VP of Business Development. I was

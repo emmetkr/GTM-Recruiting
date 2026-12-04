@@ -4,6 +4,10 @@ Posting: https://jobs.ashbyhq.com/Distyl/18ce7c79-a1d5-4c87-8ae0-dc71d5623ddd
 Resume: companies/Distyl/Emmet_Reilly_Resume.pdf (built by resume/build/build_resume_Distyl.py from
 the SE master: Kartel bullets reordered to lead with the Newell pilot and key accounts, summary and
 skills set to the posting's "project lead for customer engagements" and "User Adoption").
+Resume v2 (2026-12-04, Emmet's ask): consultative sales, use-case definition (Qualified Founders) and
+Newell customer success up front, with the readout figures; Newell feedback-to-workflow bullet; skills
+add Consultative Sales, Use Case Definition, Customer Success; "$1M+ in pipeline" and FarmLink cut to
+keep one page. Form refilled and read back 2026-12-04 with v2 uploaded.
 Cover letter: the form has no field for one, so none was made.
 
 | Question (as the form words it) | Answer | Source |
