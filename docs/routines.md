@@ -32,8 +32,12 @@ Every task: `sources = [{"git_repository": {"url": "https://github.com/emmetkr/G
 | Weekly Recap (new) | create | `30 16 * * 5` | Fri 8:30am | Gmail, Google_Calendar | weekly-recap |
 | Weekly Prep (new) | create | `0 2 * * 1` | Sun 6:00pm | Gmail, Google_Calendar | weekly-prep |
 
+Connectors per task are checked against the skills' declared needs by
+`python3 scripts/integrations.py check` (the tasks are listed in `docs/integrations.json`; keep the
+two in step). Run it before creating or changing a task.
+
 Allowed tools: Bash, Read, Write, Edit, Glob, Grep, Skill, plus WebSearch and WebFetch for Scout,
-Outbound and Requests, plus the Gmail read tools (search_threads, get_thread, get_message) and
+Outbound, Requests and Weekly Prep (it runs `prep`, which needs web), plus the Gmail read tools (search_threads, get_thread, get_message) and
 Calendar read tools (list_events, search_events) where those connectors are attached.
 
 ## Prompts

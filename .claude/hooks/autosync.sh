@@ -11,6 +11,11 @@ expected="https://github.com/emmetkr/GTM-Recruiting.git"
 
 if [ -n "$(git status --porcelain)" ]; then
   git add -A
+  # Skills or the integrations registry changed: re-render docs/integrations.md (warns, never blocks).
+  if git diff --cached --name-only | grep -qE '^\.claude/skills/.*/SKILL\.md$|^docs/integrations\.json$'; then
+    python3 scripts/integrations.py hook
+    git add docs/integrations.md
+  fi
   # Secret guard: never auto-commit key or credential files, even if .gitignore misses them.
   bad=$(git diff --cached --name-only | grep -E '(^|/)\.env|\.pem$|\.key$|id_rsa|credentials|secret' || true)
   if [ -n "$bad" ]; then
