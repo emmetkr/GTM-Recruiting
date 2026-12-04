@@ -9,9 +9,9 @@ To check: spelling of Fillip Isgro; tag the profile.
 
 How to build faster, save tokens, and keep Claude's output quality high as your projects get bigger:
 
-Paste the prompt below into Claude Code. It saves each conversation as a file in a sessions folder in your project, updated after every reply.
+Paste the prompt below into Claude Code. It saves each conversation as a file in a sessions folder in your project, updated after every reply, and Claude reads the latest one at the start of every new chat.
 
-When a chat gets long, type /clear to start a fresh one, then tell Claude "pick up where we left off." It reads the last saved chat and keeps going, so you don't have to explain everything again.
+You can /clear or open a new chat any time, and Claude is always up to date on your work.
 
 I felt dumb sharing this because it seems so simple, but it made a huge difference when I started building with AI. Shoutout Fillip Isgro for teaching me this in passing.
 
@@ -19,7 +19,7 @@ Prompt:
 
 Set up a sessions/ folder in this repo that saves every Claude Code chat and gives every session the same standing rules.
 
-1. Create sessions/START-HERE.md, a plain-text file of standing rules. First line: "Printed into every prompt by a hook in .claude/settings.json." Add two rules: "Chats are saved to sessions/chats/ after every turn." and "When I say 'pick up where we left off', read the newest file in sessions/chats/ before doing anything else."
+1. Create sessions/START-HERE.md, a plain-text file of standing rules. First line: "Printed into every prompt by a hook in .claude/settings.json." Add two rules: "Chats are saved to sessions/chats/ after every turn." and "At the start of every new chat, read the newest file in sessions/chats/ before doing anything else."
 
 2. In .claude/settings.json, add a UserPromptSubmit hook that runs: cat "$CLAUDE_PROJECT_DIR"/sessions/START-HERE.md. Merge with any hooks already there.
 
