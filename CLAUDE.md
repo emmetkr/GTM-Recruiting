@@ -27,6 +27,7 @@ sales call, and no message goes out without me. `docs/Personal GTM System.md` is
 - `docs/meeple/HOW-MEEPLE-IS-BUILT.md`: how Meeple is built, with the ElevenLabs integration in
   depth. The source for any claim about Meeple.
 - `docs/notion.md`: database ids, routines, stage rules, how to read/write Notion from here.
+- `docs/routines.md`: the cloud scheduled tasks, each running one skill from this repo.
 - `.claude/skills/`: the knowledge layer and the workflows (below).
 
 The tracker is Notion, not a file. See `docs/notion.md`. `companies/Submissions-legacy.csv` is a
@@ -38,6 +39,8 @@ pre-Notion list kept for history only.
 - `interview-playbook`: how I answer, the plays per stage, the scripts I've rehearsed, the
   objections, the recurring coaching themes from past scorecards.
 - `scoring-rubric`: the 8-dimension, 0–100 scorecard used on every call.
+- `notion-crm`: one script (`notion.py`) for every Notion read and write, and the stage rules as
+  tested code (`rules.py`). Every skill and scheduled task that touches Notion goes through it.
 - `humanizer`: the AI-writing-tells checklist (from github.com/blader/humanizer). Every piece of
   copy passes through it before it is saved or shown to me. See non-negotiable 8.
 
@@ -53,11 +56,19 @@ pre-Notion list kept for history only.
   folder is git-ignored and stays local.
 - `pipeline-review`: every open Application: healthy, nudge, stalled, dead, with the nudge drafted.
 - `weekly-update`: the Friday digest across every live Application.
+- `crm-sync`: Gmail (and calendar) against Notion: replies, invites, stalls, leads marked Applied.
+  Runs at the start of every session and in the weekday CRM Sync task. A booked call is never a nudge.
+- `scout`, `outbound`: what the weekday Scout and the Mon/Thu Outbound tasks do (Job Leads, Contacts).
+- `requests`: works the Notion Requests database, so I can ask for prep, a review, a fit check or
+  a draft from Notion and get the answer in the row.
+
+One agent, many skills: the scheduled tasks are Claude Code on this repo told which skill to run.
+To change what an agent does, edit its skill, not a prompt or a Notion page.
 
 ## Keeping Notion and GitHub in sync
 - Notion: any turn that changes the state of an application (new files in `companies/`, a call
   file, a draft reply, a status email read) updates the matching Applications / Job Leads / Calls /
-  Contacts row in that same turn. Don't leave it for the Inbox Tracker routine. Stage rules in
+  Contacts row in that same turn. Don't leave it for the CRM Sync task. Stage rules in
   `docs/notion.md` still apply (no "Applied" without a real submission).
 - GitHub: `.claude/hooks/autosync.sh` runs as a Stop hook after every turn. It commits and pushes
   to the private origin only, and skips anything that looks like a secret file.

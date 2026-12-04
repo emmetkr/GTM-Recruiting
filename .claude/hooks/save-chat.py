@@ -6,6 +6,8 @@ import json, os, re, sys
 from datetime import datetime
 
 def main():
+    if os.environ.get("CLAUDE_CODE_REMOTE") == "true":   # cloud scheduled task: nothing to save locally
+        return
     try:
         hook = json.load(sys.stdin)
     except Exception:

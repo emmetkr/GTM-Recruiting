@@ -16,11 +16,11 @@ description: >
 2. **Is this a fit?** or **scan this board.** (This skill.)
 3. **Tailor the resume and cover letter, fill the form.** (`apply`.)
 4. **People at the company.** People I know: this skill. The hiring manager I don't know: `apply`.
-5. **Track it.** Notion, by the rules in `docs/notion.md`. (`apply`, the Inbox Tracker routine.)
+5. **Track it.** Notion, by the rules in `docs/notion.md`. (`apply`, `crm-sync`.)
 
 This skill does steps 2 and 4. It does not suggest jobs unless I ask (see "Optional sources").
 On 2026-11-14 I agreed that agents may look on their own across job boards as well as company
-boards, and bring me a list. No schedule is set up yet; until one is, a run still starts with me.
+boards, and bring me a list. The weekday Scout routine (`scout` skill) does that into Job Leads.
 
 ## A. "Is this a fit?" (I paste the posting text or a link)
 1. Get the full posting. A link on Ashby, Greenhouse or Lever: `python3 scripts/boards.py posting
@@ -101,9 +101,10 @@ brands), read from their own boards. Sales-side roles (Sales Director, Sales Eng
    A screen counts +5, an interview +7, an offer +9, a rejection -3, each as its own line. If the
    rejection came with a reason, name the trait it is about (`--trait "function: enablement"`) so
    only that is counted against. For a role with nothing on file, add `--title`, `--field`, `--loc`,
-   `--arr`, `--years`. Then run `picks.py export` and replace the "Learned preferences" section on
-   the Notion page "Agent: Job Search Scout" (4075f51d536681c1a1aac2e9e86af022) with what it prints.
-   The Scout is a cloud routine and cannot read this folder; that section is how it learns.
+   `--arr`, `--years`. Nothing else: since 2026-12-04 the Scout runs on this repo (the `scout`
+   skill) and reads `state/` with `picks.py export` itself, after autosync pushes it. Until the
+   scheduled tasks are switched over (`docs/routines.md`, "Status"), also replace the "Learned
+   preferences" section on the Notion page "Agent: Job Search Scout" with what `picks.py export` prints.
 5. `picks.py learned` shows what I have said outright and what my actions add up to. Stated rules
    live in `state/preferences.json`; `picks.py forget "<trait>"` undoes one. A rule that should
    outlive this list (a kind of work I never want) is proposed for `BRIEF.md` and added only if I agree.

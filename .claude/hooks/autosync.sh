@@ -1,6 +1,8 @@
 #!/bin/bash
 # Stop hook: commit and push job-search changes to the private repo after each Claude turn.
 # Pushes ONLY to emmetkr/GTM-Recruiting (CLAUDE.md non-negotiable 7). Never to any other remote.
+# Cloud scheduled tasks run on a fresh checkout: never commit or push from there.
+[ "${CLAUDE_CODE_REMOTE:-}" = "true" ] && exit 0
 cd "$(dirname "$0")/../.." || exit 0
 
 expected="https://github.com/emmetkr/GTM-Recruiting.git"

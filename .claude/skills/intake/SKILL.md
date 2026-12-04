@@ -10,7 +10,8 @@ description: >
 # Intake
 
 Reads: `my-context`, `interview-playbook`, `scoring-rubric`, the prep file and prior scorecards in
-`calls/<Company>/`, the Notion Application row. Writes: `calls/`, Notion, `drafts/`.
+`calls/<Company>/`, the Notion Application row. Writes: `calls/`, Notion (through `notion-crm`),
+`drafts/`.
 
 ## Steps
 1. Match the opportunity in Notion (`notion-search` company on the Job Search page). No row →
@@ -38,5 +39,11 @@ apply it.
 After the scorecard and the Notion update, record how far this application has got so the job
 recommender and the Scout learn from it:
 `python3 .claude/skills/job-recommender/scripts/picks.py outcome "<Company>" <screen|interview> "<interviewer, round, score>" --role "<role words>"`
-then `picks.py export` and replace the "Learned preferences" section on the Notion Scout page.
-Details are in `.claude/skills/job-recommender/SKILL.md`, section D, step 4.
+The Scout reads it from `state/` in the repo on its next run. Details are in
+`.claude/skills/job-recommender/SKILL.md`, section D, step 4.
+
+## Teach the playbook (added 2026-12-04)
+After the scorecard, read the last three scorecards across all companies. If the same gap or the
+same strength shows up in two or more, propose the exact edit to `interview-playbook` (the
+recurring coaching themes, a script, an objection) as a diff in the recap. Apply it only when I
+say yes. One scorecard alone never changes the playbook.

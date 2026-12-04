@@ -2,6 +2,10 @@
 
 Workspace "emmet reilly's Space". Hosted Notion MCP (user scope) in Claude Code; the cloud routines
 use a Notion internal integration token ("Emmet Reilly Recruiting Engine") over the REST API.
+Since 2026-12-04 every read and write can go through one script, `.claude/skills/notion-crm/scripts/notion.py`
+(skill `notion-crm`), which reads whole databases with filters and enforces the stage rules in
+`rules.py`. It needs NOTION_TOKEN in `.env` or the environment. Schema and ids:
+`.claude/skills/notion-crm/references/schema.md`.
 
 | Database | MCP collection (search / fetch / create) | REST database id (routines) |
 |---|---|---|
@@ -10,17 +14,20 @@ use a Notion internal integration token ("Emmet Reilly Recruiting Engine") over 
 | Calls (call log, scored) | collection://43c53be2-9b2b-4681-a337-5ac0f380ec63 | 99e5d9fe-e0c4-4448-a7fe-b992b750a30a |
 | Contacts (buying committee) | collection://a110f6a7-3593-40da-9388-a184a06f24f1 | f2df3145-9909-47d2-849b-e43759124f07 |
 | Job Leads (prospects) | collection://f50b2974-8455-471b-8145-e843421b37a6 | 803d05a6-f253-496f-be48-ac744dbe0cdb |
+| Requests (asks to the engine) | collection://42c5f51d-5366-81cd-90bd-000b722da802 | 42c5f51d-5366-8178-af51-dbc34aa6f3e7 |
 
 Agent instruction pages: Job Search Scout 4075f51d536681c1a1aac2e9e86af022, Outbound Connector
-4075f51d53668170b72fdb66a621202e.
+4075f51d53668170b72fdb66a621202e. Their text moved into the `scout` and `outbound` skills on
+2026-12-04; the pages stay live only until the scheduled tasks are switched (docs/routines.md).
 
 ## Stages (Applications)
 Drafting → Reached out → Applied → Screen → Interviewing → Offer → Accepted / Rejected / Withdrawn.
 Stalled (added 2026-12-02): a deal in Reached out or Applied with no response for 14 days and no
 future next step. It carries a "Stalled reason" and goes back to its real stage when a reply or a
 call comes in. "Last activity" is the date the rule counts from; set it whenever a deal is touched.
-The rule is applied at the start of each session (sessions/START-HERE.md) and in pipeline-review;
-the text to add it to the Inbox Tracker routine is in docs/inbox-tracker-additions.md.
+The rule is coded in `notion-crm/scripts/rules.py` and applied by the `crm-sync` skill: at the
+start of each session (sessions/START-HERE.md), in pipeline-review, and in the CRM Sync task.
+A booked call (an invite in Gmail or an event on the calendar) always beats a stall or a nudge.
 Emailing a recruiter is "Reached out", not "Applied". Applied only when a real application exists
 (LinkedIn Easy Apply counts, even with no confirmation email).
 
@@ -39,11 +46,14 @@ Status: Suggested → To contact → Reached out → Replied → Meeting set →
   `Job Search/Interview Calls/<Company>/...`; the same files now live in `calls/<Company>/`.
 
 ## Scheduled cloud routines (Claude Code routines, env "Default", network = Full)
-| Routine | Trigger id | Schedule (UTC) | Does |
+Being moved onto this repo's skills: one agent, one skill per task, no token in any prompt. The
+full plan, prompts and what is still waiting on Emmet are in `docs/routines.md`.
+| Routine | Trigger id | Schedule (UTC) | Skill |
 |---|---|---|---|
-| Job Search Scout | trig_01EZDaWnMzc6scaQ5iNRzGpp | 0 16 * * 1-5 | Ashby job-board API per target company → Job Leads |
-| Outbound Connector | trig_01S5rcmT9xDLCFPVN5W7tmKa | 30 16 * * 1,4 | People at target companies → Contacts (Status = Suggested). Never sends. |
-| Inbox Tracker | trig_013Tykd1tNYKPz5z5MKHg5jw | 30 15 * * 1-5 | Reads Gmail (read-only) → updates Applications / Contacts, flags "Reply to X" |
+| Job Search Scout | trig_01EZDaWnMzc6scaQ5iNRzGpp | 0 16 * * 1-5 | scout → Job Leads |
+| Outbound Connector | trig_01S5rcmT9xDLCFPVN5W7tmKa | 30 16 * * 1,4 | outbound → Contacts (Suggested). Never sends. |
+| Inbox Tracker → CRM Sync | trig_013Tykd1tNYKPz5z5MKHg5jw | 30 15 * * 1-5 | crm-sync → Applications, Contacts, Calls |
+| Notion Requests | not created yet | hourly 7am-9pm PT | requests → works the Requests database |
 
 Ashby check: `https://api.ashbyhq.com/posting-api/job-board/<slug>?includeCompensation=true`
 says whether a posting is really open; web search is often stale.
@@ -99,7 +109,7 @@ stage changes. No stage tables, deal tables or change logs on the dashboard.
   already adds Suggested contacts on Mondays and Thursdays; this would go further.
 - A Companies database (accounts) that Deals, Contacts, Leads and Calls all relate to.
 
-## How the Scout learns (built 2026-12-02)
+## How the Scout learns (built 2026-12-02; simpler once the Scout runs on the repo)
 `.claude/skills/job-recommender/scripts/picks.py` keeps every action and outcome in
 `state/verdicts.jsonl` (applied +3, shortlist +2, open +1, pass -2, screen +5, interview +7,
 offer +9, rejected -3, averaged per trait). `picks.py export` prints the result as text, and that
