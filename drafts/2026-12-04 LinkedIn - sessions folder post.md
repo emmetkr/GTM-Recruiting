@@ -3,13 +3,17 @@
 Sources: .claude/hooks/save-chat.py, .claude/settings.json, sessions/START-HERE.md (all read in full).
 Emmet's second draft 2026-12-04, tightened. No Kartel or job-engine content (IP hold).
 Humanizer pass run 2026-12-04. Every sentence checked for endings.
-Fillip Isgro shoutout dropped in this draft (Emmet's call).
+To check: spelling of Fillip Isgro; tag the profile.
 
 ---
 
 How to build faster, save tokens, and keep Claude's output quality high as your projects get bigger:
 
-Paste the prompt below into Claude Code. It creates a sessions folder that saves every chat to your repo as you work, so you can /clear and start fresh without losing your place. I felt dumb sharing this because it seems so simple, but it made a huge difference when I started building with AI.
+Paste the prompt below into Claude Code. It saves each conversation as a file in a sessions folder in your project, updated after every reply.
+
+When a chat gets long, type /clear to start a fresh one, then tell Claude "pick up where we left off." It reads the last saved chat and keeps going, so you don't have to explain everything again.
+
+I felt dumb sharing this because it seems so simple, but it made a huge difference when I started building with AI. Shoutout Fillip Isgro for teaching me this in passing.
 
 Prompt:
 
