@@ -40,7 +40,7 @@ the date, what it shows.
   talked, one-way, saved only. Employer is known only for LinkedIn connections, cards with an
   organization and work email domains, so a phone-only friend who works there will not show up by
   company: ask me. Rebuild with `contacts.py build` when a new export lands in
-  `warm-connections/data/imports/`; I browse it with `contacts.py open`. The index and panel live
+  `job-search/contacts-import/` (git-ignored; data/imports/ also works); I browse it with `contacts.py open`. The index and panel live
   in git-ignored `data/` and never leave this Mac: never paste rows into Notion, Clay or a draft
   beyond the one person being recorded.
 - LinkedIn export: `python3 .claude/skills/job-recommender/scripts/ties.py company "<Company>"

@@ -9,11 +9,11 @@
 
 Sources (each one is skipped, with a line saying so, if it is not there):
   google    ~/Downloads/Takeout/Contacts/All Contacts/All Contacts.vcf (Google Takeout)
-  vcards    every .vcf in data/imports/ (Mac Contacts: Contacts app > select all > File > Export vCard)
+  vcards    every .vcf in job-search/contacts-import/ (or data/imports/) (Mac Contacts: Contacts app > select all > File > Export vCard)
   whatsapp  WhatsApp desktop's own databases on this Mac, read-only: names, numbers, and per-chat
             message counts and last date. Never message text.
   linkedin  job-recommender/data/linkedin/ (Connections.csv, messages.csv): company, title, counts
-  email     every .mbox in data/imports/ (Google Takeout > Mail). Headers only (From, To, Cc,
+  email     every .mbox in job-search/contacts-import/ (or data/imports/) (Google Takeout > Mail). Headers only (From, To, Cc,
             Date, List-Unsubscribe); bodies are never read. My own addresses come from the
             MY_ADDRESSES environment variable (comma separated), so mail I sent counts as "me".
 
@@ -26,6 +26,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 SKILL = os.path.dirname(HERE)
 DATA = os.path.join(SKILL, "data")
 IMPORTS = os.path.join(DATA, "imports")
+DROP = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(SKILL))), "contacts-import")  # visible, git-ignored
 INDEX = os.path.join(DATA, "contacts.json")
 PANEL = os.path.join(DATA, "panel.html")
 LI = os.path.join(os.path.dirname(SKILL), "job-recommender", "data", "linkedin")
@@ -109,9 +110,9 @@ def src_google():
 
 
 def src_vcards():
-    files = sorted(glob.glob(os.path.join(IMPORTS, "*.vcf")))
+    files = sorted(glob.glob(os.path.join(IMPORTS, "*.vcf")) + glob.glob(os.path.join(DROP, "*.vcf")))
     if not files:
-        return None, "no .vcf in data/imports/ (export from the Contacts app to add your Mac contacts)"
+        return None, "no .vcf in job-search/contacts-import/ (export from the Contacts app to add your Mac contacts)"
     out = []
     for f in files:
         out += parse_vcf(f, "contacts")
@@ -182,9 +183,9 @@ def my_addresses():
 
 
 def src_email():
-    files = [f for f in sorted(glob.glob(os.path.join(IMPORTS, "*.mbox"))) if os.path.getsize(f) > 0]
+    files = [f for f in sorted(glob.glob(os.path.join(IMPORTS, "*.mbox")) + glob.glob(os.path.join(DROP, "*.mbox"))) if os.path.getsize(f) > 0]
     if not files:
-        return None, "no .mbox in data/imports/ (Google Takeout > Mail, one per account)"
+        return None, "no .mbox in job-search/contacts-import/ (Google Takeout > Mail, one per account)"
     me = my_addresses()
     if not me:
         return None, "set MY_ADDRESSES (your own addresses, comma separated) so sent mail can be told apart"

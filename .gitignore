@@ -9,3 +9,5 @@ __pycache__/
 .venv/
 # warm-connections: the merged contacts index and its panel stay on this Mac
 .claude/skills/warm-connections/data/
+# contact exports (vCard, mbox) dropped here by hand; read by warm-connections/scripts/contacts.py
+contacts-import/
