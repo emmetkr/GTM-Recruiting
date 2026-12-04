@@ -11,3 +11,4 @@ __pycache__/
 .claude/skills/warm-connections/data/
 # contact exports (vCard, mbox) dropped here by hand; read by warm-connections/scripts/contacts.py
 contacts-import/
+.superpowers/

@@ -1,0 +1,137 @@
+{
+  "integrations": {
+    "notion-api": {
+      "what": "Notion REST API through notion-crm/scripts/notion.py: whole databases, filters, stage rules",
+      "where": ".claude/skills/notion-crm/scripts/notion.py",
+      "account": "integration \"Emmet Reilly Recruiting Engine\" in emmet reilly's Space",
+      "cloud": true,
+      "secret": "NOTION_TOKEN in .env (local) and on the cloud environment \"Default\"",
+      "patterns": ["notion\\.py", "notion-crm"],
+      "note": "Rotate the token and set it in both places before the tasks switch (docs/routines.md)."
+    },
+    "notion-mcp": {
+      "what": "Hosted Notion MCP: search, fetch, create and update pages",
+      "where": "user scope in ~/.claude.json (local); claude.ai connector \"Notion\" (cloud)",
+      "account": "emmet reilly's Space; not a Business plan, so query-data-sources and agents fail",
+      "cloud": true,
+      "connector": "Notion",
+      "patterns": ["notion-(search|fetch|update-page|create-pages|create-database)"],
+      "note": "Search returns a sample, not every row. Use notion-api for any 'every row where' question."
+    },
+    "gmail": {
+      "what": "Read mail, find threads, create drafts (never send)",
+      "where": "claude.ai connector",
+      "account": "e@emmetreilly.com (check authuser before drafting; it has flipped to emmet@kartel.ai before)",
+      "cloud": true,
+      "connector": "Gmail",
+      "patterns": ["gmail", "search_threads", "get_thread"]
+    },
+    "google-calendar": {
+      "what": "Read calendar events",
+      "where": "claude.ai connector",
+      "account": "emmet@kartel.ai, NOT the job-search account",
+      "cloud": true,
+      "connector": "Google_Calendar",
+      "patterns": ["calendar"],
+      "note": "Calls booked on the personal calendar are invisible here; their invites still reach Gmail (2026-12-04, Profound)."
+    },
+    "web": {
+      "what": "WebSearch and WebFetch",
+      "where": "built-in tools",
+      "cloud": true,
+      "patterns": ["web ?search", "webfetch", "web-fetch"]
+    },
+    "ats-boards": {
+      "what": "Public Ashby, Greenhouse and Lever job-board APIs",
+      "where": ".claude/skills/job-recommender/scripts/boards.py, picks.py, radar.py",
+      "account": "none (public)",
+      "cloud": true,
+      "patterns": ["boards\\.py", "picks\\.py", "radar\\.py", "ashbyhq"]
+    },
+    "linkedin-export": {
+      "what": "Emmet's LinkedIn data export: connections and messages",
+      "where": ".claude/skills/job-recommender/data/linkedin/ (git-ignored, this Mac only)",
+      "cloud": false,
+      "patterns": ["connections\\.csv", "ties\\.py", "data/linkedin", "linkedin export"]
+    },
+    "clay": {
+      "what": "Clay people search and work-email waterfall",
+      "where": "Clay CLI (OAuth in ~/.config/clay/) and Clay MCP, user scope",
+      "account": "personal workspace \"emmetreilly\" (1456754); never the Kartel webhook",
+      "cloud": false,
+      "secret": "CLAY_API_KEY in .env (search-only key); enrichment uses the OAuth session",
+      "patterns": ["clay (searches|routines|login)", "clay-run", "mcp__clay", "clay cli", "clay's work history", "clay \\("]
+    },
+    "tactiq": {
+      "what": "Meeting search and transcripts",
+      "where": "MCP, user scope",
+      "account": "free plan: search and list only; transcripts need the Team plan",
+      "cloud": false,
+      "patterns": ["tactiq"]
+    },
+    "chrome": {
+      "what": "Claude in Chrome: Emmet's real browser and sign-ins",
+      "where": "Chrome extension, this Mac",
+      "cloud": false,
+      "patterns": ["chrome"]
+    },
+    "playwright": {
+      "what": "Headless browser automation",
+      "where": ".mcp.json (project)",
+      "cloud": false,
+      "patterns": ["playwright"]
+    },
+    "fantastic-jobs": {
+      "what": "Paid job aggregator (capped)",
+      "where": ".claude/skills/job-recommender/scripts/fj.py",
+      "cloud": false,
+      "secret": "FANTASTIC_KEY in .env",
+      "patterns": ["fj\\.py"]
+    },
+    "github-repo": {
+      "what": "Cloud tasks check out emmetkr/GTM-Recruiting to load these skills",
+      "where": "Claude GitHub app on the repo",
+      "cloud": false,
+      "patterns": [],
+      "note": "Access refused on 2026-12-04; every cloud task waits on it. Set cloud to true once granted."
+    }
+  },
+  "tasks": {
+    "CRM Sync": {
+      "trigger": "trig_013Tykd1tNYKPz5z5MKHg5jw",
+      "skill": "crm-sync",
+      "connectors": ["Gmail", "Google_Calendar"],
+      "status": "waiting: GitHub access and NOTION_TOKEN (still runs the old Inbox Tracker prompt)"
+    },
+    "Job Search Scout": {
+      "trigger": "trig_01EZDaWnMzc6scaQ5iNRzGpp",
+      "skill": "scout",
+      "connectors": [],
+      "status": "waiting: GitHub access and NOTION_TOKEN (still runs the old prompt)"
+    },
+    "Outbound Connector": {
+      "trigger": "trig_01S5rcmT9xDLCFPVN5W7tmKa",
+      "skill": "outbound",
+      "connectors": ["Gmail"],
+      "status": "waiting: GitHub access and NOTION_TOKEN (still runs the old prompt)"
+    },
+    "Notion Requests": {
+      "trigger": "",
+      "skill": "requests",
+      "connectors": ["Gmail", "Google_Calendar"],
+      "status": "not created: waiting on GitHub access"
+    },
+    "Weekly Recap": {
+      "trigger": "",
+      "skill": "weekly-recap",
+      "connectors": ["Gmail", "Google_Calendar"],
+      "status": "not created: waiting on GitHub access"
+    },
+    "Weekly Prep": {
+      "trigger": "",
+      "skill": "weekly-prep",
+      "connectors": ["Gmail", "Google_Calendar"],
+      "status": "not created: waiting on GitHub access"
+    }
+  }
+}
