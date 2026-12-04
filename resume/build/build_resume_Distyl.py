@@ -1,4 +1,5 @@
 # Distyl AI Strategist resume, built from the SE master (resume of record). 2026-12-04.
+# Summary: the SE resume of record's, word for word (Emmet, 2026-12-04).
 # v2 2026-12-04: consultative sales, use-case definition and Newell customer success up front;
 # Newell readout figures; feedback-to-workflow bullet; "$1M+ in pipeline" cut (kartel-record: Not supported).
 import docx, sys
@@ -15,7 +16,7 @@ def set_text(p, text, keep_bullet=True):
         runs[start].text = text; rest = runs[start+1:]
     for r in rest: r._r.getparent().remove(r._r)
 assert P[6].text.startswith('•\tBrought'), P[6].text
-set_text(P[2], "Customer-facing AI operator who leads enterprise engagements from first meeting to adoption. At Kartel AI I ran Newell Brands’ six-month pilot, managed key accounts through procurement, and built agentic GTM systems with our CTO. Formerly TPM at Disney Streaming.")
+set_text(P[2], "Full-stack GTM engineer and account executive at Kartel AI. I’ve run 450+ sales meetings with companies from startups to Fortune 1000 enterprises, taken enterprise deals from first pitch to contract, and built agentic GTM systems that help teams run sales, enablement, and product marketing end-to-end. Formerly TPM at Disney Streaming.")
 bullets = [
  "Ran Newell Brands’ six-month pilot as customer success manager: trained its Outdoor division, held weekly executive syncs, and wrote the readout its brand managers took to leadership (1,180 finished assets, 4.3x monthly output, kickoff-to-final cut from 24.8 business days to 13.2). Opened Marmot and Newell Canada upsells.",
  "Turned Newell’s product-accuracy feedback into a custom workflow built with forward-deployed engineering and production teams, cutting fix time by 95%.",
