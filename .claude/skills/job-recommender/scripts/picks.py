@@ -102,7 +102,7 @@ def gather(show_all=False, only_new=False):
             fn = classify(r["title"])
             if fn not in ("sales-side", "outward", "gtm-eng"): continue
             pl = place(r["loc"], r["arr"])
-            if pl == "other": dropped["outside my places"] += 1; continue
+            if pl in ("other", "NY"): dropped["outside my places"] += 1; continue  # no NY at all (2026-12-03)
             if excluded(c["company"], r["title"]) or excluded(c["slug"], r["title"]): dropped["already tried"] += 1; continue
             notes, skip = radar.checks(r)
             if skip and not show_all: dropped["asks 7 or more years"] += 1; continue

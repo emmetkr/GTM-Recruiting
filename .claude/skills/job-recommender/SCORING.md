@@ -55,7 +55,7 @@ more than exact years", "less interested in checking boxes"): then quote the sof
 2. The stage fits the brief (see BRIEF.md "Company").
 3. First or founding hire in the function, or a team being built now.
 4. A route in exists (step 5 of the run). A strong fit with no route is still shown, and says so.
-5. Place: LA, then remote, then SF, then NY hybrid.
+5. Place: LA, then remote, then SF. No New York (2026-12-03).
 
 ## 7. What lowers or removes a role
 - Posted more than 120 days ago: say so, it may be a ghost. Still on the board is not proof it

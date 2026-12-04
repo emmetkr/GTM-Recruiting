@@ -218,7 +218,7 @@ def cmd_scan(a):
         rows.sort(key=lambda x: (x[0], {"LA": 0, "Remote": 1, "SF": 2, "NY": 3, "other": 4}[x[1]]))
         if not rows: print("   nothing in these functions: %s" % ", ".join(sorted(want)))
         for flag, pl, r, notes, skip, why, fn in rows:
-            status = "ALREADY TRIED: %s" % why if why else "outside your places" if pl == "other" else ("wall: " + skip) if skip else "read this"
+            status = "ALREADY TRIED: %s" % why if why else "outside your places" if pl in ("other", "NY") else ("wall: " + skip) if skip else "read this"
             print("   %-22s | %s | %s | %s %s | posted %s | %s | %s" % (status[:22], fn, r["title"][:54], pl, r["loc"][:20],
                   (r["pub"] or "")[:10], "; ".join(notes) or "no years stated", r["url"]))
         return

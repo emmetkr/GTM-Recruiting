@@ -50,7 +50,8 @@ B5, B6). Selling to developers is new to me (`my-context` "Gaps I own").
   main track, so a posting asking for it is judged on B4, B26 and Newell, not hidden.)
 
 ## Place
-LA or SF; remote fine; NY only if hybrid; nowhere else in person. Outside the US: no.
+LA or SF; remote fine; nowhere else in person. No New York, hybrid or not (said 2026-12-03:
+"I can't be in NY"). Outside the US: no.
 (`my-context` "Application form answers".)
 
 ## Level and pay (answered 2026-11-14)

@@ -176,7 +176,7 @@ def cmd_poll(a):
             if age_h is not None and age_h > (72 if baseline else 24 * 7): continue
             total_new += 1
             fn = classify(r["title"]); pl = place(r["loc"], r["arr"])
-            if fn not in ("sales-side", "outward", "gtm-eng") or pl == "other" or excluded(u["company"], r["title"]): continue
+            if fn not in ("sales-side", "outward", "gtm-eng") or pl in ("other", "NY") or excluded(u["company"], r["title"]): continue
             notes, skip = checks(r)
             fresh.append(dict(detected=stamp, company=u["company"], title=r["title"], url=r["url"], fn=fn, place=pl, loc=r["loc"],
                               arr=r["arr"], pay=r["pay"], published=r["pub"], age_hours=round(age_h, 1) if age_h is not None else None,
