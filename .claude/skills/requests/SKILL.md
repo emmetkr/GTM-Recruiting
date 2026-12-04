@@ -25,7 +25,8 @@ fields: `notion-crm/references/schema.md`.
 | Sync now | `crm-sync`, full mode | its summary |
 | Prep | `prep` for Company and the round in Details | the battle plan |
 | Pipeline review | `pipeline-review` | the review, nudges drafted inline |
-| Weekly update | `weekly-update` | the digest |
+| Weekly update | `weekly-recap` | the recap |
+| Weekly prep | `weekly-prep` | the plan for the week; prep files and drafts go in the page |
 | Fit check | `job-recommender` section A on the link in Details | verdict, quotes, gap |
 | Scan a board | `job-recommender` section B for Company | the roles worth reading |
 | Draft a message | the voice and facts in `my-context`, through `humanizer` | the draft, marked "DRAFT, not sent" |

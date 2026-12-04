@@ -11,7 +11,7 @@ sales call, and no message goes out without me. `docs/Personal GTM System.md` is
 - `companies/<Company>/`: the tailored resume and cover letter per company, as sent.
 - `resume/master/`: the master resume. `resume/archive/`: old versions.
 - `drafts/`: every email or message written for me, waiting for my OK. Nothing is sent from here.
-- `digests/`: weekly updates and pipeline reviews, dated.
+- `digests/`: weekly recaps (Friday), weekly preps (Sunday) and pipeline reviews, dated.
 - `recommendations/`: dated files of moves from the job recommender (roles worth going after,
   each with the fit, the gap, the route in and the drafted ask).
 - `sessions/START-HERE.md`: the rule a hook prints into every prompt: read the `humanizer` skill
@@ -55,7 +55,10 @@ pre-Notion list kept for history only.
   know there from my LinkedIn export, and drafts the ask. A yes hands off to `apply`. Its `data/`
   folder is git-ignored and stays local.
 - `pipeline-review`: every open Application: healthy, nudge, stalled, dead, with the nudge drafted.
-- `weekly-update`: the Friday digest across every live Application.
+- `weekly-recap`: Friday morning. What got done this week, graded against Sunday's plan, plus
+  every live Application. Replaced `weekly-update`.
+- `weekly-prep`: Sunday evening. The week ahead day by day: calls and their prep, follow-ups,
+  asks, drafts to send, the top three outcomes. Runs `prep` for early-week calls.
 - `crm-sync`: Gmail (and calendar) against Notion: replies, invites, stalls, leads marked Applied.
   Runs at the start of every session and in the weekday CRM Sync task. A booked call is never a nudge.
 - `scout`, `outbound`: what the weekday Scout and the Mon/Thu Outbound tasks do (Job Leads, Contacts).

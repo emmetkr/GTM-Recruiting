@@ -54,6 +54,8 @@ full plan, prompts and what is still waiting on Emmet are in `docs/routines.md`.
 | Outbound Connector | trig_01S5rcmT9xDLCFPVN5W7tmKa | 30 16 * * 1,4 | outbound → Contacts (Suggested). Never sends. |
 | Inbox Tracker → CRM Sync | trig_013Tykd1tNYKPz5z5MKHg5jw | 30 15 * * 1-5 | crm-sync → Applications, Contacts, Calls |
 | Notion Requests | not created yet | hourly 7am-9pm PT | requests → works the Requests database |
+| Weekly Recap | not created yet | 30 16 * * 5 (Fri 8:30am PT) | weekly-recap → digests/ |
+| Weekly Prep | not created yet | 0 2 * * 1 (Sun 6pm PT) | weekly-prep → digests/, calls/, drafts/ |
 
 Ashby check: `https://api.ashbyhq.com/posting-api/job-board/<slug>?includeCompensation=true`
 says whether a posting is really open; web search is often stale.

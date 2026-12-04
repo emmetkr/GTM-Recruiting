@@ -20,7 +20,7 @@ Until then the three old tasks keep running as before, from their old prompts an
 agent pages. After the switch, replace those two pages with a one-line pointer to
 `.claude/skills/scout/SKILL.md` and `.claude/skills/outbound/SKILL.md`.
 
-## The four tasks (environment env_01KQ2RHz1tqrXVwndnFKiKT9, model claude-sonnet-5-5)
+## The six tasks (environment env_01KQ2RHz1tqrXVwndnFKiKT9, model claude-sonnet-5-5)
 Every task: `sources = [{"git_repository": {"url": "https://github.com/emmetkr/GTM-Recruiting"}}]`.
 
 | Task | Trigger id | Schedule (UTC) | Local time (PST) | Connectors | Skill |
@@ -29,6 +29,8 @@ Every task: `sources = [{"git_repository": {"url": "https://github.com/emmetkr/G
 | Job Search Scout | trig_01EZDaWnMzc6scaQ5iNRzGpp | `0 16 * * 1-5` | weekdays 8:00am | none needed | scout |
 | Outbound Connector | trig_01S5rcmT9xDLCFPVN5W7tmKa | `30 16 * * 1,4` | Mon, Thu 8:30am | Gmail | outbound |
 | Notion Requests (new) | create | `0 0-5,15-23 * * *` | hourly 7am-9pm | Gmail, Google_Calendar | requests |
+| Weekly Recap (new) | create | `30 16 * * 5` | Fri 8:30am | Gmail, Google_Calendar | weekly-recap |
+| Weekly Prep (new) | create | `0 2 * * 1` | Sun 6:00pm | Gmail, Google_Calendar | weekly-prep |
 
 Allowed tools: Bash, Read, Write, Edit, Glob, Grep, Skill, plus WebSearch and WebFetch for Scout,
 Outbound and Requests, plus the Gmail read tools (search_threads, get_thread, get_message) and
@@ -55,6 +57,21 @@ Notion Requests:
 > Run the requests skill (.claude/skills/requests/SKILL.md). Read the notion-crm skill first; if
 > NOTION_TOKEN is missing, stop and report that in one line. If no request has Status New, stop
 > and say "queue empty". Never send anything. End with one line per request handled.
+
+Weekly Recap:
+> Run the weekly-recap skill (.claude/skills/weekly-recap/SKILL.md). Read the notion-crm skill
+> first; if NOTION_TOKEN is missing, stop and report that in one line. Read email only: never
+> send, reply or draft. Commit and push the recap file. End with the recap's first section.
+
+Weekly Prep:
+> Run the weekly-prep skill (.claude/skills/weekly-prep/SKILL.md). Read the notion-crm skill
+> first; if NOTION_TOKEN is missing, stop and report that in one line. Read email only: never
+> send, reply or create Gmail drafts; drafts go to drafts/. Commit and push digests/, calls/ and
+> drafts/. End with the plan's first section.
+
+The two weekly tasks are added 2026-12-04 and wait on the same GitHub access as the rest: they
+need the repo to read the skills and to save their files. Times are PST; Sunday 6pm PST is Monday
+02:00 UTC, so the cron day is Monday.
 
 ## Why the old Inbox Tracker missed the Profound invite (2026-12-04 run)
 It ran one search, `newer_than:4d -category:promotions -category:social`, read the first 50 of

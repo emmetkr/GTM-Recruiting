@@ -45,6 +45,6 @@ Completed), Interviewer, Takeaway, Next step, Lesson, Writeup (text), Score (num
 (select), Transcript (url), Application (relation). Upcoming rows never get Score, Grade or Lesson.
 
 ## Requests
-Request (title), Type (select: Prep, Sync now, Pipeline review, Weekly update, Fit check, Scan a
+Request (title), Type (select: Prep, Sync now, Pipeline review, Weekly update, Weekly prep, Fit check, Scan a
 board, Draft a message, Other), Company, Details, Result (text), Status (status: New, Working,
 Needs you, Done), Done at (date), Created.
