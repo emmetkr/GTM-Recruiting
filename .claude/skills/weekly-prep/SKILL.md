@@ -45,8 +45,8 @@ Monday to Friday of the coming week. Anything overdue from before Monday counts 
      `job-recommender` ask rules. Referral = Asked with no answer for 5+ business days: one nudge.
    - Contacts: Next touch in the window or overdue; Suggested contacts from Outbound that I have
      not acted on (list the best three by Warmth, not all of them).
-   - Leads: Shortlisted with no person found (find the person before anything else: job, person, referral, then apply); New leads
-     at Fit 4-5 not yet triaged.
+   - Leads: Shortlisted with no person found (find the person before anything else: job,
+     person, referral, then apply); New leads at Fit 4-5 not yet triaged.
    - Drafts waiting for my OK: files in `drafts/` whose message is not in Gmail Sent. Each one is
      send, edit or kill.
    - Last week's `recommendations/` moves not acted on.
