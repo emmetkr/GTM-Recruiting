@@ -1,17 +1,15 @@
 # LinkedIn post: a sessions folder for Claude Code
 
 Sources: .claude/hooks/save-chat.py, .claude/settings.json, sessions/START-HERE.md (all read in full).
-Emmet's draft 2026-12-04, tightened. No Kartel or job-engine content (IP hold).
+Emmet's second draft 2026-12-04, tightened. No Kartel or job-engine content (IP hold).
 Humanizer pass run 2026-12-04. Every sentence checked for endings.
-To check: spelling of Fillip Isgro; tag the profile.
+Fillip Isgro shoutout dropped in this draft (Emmet's call).
 
 ---
 
-This is the dumbest / most helpful tip I've gotten building with AI (shoutout Fillip Isgro).
+How to build faster, save tokens, and keep Claude's output quality high as your projects get bigger:
 
-Paste the prompt below into Claude Code and it saves every chat to a markdown file in your repo as you work. When a task is done I /clear and start the next one, or open a new window, and Claude picks up from the saved chat instead of me explaining everything again.
-
-I work faster, keep the context window small, and stop losing details to compaction on long chats.
+Paste the prompt below into Claude Code. It creates a sessions folder that saves every chat to your repo as you work, so you can /clear and start fresh without losing your place. I felt dumb sharing this because it seems so simple, but it made a huge difference when I started building with AI.
 
 Prompt:
 
