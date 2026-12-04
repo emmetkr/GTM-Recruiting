@@ -10,8 +10,14 @@ Strategist, the rest engineering and research).
 ## Top pick at each
 | Company | Role | Verdict | Place | Pay | Route |
 |---|---|---|---|---|---|
-| Hone | GTM Engineer | yes | SF, in person | not listed | warm, founder |
-| Factory | Solutions Engineer, Mid-Market (SF) | close | SF, in office 5 days | not listed | warm, founder |
+| Hone | GTM Engineer | close (was yes) | SF, in person | not listed | warm, founder |
+| Factory | Product Marketing (was Solutions Engineer) | close | SF, in office 5 days | not listed | warm, founder |
+
+Changed 2026-12-04: Emmet said "I dont have a strong software engineering foundation". Factory's
+Solutions Engineer asks for "a strong software engineering foundation", so it is now a no. Hone's
+GTM Engineer asks for "Strong technical fundamentals: Python or TypeScript, SQL, APIs, webhooks and
+data pipelines", so it is now close with that gap; Brand Marketer (yes) is the stronger Hone role.
+Distyl's AI Strategist says "Daily coding is not expected" and stays a yes.
 | Distyl | AI Strategist | yes | SF, hybrid 3 days, 50% travel | $180K–$275K | none found |
 
 ## Hone: GTM Engineer (yes)

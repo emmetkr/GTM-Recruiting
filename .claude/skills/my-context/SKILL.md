@@ -8,7 +8,7 @@ description: >
   when I say "update my context" / "my comp floor is now..." / "add this bullet".
 ---
 
-# My context (v15, 2026-12-03)
+# My context (v16, 2026-12-04)
 
 Only what I have said or what is on my resume. `TODO` where I haven't said; ask when a workflow
 needs it. Change facts here only; bump the version; add a changelog line.
@@ -71,7 +71,9 @@ needs it. Change facts here only; bump the version; add a changelog line.
 - Differentiator: the flywheel. Website → demo videos → inbound → agents qualify, prep and
   follow up → I pitch. The site runs an ElevenLabs agent recruiters bring up unprompted.
 - Gaps I own: no enablement title (I ran the function); enterprise revenue is recent and small
-  (first contracts in 2026); selling-to-developers motion is new to me.
+  (first contracts in 2026); selling-to-developers motion is new to me; no strong software
+  engineering foundation (said 2026-12-04: "I dont have a strong software engineering foundation").
+  I code with Claude Code, but roles that ask for an engineering background are a real gap.
 - Why agents (said 2026-12-02, for Sierra): "I'm passionate about building agents for industries.
   I saw work trending in this direction by doing consultative sales and training teams to use AI
   and training a platform to have context about their brand and role."
@@ -129,3 +131,4 @@ my-context for a career fact, a number or a claim. This file keeps who I am as a
 - v14 2026-12-02: Sierra, OpenAI and Profound in play; relocation and office answers; junk food;
   "anything else" approach; why agents; product marketing story; how I want resumes worked on.
 - v15 2026-12-03: target roles: Sales Director and Sales Engineer become the main track.
+- v16 2026-12-04: gap added: no strong software engineering foundation, from Emmet in chat.
