@@ -28,5 +28,11 @@
   "said": "2026-12-03",
   "words": "yes but like sales director or sales engineer",
   "from_role": "Sierra strategy"
+ },
+ "company: Decagon": {
+  "effect": "hide",
+  "said": "2026-12-04",
+  "words": "I heard decagon is not good; remove decagon",
+  "from_role": "Decagon, Strategic Account Director - East and Product Marketing Manager"
  }
 }

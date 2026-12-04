@@ -23,5 +23,10 @@
   "org": "subject",
   "title": "Product Marketing|PMM",
   "why": "already applied (materials in companies/Subject)"
+ },
+ {
+  "org": "decagon",
+  "title": ".*",
+  "why": "Emmet passed on the company, 2026-12-04: \"I heard decagon is not good\""
  }
 ]
