@@ -6,8 +6,8 @@ an old version or draft, kept for history only.
 ## Current (start here)
 | Role type | File | Notes |
 |---|---|---|
-| Sales: AE and SE in one | `master/Emmet_Reilly_Resume_Sales.docx` (+ `.pdf`) | Copy of the Sierra sales resume, 2026-12-03. The default for sales roles. |
-| Sales engineer | `master/Emmet_Reilly_Resume_SE.docx` (+ `.pdf`) | Copy of the Sierra SE resume, 2026-12-03. Build work first. |
+| **Sales, all kinds (SE, AE, sales director): the source of record** | `master/Emmet_Reilly_Resume_SE.docx` (+ `.pdf`) | "Full-stack GTM engineer and account executive." Approved by Emmet 2026-12-03 as the resume of record. Same file as `companies/Sierra/Emmet_Reilly_Resume.pdf`. Default for every sales-side role. |
+| Sales, older variant | `master/Emmet_Reilly_Resume_Sales.docx` (+ `.pdf`) | Earlier Sierra sales version, 2026-12-03. Use only if Emmet asks. |
 | Sales director / AE | `master/Emmet_Reilly_Resume_SalesDirector.docx` (+ `.pdf`) | Copy of the Sierra Sales Director resume, 2026-12-03. Selling work first. |
 | Product marketing / GTM | `master/Emmet_Reilly_Resume_PMM.docx` | The Sierra PMM resume as approved line by line, 2026-12-02. Form answers in `master/PMM-application-answers.md`. |
 

@@ -23,8 +23,8 @@ description: >
   or a "Head of" / 8+ years ask.
 
 ## The resume and cover letter
-- Start from the master for the role type in `resume/README.md` (sales:
-  `resume/master/Emmet_Reilly_Resume_Sales.docx`; product marketing / GTM:
+- Start from the master for the role type in `resume/README.md` (sales of any kind, the resume of record:
+  `resume/master/Emmet_Reilly_Resume_SE.docx`; product marketing / GTM:
   `resume/master/Emmet_Reilly_Resume_PMM.docx`), add the new file to that README's "As sent"
   table once it is submitted, and use the cover letter layout in
   `companies/ElevenLabs/Emmet_Reilly_Cover_Letter_ElevenLabs_EnterprisePM.docx`. Edit with
