@@ -1,21 +1,24 @@
 # LinkedIn post: a sessions folder for Claude Code
 
 Sources: .claude/hooks/save-chat.py, .claude/settings.json, sessions/START-HERE.md (all read in full).
-Emmet's second draft 2026-12-04, tightened. No Kartel or job-engine content (IP hold).
+Emmet's own draft 2026-12-04, edited lightly. No Kartel or job-engine content (IP hold).
 Humanizer pass run 2026-12-04. Every sentence checked for endings.
 To check: spelling of Fillip Isgro; tag the profile.
 
 ---
 
-How to build faster, save tokens, and keep Claude's output quality high as your projects get bigger:
+Building a sessions folder 10x'd my building speed when I was starting out. It feels stupid to even post this, but I'd rather share it in case it helps someone who doesn't do this yet.
 
-Paste the prompt below into Claude Code. It saves each conversation as a file in a sessions folder in your project, updated after every reply, and Claude reads the latest one at the start of every new chat.
+When I started, I used the same chat for every task, and I kept getting frustrated that:
+1. my output got worse as the conversation got longer
+2. I was spending tokens like crazy
+3. when a conversation compacted, I'd start a new chat, re-explain everything, and still lose my place or the nuances of what I was building
 
-You can /clear or open a new chat any time, and Claude is always up to date on your work.
+Then I pasted in this prompt. It saves every chat to a file in your project, and Claude reads the latest one at the start of every new chat. You don't have to worry about compacting or catching up a new window, and you can clear a chat as soon as a task is done without losing your progress.
 
-I felt dumb sharing this because it seems so simple, but it made a huge difference when I started building with AI. Shoutout Fillip Isgro for teaching me this in passing.
+Now my chats are faster, I use fewer tokens, and I get more done because the context stays light.
 
-Prompt:
+Paste this into Claude Code:
 
 Set up a sessions/ folder in this repo that saves every Claude Code chat and gives every session the same standing rules.
 
