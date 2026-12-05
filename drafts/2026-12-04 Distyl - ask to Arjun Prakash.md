@@ -61,3 +61,23 @@ Best,
 Emmet
 
 Attach: companies/Distyl/Emmet_Reilly_Resume.pdf (the resume sent with the application).
+
+## Version 4 (2026-12-04): lead with the Newell pilot
+
+Why: the posting's job is "project lead for customer engagements" and "User Adoption", so the pilot
+is the proof; the pipeline line moves second. Facts: [B3] (six-month pilot, trained the Outdoor
+division, weekly exec syncs, kickoff to final 24.8 to 13.2 business days = 47% faster), [B1]/[B16],
+"$1M+ in pipeline", two-person team. Humanizer: run, embedded mode.
+
+Subject: AI Strategist role - ran Newell Brands' six-month AI pilot
+
+Hi Arjun,
+
+An investor friend pointed me to Distyl, and the AI Strategist role is work I've already been doing. At Kartel I ran Newell Brands' six-month AI pilot: I trained their Outdoor division, held weekly exec syncs, and the pilot cut their time from kickoff to final asset by 47%.
+
+I also built Kartel's GTM system from 0 to 1 (https://kartel.ai) and drove over $1M in pipeline on a two-person, founder-led sales team, selling into brands like Prestige Consumer Healthcare.
+
+I applied today and I'm keeping my search discreet for now. Would you have 15 minutes next week to talk about the role? If your week is full, an intro to whoever is hiring would be just as helpful. I've attached my resume, and my site is emmetreilly.com.
+
+Best,
+Emmet
