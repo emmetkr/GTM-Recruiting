@@ -1,4 +1,4 @@
-# Ask to Arjun Prakash about Distyl AI Strategist (draft, not sent)
+# Ask to Arjun Prakash about Distyl AI Strategist (SENT 2026-12-04, LinkedIn InMail)
 
 Channel: LinkedIn connection note (under 300 characters). Arjun is not a 1st-degree connection and
 not in Gmail, so a connection request is the only route on file.
@@ -92,3 +92,21 @@ Hi Arjun, an investor friend told me about Distyl and I just applied for the AI 
 
 Best,
 Emmet
+
+## As sent (2026-12-04, LinkedIn InMail, 4:36 PM, then edited; resume attached)
+
+Subject: AI Strategist role you're hiring for: Cornell grad, built GTM at Kartel ai
+
+Hi Arjun,
+
+This past year I built the GTM system from 0 to 1 at https://kartel.ai/, a seed-stage agentic marketing company.
+
+I've been selling AI strategy into enterprise brands across 10 industries, including health, CPG and automotive, with accounts like Newell Brands and Prestige Consumer Healthcare. I drove over $1M in pipeline on a two-person, founder-led sales team.
+
+Would you have 15 minutes next week to talk about my background and the role? If you're busy, could you point me to whoever is hiring?
+
+I've attached my resume, and my site is emmetreilly.com.
+
+Best,
+Emmet
+

@@ -18,3 +18,6 @@ Cover letter: the form has no field for one, so none was made.
 | This role requires commuting to our New York or San Francisco office three days per week. Which location would you work from? | San Francisco | my-context: yes to any US office 3 days a week; open to relocating to San Francisco |
 | Are you authorized to work in the U.S.? | Yes | my-context |
 | Will you now, or in the future, require sponsorship ...? | No | my-context |
+
+## Outreach
+- 2026-12-04: LinkedIn InMail to Arjun Prakash (Co-Founder, CEO), resume attached. Text as sent: drafts/2026-12-04 Distyl - ask to Arjun Prakash.md ("As sent"). If no reply by 2026-12-09, send the Jigar Shah note.
