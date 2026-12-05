@@ -21,3 +21,26 @@ Notes
 - Second Cornell route: Jigar Shah, Head of Business Operations (DC). Note in
   drafts/2026-12-04 Distyl - ask to Jigar Shah.md; send it only if Arjun has not answered by 2026-12-09.
 - Posting: https://jobs.ashbyhq.com/Distyl/18ce7c79-a1d5-4c87-8ae0-dc71d5623ddd
+
+## Workshopped version (2026-12-04, from Emmet's draft)
+
+Humanizer: run, embedded mode. Facts: [B1]/[B16] GTM from zero, career-record "two-person team",
+"$1M+ in pipeline" (resume wording, 2026-12-03), Newell/Holley/Prestige ([B3], [B26], key accounts).
+"An investor friend told me about Distyl" is Emmet's statement 2026-12-04; the friend's name is not on file.
+
+Long version (InMail or a message once connected; 505 characters):
+
+Hi Arjun,
+
+An investor friend told me about Distyl, and I just applied for the AI Strategist role. I'm a Cornell grad too.
+
+This past year I built the GTM system from 0 to 1 at Kartel, a seed-stage agentic marketing company. I've been selling AI strategy into consumer brands like Newell Brands, Holley and Prestige, across CPG, automotive and consumer healthcare, with over $1M in pipeline on a two-person, founder-led sales team.
+
+Would you have 15 minutes next week to talk about the role?
+
+Best,
+Emmet
+
+Connection-note version (under 300 characters):
+
+Hi Arjun, an investor friend told me about Distyl, and I just applied for the AI Strategist role. At Kartel I built GTM from 0 to 1 and ran AI strategy deals with Newell Brands, Holley and Prestige, with over $1M in pipeline. Cornell grad too. Would you have 15 minutes next week?
