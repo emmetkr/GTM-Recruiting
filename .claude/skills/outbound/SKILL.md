@@ -42,7 +42,8 @@ Relationship ("how you met is not on file; add it" unless a source says), Applic
 Next touch.
 - **Why reach out:** one sentence on why this person, for this role.
 - **Warm path:** the shared context or mutual, or "cold".
-- **Suggested opener:** 2-3 sentences in Emmet's voice (`my-context`, "How I write"): plain,
+- **Suggested opener:** start from `my-context` "Outbound ask" (Emmet's approved copy, 2026-12-04)
+  and change only the name, role and proof clause. Otherwise 2-3 sentences in Emmet's voice (`my-context`, "How I write"): plain,
   direct, specific. Lead with something concrete (the website flywheel, the agents he built, a real
   result). No flattery, no "I hope this finds you well", no clever taglines. No overclaims: Disney
   = TPM embedded in Media Orchestration; Kartel sales were founder-led, so "only non-founder

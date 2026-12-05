@@ -11,7 +11,7 @@ metadata:
   runs-in: local cloud
 ---
 
-# My context (v16, 2026-12-04)
+# My context (v17, 2026-12-04)
 
 Only what I have said or what is on my resume. `TODO` where I haven't said; ask when a workflow
 needs it. Change facts here only; bump the version; add a changelog line.
@@ -41,6 +41,35 @@ needs it. Change facts here only; bump the version; add a changelog line.
 - Dates to people read "Thursday, October 30th", never YYYY-MM-DD (that is for notes only).
 - Dashes are spaced hyphens " - ", not em dashes.
 - 2026 emails are shorter and more direct than 2025. Follow 2026.
+
+## Outbound ask (my approved copy, 2026-12-04)
+The message I send to a hiring manager, founder or exec at a company where I've applied. First sent
+to Arjun Prakash (Distyl CEO) as LinkedIn InMail on 2026-12-04, with my resume attached. Start every
+cold ask from this text. Change only the name, the subject's role and Cornell clause (drop it when
+the person has no Cornell tie), and a proof clause if the role calls for a different account. Keep
+it this short: I get better replies when it reads low-effort.
+
+Subject: [Role] role you're hiring for: Cornell grad, built GTM at Kartel ai
+
+```
+Hi [Name],
+
+This past year I built the GTM system from 0 to 1 at https://kartel.ai/, a seed-stage agentic marketing company.
+
+I've been selling AI strategy into enterprise brands across 10 industries, including health, CPG and automotive, with accounts like Newell Brands and Prestige Consumer Healthcare. I drove over $1M in pipeline on a two-person, founder-led sales team.
+
+Would you have 15 minutes next week to talk about my background and the role? If you're busy, could you point me to whoever is hiring?
+
+I've attached my resume, and my site is emmetreilly.com.
+
+Best,
+Emmet
+```
+- Attach the resume sent with that application (companies/<Company>/).
+- Over 300 characters: InMail or a message after they connect. For a connection note, cut to the
+  first sentence of each paragraph plus the ask.
+- Facts behind it: docs/career-record.md ([B1]/[B16] GTM from zero, two-person team, "$1M+ in
+  pipeline", Newell [B3], Prestige key account, 10 industries [B14] from an unchecked file scan).
 
 ## Application form answers (the `apply` workflow fills forms from this; nothing else)
 - Legal name: Emmet Reilly. Email: e@emmetreilly.com. Phone: 213-222-3707.
@@ -135,3 +164,4 @@ my-context for a career fact, a number or a claim. This file keeps who I am as a
   "anything else" approach; why agents; product marketing story; how I want resumes worked on.
 - v15 2026-12-03: target roles: Sales Director and Sales Engineer become the main track.
 - v16 2026-12-04: gap added: no strong software engineering foundation, from Emmet in chat.
+- v17 2026-12-04: "Outbound ask": the approved cold-ask copy (first sent to Arjun Prakash, Distyl).

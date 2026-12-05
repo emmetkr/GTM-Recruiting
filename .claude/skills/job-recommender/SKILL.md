@@ -70,7 +70,8 @@ here for step 4, the ask. The steps below are the quick version.
 3. Respect every NOTE on a person. A mutual connection is a question ("how well do you know X?"),
    not a tie.
 4. Draft the ask in `drafts/<YYYY-MM-DD> <Company> - ask to <Person>.md`, in my voice from
-   `my-context` "How I write". Five parts: how we know each other, why now, one line of proof, a
+   `my-context` "How I write". For someone I don't know, start from `my-context` "Outbound ask" (my
+   approved copy) and change only what it says to change. Five parts: how we know each other, why now, one line of proof, a
    link, one small request. It names the team that fits me (BRIEF.md), not a generic one.
 5. Open threads count too: before drafting, check `drafts/` and Notion Contacts for anyone at
    this company I already wrote to or was offered an introduction to, and say so.
