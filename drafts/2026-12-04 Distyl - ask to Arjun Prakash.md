@@ -81,3 +81,14 @@ I applied today and I'm keeping my search discreet for now. Would you have 15 mi
 
 Best,
 Emmet
+
+## Version 5 (2026-12-04): short and casual
+
+Emmet: "the less I care about the better my response always is." Humanizer: run, embedded mode.
+
+Subject: Distyl AI Strategist
+
+Hi Arjun, an investor friend told me about Distyl and I just applied for the AI Strategist role. I ran Newell Brands' AI pilot at Kartel and built our GTM from scratch, so it looks like a good fit. Open to a quick chat next week? Resume attached.
+
+Best,
+Emmet
