@@ -15,6 +15,7 @@ an old version or draft, kept for history only.
 | Company | Role | File | Sent |
 |---|---|---|---|
 | Sierra | Enterprise Sales Director, Retail / Sales Engineer, CBS | `companies/Sierra/Emmet_Reilly_Resume.pdf` (the SE resume; the only resume in that folder) | Not yet: goes with the Jack note |
+| Distyl | AI Strategist | `companies/Distyl/Emmet_Reilly_Resume.pdf` (Sierra SE resume, bullets reordered, skills led by Consultative Sales, Use Case Definition, Customer Success; build/build_resume_Distyl.py) | 2026-12-04 |
 | Sierra | Product Marketing Manager | `archive/Emmet_Reilly_Resume_Sierra_PMM_sent-2026-12-02.pdf` | 2026-12-02 |
 | ElevenLabs | PMM, Agents | `companies/ElevenLabs/Emmet_Reilly_Resume_ElevenLabs_PMMAgents.pdf` (with answers) and `_ResumeOnly.pdf` | 2026-12-02 |
 | ElevenLabs | GTM Enablement | `companies/ElevenLabs/Emmet_Reilly_Resume_ElevenLabs_GTMEnablement.docx` | 2026-10 |
