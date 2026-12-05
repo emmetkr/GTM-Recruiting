@@ -21,3 +21,4 @@ Cover letter: the form has no field for one, so none was made.
 
 ## Outreach
 - 2026-12-04: LinkedIn InMail to Arjun Prakash (Co-Founder, CEO), resume attached. Text as sent: drafts/2026-12-04 Distyl - ask to Arjun Prakash.md ("As sent"). If no reply by 2026-12-09, send the Jigar Shah note.
+- 2026-12-04: LinkedIn message to Stuart Vanden Heuvel (Building AI-Native Enterprises @ Distyl, ex-Palantir, Denver). Subject "Is the AI Strategist position on your team?". Opens with the ask: "I just applied to the AI Strategist role on your site. Would you be open to a 15-minute chat about the position, to see if there's alignment with my background?", then the outbound template body. Shared LinkedIn connection: Phil Cas... (full name and tie to find out). Notion contact created.
