@@ -9,7 +9,7 @@ Humanizer: run 2026-12-04, embedded mode. Every sentence checked for endings.
 
 ---
 
-Hi Jigar, fellow Cornellian here. I just applied for Distyl's AI Strategist role. At Kartel, a seed-stage agentic marketing company, I ran Newell Brands' six-month pilot and opened the Marmot and Newell Canada upsells. Would you point me to the person hiring for the role?
+Hi Jigar, I just applied for Distyl's AI Strategist role. At Kartel, a seed-stage agentic marketing company, I ran Newell Brands' six-month pilot and opened the Marmot and Newell Canada upsells. I'm a Cornell grad too. Would you point me to the person hiring for the role?
 
 Best,
 Emmet
