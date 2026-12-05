@@ -46,16 +46,25 @@ def token():
                 if m:
                     t = m.group(1).strip().strip('"').strip("'")
     if not t:
-        sys.exit("NOTION_TOKEN is not set. Locally: add NOTION_TOKEN=... to .env. Cloud: add it to the "
-                 "environment's variables at claude.ai/code. Stop and report this; do not look for the token elsewhere.")
+        sys.exit("NOTION_TOKEN is not set. Locally: add NOTION_TOKEN=... to .env. Cloud: the Default "
+                 "environment needs NOTION_TOKEN=network-secret plus a network secret for api.notion.com. "
+                 "Stop and report this; do not look for the token elsewhere.")
     return t
 
 
+# In the cloud, NOTION_TOKEN=network-secret: the real token is a claude.ai network secret and the
+# environment's proxy adds the Authorization header to requests to api.notion.com.
+PROXY_PLACEHOLDER = "network-secret"
+
+
 def call(method, path, body=None):
+    headers = {"Notion-Version": VERSION, "Content-Type": "application/json"}
+    t = token()
+    if t != PROXY_PLACEHOLDER:
+        headers["Authorization"] = "Bearer " + t
     req = urllib.request.Request(API + path, method=method,
                                  data=json.dumps(body).encode() if body is not None else None,
-                                 headers={"Authorization": "Bearer " + token(), "Notion-Version": VERSION,
-                                          "Content-Type": "application/json"})
+                                 headers=headers)
     try:
         with urllib.request.urlopen(req, timeout=60) as r:
             return json.loads(r.read().decode())

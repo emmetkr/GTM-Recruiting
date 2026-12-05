@@ -28,7 +28,7 @@ x = needs, o = optional. Needs of the skills a skill uses are not repeated in it
 
 | Id | What | Where | Account | Cloud task can reach | Secret | Note |
 |---|---|---|---|---|---|---|
-| notion-api | Notion REST API through notion-crm/scripts/notion.py: whole databases, filters, stage rules | .claude/skills/notion-crm/scripts/notion.py | integration "Emmet Reilly Recruiting Engine" in emmet reilly's Space | yes | NOTION_TOKEN in .env (local) and on the cloud environment "Default" | Rotate the token and set it in both places before the tasks switch (docs/routines.md). |
+| notion-api | Notion REST API through notion-crm/scripts/notion.py: whole databases, filters, stage rules | .claude/skills/notion-crm/scripts/notion.py | personal access token "Recruiting Engine (2026-12-04)" in emmet reilly's Space (Notion API only, expires 2027-12-04) | yes | NOTION_TOKEN in .env (local); in the cloud a network secret for api.notion.com on environment "Default", with NOTION_TOKEN=network-secret as the variable | Rotated 2026-12-04; the old token was revoked. How to rotate: docs/routines.md. |
 | notion-mcp | Hosted Notion MCP: search, fetch, create and update pages | user scope in ~/.claude.json (local); claude.ai connector "Notion" (cloud) | emmet reilly's Space; not a Business plan, so query-data-sources and agents fail | yes, attach Notion |  | Search returns a sample, not every row. Use notion-api for any 'every row where' question. |
 | gmail | Read mail, find threads, create drafts (never send) | claude.ai connector | e@emmetreilly.com (check authuser before drafting; it has flipped to emmet@kartel.ai before) | yes, attach Gmail |  |  |
 | google-calendar | Read calendar events | claude.ai connector | e@emmetreilly.com (re-signed 2026-12-04; was emmet@kartel.ai, so check the creator in any create result) | yes, attach Google_Calendar |  | Re-signed to the personal account 2026-12-04; list_calendars showed e@emmetreilly.com only. It has been on emmet@kartel.ai before: check before any write. |
@@ -43,18 +43,18 @@ x = needs, o = optional. Needs of the skills a skill uses are not repeated in it
 | agent-reach | Read-only public content: Reddit, YouTube, X, LinkedIn jobs | agent-reach CLI and user-level skill on this Mac (~/.local/bin, ~/.claude/skills/agent-reach) |  | no |  |  |
 | contacts-index | Local index of Emmet's contacts: Google Takeout contacts and mail headers, Mac Contacts, WhatsApp counts, the LinkedIn export | .claude/skills/warm-connections/scripts/contacts.py, data in git-ignored data/ and contacts-import/ |  | no |  | Never leaves this Mac; never pasted into Notion, Clay or a draft beyond the one person recorded. |
 | docx-tools | Resume and cover letter files: python-docx, LibreOffice (soffice) for PDF, sips to render page 1 | this Mac |  | no |  |  |
-| github-repo | Cloud tasks check out emmetkr/GTM-Recruiting to load these skills | Claude GitHub app on the repo |  | no |  | Access refused on 2026-12-04; every cloud task waits on it. Set cloud to true once granted. |
+| github-repo | Cloud tasks check out emmetkr/GTM-Recruiting to load these skills | Claude GitHub app on the repo |  | yes |  | Installed 2026-12-04. |
 
 ## Cloud tasks
 
 | Task | Skill | Connectors | Status | Check |
 |---|---|---|---|---|
-| CRM Sync | crm-sync | Gmail, Google_Calendar | waiting: GitHub access and NOTION_TOKEN (still runs the old Inbox Tracker prompt) | ok |
-| Job Search Scout | scout | none | waiting: GitHub access and NOTION_TOKEN (still runs the old prompt) | ok |
-| Outbound Connector | outbound | Gmail | waiting: GitHub access and NOTION_TOKEN (still runs the old prompt) | ok |
-| Notion Requests | requests | Gmail, Google_Calendar | not created: waiting on GitHub access | ok |
-| Weekly Recap | weekly-recap | Gmail, Google_Calendar | not created: waiting on GitHub access | ok |
-| Weekly Prep | weekly-prep | Gmail, Google_Calendar | not created: waiting on GitHub access | ok |
+| CRM Sync | crm-sync | Gmail, Google_Calendar | live 2026-12-04: runs the skill from the repo | ok |
+| Job Search Scout | scout | none | live 2026-12-04: runs the skill from the repo | ok |
+| Outbound Connector | outbound | Gmail | live 2026-12-04: runs the skill from the repo | ok |
+| Notion Requests | requests | Gmail, Google_Calendar | live 2026-12-04: runs the skill from the repo | ok |
+| Weekly Recap | weekly-recap | Gmail, Google_Calendar | live 2026-12-04: runs the skill from the repo | ok |
+| Weekly Prep | weekly-prep | Gmail, Google_Calendar | live 2026-12-04: runs the skill from the repo | ok |
 
 ## Findings
 

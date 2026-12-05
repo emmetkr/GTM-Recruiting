@@ -4,21 +4,19 @@ Written 2026-12-04. Each scheduled task runs Claude Code on a fresh checkout of 
 told which skill to run. The rules live in `.claude/skills/`, versioned in git; the prompts are
 three lines. The Notion token lives in the environment, not in any prompt.
 
-## Status: waiting on two things only Emmet can do
-1. **GitHub access.** Updating the tasks to check out `emmetkr/GTM-Recruiting` was refused on
-   2026-12-04 ("You don't have access to a repository this scheduled task uses"). Install the
-   Claude GitHub app on that repo (claude.ai/code, connect GitHub, grant access to
-   emmetkr/GTM-Recruiting), then tell Claude "apply docs/routines.md".
-2. **Rotate the Notion token.** The old one sat in plain text in all three prompts and in their run
-   logs. Notion > Settings > Connections > "Emmet Reilly Recruiting Engine" > refresh the secret.
-   Put the new one in two places: `NOTION_TOKEN=...` in this repo's `.env` (git-ignored, autosync
-   refuses to commit it) and as an environment variable `NOTION_TOKEN` on the cloud environment
-   "Default" at claude.ai/code. The old prompts stop working the moment the token is rotated, so
-   do 1 and 2 together.
-
-Until then the three old tasks keep running as before, from their old prompts and the two Notion
-agent pages. After the switch, replace those two pages with a one-line pointer to
-`.claude/skills/scout/SKILL.md` and `.claude/skills/outbound/SKILL.md`.
+## Status: live (switched 2026-12-04)
+- The Claude GitHub app is installed on emmetkr/GTM-Recruiting. All six tasks check out the repo.
+- Notion token: a personal access token, "Recruiting Engine (2026-12-04)" (Notion API only, expires
+  2027-12-04), made at Notion > Developer tools > Personal access tokens. The old token
+  ("Emmet Reilly Recruiting Engine") sat in plain text in the old prompts and run logs, so it is revoked.
+- Locally the token is `NOTION_TOKEN=...` in `.env` (git-ignored).
+- In the cloud it is a **network secret** on the "Default" environment: host api.notion.com, header
+  `Authorization: Bearer <token>`. The proxy adds the header, so the cloud agent never holds the
+  token. The environment variable `NOTION_TOKEN=network-secret` tells `notion.py` to leave the
+  header off. To rotate: new token in Notion, replace it in `.env` and in the network secret
+  (claude.ai/code > environment "Default" > gear > Network secrets), then revoke the old one.
+- The two Notion agent pages ("Agent: Job Search Scout", "Agent: Outbound Connector") are no
+  longer read by any task; the rules live in `.claude/skills/scout` and `.claude/skills/outbound`.
 
 ## The six tasks (environment env_01KQ2RHz1tqrXVwndnFKiKT9, model claude-sonnet-5-5)
 Every task: `sources = [{"git_repository": {"url": "https://github.com/emmetkr/GTM-Recruiting"}}]`.
@@ -28,9 +26,9 @@ Every task: `sources = [{"git_repository": {"url": "https://github.com/emmetkr/G
 | CRM Sync (was Inbox Tracker) | trig_013Tykd1tNYKPz5z5MKHg5jw | `30 15 * * 1-5` | weekdays 7:30am | Gmail, Google_Calendar | crm-sync |
 | Job Search Scout | trig_01EZDaWnMzc6scaQ5iNRzGpp | `0 16 * * 1-5` | weekdays 8:00am | none needed | scout |
 | Outbound Connector | trig_01S5rcmT9xDLCFPVN5W7tmKa | `30 16 * * 1,4` | Mon, Thu 8:30am | Gmail | outbound |
-| Notion Requests (new) | create | `0 0-5,15-23 * * *` | hourly 7am-9pm | Gmail, Google_Calendar | requests |
-| Weekly Recap (new) | create | `30 16 * * 5` | Fri 8:30am | Gmail, Google_Calendar | weekly-recap |
-| Weekly Prep (new) | create | `0 2 * * 1` | Sun 6:00pm | Gmail, Google_Calendar | weekly-prep |
+| Notion Requests | trig_01PA7jQc1dZWNc1ANB4oe2W3 | `0 0-5,15-23 * * *` | hourly 7am-9pm | Gmail, Google_Calendar | requests |
+| Weekly Recap | trig_01D7LFRo3MFYVQdcey6XnYdL | `30 16 * * 5` | Fri 8:30am | Gmail, Google_Calendar | weekly-recap |
+| Weekly Prep | trig_012qNQB3iSGMTPV6Gic31qcd | `0 2 * * 1` | Sun 6:00pm | Gmail, Google_Calendar | weekly-prep |
 
 Connectors per task are checked against the skills' declared needs by
 `python3 scripts/integrations.py check` (the tasks are listed in `docs/integrations.json`; keep the
@@ -73,8 +71,8 @@ Weekly Prep:
 > send, reply or create Gmail drafts; drafts go to drafts/. Commit and push digests/, calls/ and
 > drafts/. End with the plan's first section.
 
-The two weekly tasks are added 2026-12-04 and wait on the same GitHub access as the rest: they
-need the repo to read the skills and to save their files. Times are PST; Sunday 6pm PST is Monday
+The two weekly tasks were added 2026-12-04. They need the repo to read the skills and to save
+their files. Times are PST; Sunday 6pm PST is Monday
 02:00 UTC, so the cron day is Monday.
 
 ## Why the old Inbox Tracker missed the Profound invite (2026-12-04 run)

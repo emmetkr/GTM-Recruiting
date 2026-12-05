@@ -3,14 +3,14 @@
     "notion-api": {
       "what": "Notion REST API through notion-crm/scripts/notion.py: whole databases, filters, stage rules",
       "where": ".claude/skills/notion-crm/scripts/notion.py",
-      "account": "integration \"Emmet Reilly Recruiting Engine\" in emmet reilly's Space",
+      "account": "personal access token \"Recruiting Engine (2026-12-04)\" in emmet reilly's Space (Notion API only, expires 2027-12-04)",
       "cloud": true,
-      "secret": "NOTION_TOKEN in .env (local) and on the cloud environment \"Default\"",
+      "secret": "NOTION_TOKEN in .env (local); in the cloud a network secret for api.notion.com on environment \"Default\", with NOTION_TOKEN=network-secret as the variable",
       "patterns": [
         "notion\\.py",
         "notion-crm"
       ],
-      "note": "Rotate the token and set it in both places before the tasks switch (docs/routines.md)."
+      "note": "Rotated 2026-12-04; the old token was revoked. How to rotate: docs/routines.md."
     },
     "notion-mcp": {
       "what": "Hosted Notion MCP: search, fetch, create and update pages",
@@ -159,9 +159,9 @@
     "github-repo": {
       "what": "Cloud tasks check out emmetkr/GTM-Recruiting to load these skills",
       "where": "Claude GitHub app on the repo",
-      "cloud": false,
+      "cloud": true,
       "patterns": [],
-      "note": "Access refused on 2026-12-04; every cloud task waits on it. Set cloud to true once granted."
+      "note": "Installed 2026-12-04."
     }
   },
   "tasks": {
@@ -172,13 +172,13 @@
         "Gmail",
         "Google_Calendar"
       ],
-      "status": "waiting: GitHub access and NOTION_TOKEN (still runs the old Inbox Tracker prompt)"
+      "status": "live 2026-12-04: runs the skill from the repo"
     },
     "Job Search Scout": {
       "trigger": "trig_01EZDaWnMzc6scaQ5iNRzGpp",
       "skill": "scout",
       "connectors": [],
-      "status": "waiting: GitHub access and NOTION_TOKEN (still runs the old prompt)"
+      "status": "live 2026-12-04: runs the skill from the repo"
     },
     "Outbound Connector": {
       "trigger": "trig_01S5rcmT9xDLCFPVN5W7tmKa",
@@ -186,34 +186,34 @@
       "connectors": [
         "Gmail"
       ],
-      "status": "waiting: GitHub access and NOTION_TOKEN (still runs the old prompt)"
+      "status": "live 2026-12-04: runs the skill from the repo"
     },
     "Notion Requests": {
-      "trigger": "",
+      "trigger": "trig_01PA7jQc1dZWNc1ANB4oe2W3",
       "skill": "requests",
       "connectors": [
         "Gmail",
         "Google_Calendar"
       ],
-      "status": "not created: waiting on GitHub access"
+      "status": "live 2026-12-04: runs the skill from the repo"
     },
     "Weekly Recap": {
-      "trigger": "",
+      "trigger": "trig_01D7LFRo3MFYVQdcey6XnYdL",
       "skill": "weekly-recap",
       "connectors": [
         "Gmail",
         "Google_Calendar"
       ],
-      "status": "not created: waiting on GitHub access"
+      "status": "live 2026-12-04: runs the skill from the repo"
     },
     "Weekly Prep": {
-      "trigger": "",
+      "trigger": "trig_012qNQB3iSGMTPV6Gic31qcd",
       "skill": "weekly-prep",
       "connectors": [
         "Gmail",
         "Google_Calendar"
       ],
-      "status": "not created: waiting on GitHub access"
+      "status": "live 2026-12-04: runs the skill from the repo"
     }
   }
 }
