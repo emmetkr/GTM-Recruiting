@@ -32,3 +32,24 @@ Facts from: docs/career-record.md, my-context v14. Humanizer: run 2026-12-03.
 - Gap is named in the Lookbook bullet and Gap is a Sierra customer. It was on the PMM resume you sent Sierra; cut it if you'd rather.
 - "~$1M of $2.8M+ pipeline" is your wording; career-record shows $429,600 created since launch. Have the definition ready.
 - "$192K deal": HubSpot doesn't say whether it is annual, and it is not signed.
+
+## Anything else? (Optional)
+
+Drafted 2026-12-04 from the PMM answer of 2026-12-02 (Emmet's draft), re-cut for the SE seat. Humanizer: run. Facts from docs/career-record.md [B2] [B3] [B21] [B26] [B28] and the Jack Van Slyke call (2026-12-03, 23:34).
+
+Some of what I've built:
+
+- https://kartel.ai - I built everything on this site myself: the positioning, copy, design, code, videos, product demo and case studies.
+- https://kartel.ai/cse/case-studies - the customer case study pages I made and shared with clients
+- https://lookbook.kartel.ai/decks/kartel-lookbook/index.html - the presentation tool I built with Claude Code, and the sales decks I made in that tool
+- https://kartel.ai/customers/newell/readout - the six-month pilot readout I wrote for Newell Brands (password: [add])
+- https://emmetreilly.com - my own site, built around a voice agent that answers questions about my background
+- https://meeple.chat - a networking community I built for fun, where AI agents arrange introductions both people approve
+
+I applied for the Product Marketing Manager role on December 2nd. After a call with Jack Van Slyke, an Agent Strategist here, I think the Sales Engineer seat is the better fit. At Kartel I built the demo, took it to the exec team, got them comfortable, and trained their team once they bought. When I described that to Jack, he said it's exactly what your sales engineers do. I ran a demo across Holley Performance Brands' teams for its VP and CMO, and I ran Newell Brands' six-month pilot, where I built a custom workflow with our engineers that cut product fixes by 95%.
+
+I also love your outcome-based pricing. At Kartel I created a credit-based trial so companies could prove a use case before they bought.
+
+I'm based in Los Angeles and open to relocating to San Francisco.
+
+Flags: names Jack (confirm he's fine with that and whether he's put you in the portal); Gap deck left out (Gap is a Sierra customer); "the site alone has driven over $1 million in pipeline" dropped (kartel-record: Not supported, $429,600 since launch).
