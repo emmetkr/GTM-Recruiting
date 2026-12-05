@@ -55,7 +55,9 @@ This past year I built the GTM system from 0 to 1 at Kartel, a seed-stage agenti
 
 I've been selling AI strategy into enterprise brands across 10 industries, including health, CPG and automotive, with accounts like Newell Brands and Prestige Consumer Healthcare. I drove over $1M in pipeline on a two-person, founder-led sales team.
 
-I'm looking for my next role, discreetly for now, and an investor friend of mine pointed me to Distyl. Would you have 15 minutes next week to talk about my background and the role? If your week is full, an intro to whoever is hiring would be just as helpful.
+I'm looking for my next role, discreetly for now, and an investor friend of mine pointed me to Distyl. Would you have 15 minutes next week to talk about my background and the role? If your week is full, an intro to whoever is hiring would be just as helpful. I've attached my resume, and my site is emmetreilly.com.
 
 Best,
 Emmet
+
+Attach: companies/Distyl/Emmet_Reilly_Resume.pdf (the resume sent with the application).
