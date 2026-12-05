@@ -44,3 +44,18 @@ Emmet
 Connection-note version (under 300 characters):
 
 Hi Arjun, an investor friend told me about Distyl, and I just applied for the AI Strategist role. At Kartel I built GTM from 0 to 1 and ran AI strategy deals with Newell Brands, Holley and Prestige, with over $1M in pipeline. Cornell grad too. Would you have 15 minutes next week?
+
+## Version 3 (2026-12-04, Emmet's structure kept; Newell and Prestige named by Emmet)
+
+Humanizer: run, embedded mode. Telecom cut (Spectrum rule). "Fortune 1000" became "enterprise" because Prestige is below Fortune 1000. "10 industries" is [B14], from a file scan not re-checked.
+
+Hi Arjun, I just applied for Distyl's AI Strategist role.
+
+This past year I built the GTM system from 0 to 1 at Kartel, a seed-stage agentic marketing company.
+
+I've been selling AI strategy into enterprise brands across 10 industries, including health, CPG and automotive, with accounts like Newell Brands and Prestige Consumer Healthcare. I drove over $1M in pipeline on a two-person, founder-led sales team.
+
+I'm looking for my next role, discreetly for now, and an investor friend of mine pointed me to Distyl. Would you have 15 minutes next week to talk about my background and the role?
+
+Best,
+Emmet
