@@ -31,7 +31,7 @@ x = needs, o = optional. Needs of the skills a skill uses are not repeated in it
 | notion-api | Notion REST API through notion-crm/scripts/notion.py: whole databases, filters, stage rules | .claude/skills/notion-crm/scripts/notion.py | integration "Emmet Reilly Recruiting Engine" in emmet reilly's Space | yes | NOTION_TOKEN in .env (local) and on the cloud environment "Default" | Rotate the token and set it in both places before the tasks switch (docs/routines.md). |
 | notion-mcp | Hosted Notion MCP: search, fetch, create and update pages | user scope in ~/.claude.json (local); claude.ai connector "Notion" (cloud) | emmet reilly's Space; not a Business plan, so query-data-sources and agents fail | yes, attach Notion |  | Search returns a sample, not every row. Use notion-api for any 'every row where' question. |
 | gmail | Read mail, find threads, create drafts (never send) | claude.ai connector | e@emmetreilly.com (check authuser before drafting; it has flipped to emmet@kartel.ai before) | yes, attach Gmail |  |  |
-| google-calendar | Read calendar events | claude.ai connector | emmet@kartel.ai, NOT the job-search account | yes, attach Google_Calendar |  | Calls booked on the personal calendar are invisible here; their invites still reach Gmail (2026-12-04, Profound). |
+| google-calendar | Read calendar events | claude.ai connector | e@emmetreilly.com (re-signed 2026-12-04; was emmet@kartel.ai, so check the creator in any create result) | yes, attach Google_Calendar |  | Re-signed to the personal account 2026-12-04; list_calendars showed e@emmetreilly.com only. It has been on emmet@kartel.ai before: check before any write. |
 | web | WebSearch and WebFetch | built-in tools |  | yes |  |  |
 | ats-boards | Public Ashby, Greenhouse and Lever job-board APIs | .claude/skills/job-recommender/scripts/boards.py, picks.py, radar.py | none (public) | yes |  |  |
 | linkedin-export | Emmet's LinkedIn data export: connections and messages | .claude/skills/job-recommender/data/linkedin/ (git-ignored, this Mac only) |  | no |  |  |
@@ -58,7 +58,4 @@ x = needs, o = optional. Needs of the skills a skill uses are not repeated in it
 
 ## Findings
 
-- warning, task CRM Sync: attaches Google_Calendar, signed into emmet@kartel.ai, NOT the job-search account
-- warning, task Notion Requests: attaches Google_Calendar, signed into emmet@kartel.ai, NOT the job-search account
-- warning, task Weekly Prep: attaches Google_Calendar, signed into emmet@kartel.ai, NOT the job-search account
-- warning, task Weekly Recap: attaches Google_Calendar, signed into emmet@kartel.ai, NOT the job-search account
+- none

@@ -4,7 +4,7 @@ Files moved 2026-12-03: the resume to send is Emmet_Reilly_Resume.pdf in this fo
 
 Posting: https://jobs.ashbyhq.com/Sierra/6c09a95b-8569-4f75-989f-5838ed633718
 Checked open on the Ashby API 2026-12-03. Posted 2026-10-23. Locations on the posting (2026-12-04): San Francisco, Atlanta, New York, US - Remote; on-site. $230K - $240K plus equity and commission.
-Submitted 2026-12-04 by Emmet on Ashby (success screen seen). Resume: companies/Sierra/Emmet_Reilly_Resume.pdf. Anything-else answer below. Referral: Jack Van Slyke is reaching out to Sierra's HR team on 2026-12-09 to get Emmet referred (Emmet, 2026-12-04). Reminder: Notion next-step date (calendar connector is on the Kartel account, so no calendar event). Reply to Jack drafted in Gmail (thread "Emmet Reilly Resume - SE or SD roles"), not sent.
+Submitted 2026-12-04 by Emmet on Ashby (success screen seen). Resume: companies/Sierra/Emmet_Reilly_Resume.pdf. Anything-else answer below. Referral: Jack Van Slyke is reaching out to Sierra's HR team on 2026-12-09 to get Emmet referred (Emmet, 2026-12-04). Reminder: personal calendar (e@emmetreilly.com), 2026-12-09 9:00am, and the Notion next-step date. Reply to Jack drafted in Gmail (thread "Emmet Reilly Resume - SE or SD roles"), not sent.
 Route: Jack Van Slyke's referral (offered 2026-12-03). Apply after Jack puts you in the portal, or with "referred by Jack Van Slyke" on the form.
 Resume: Emmet_Reilly_Resume_Sierra_SE.pdf (built 2026-12-03 from the OpenAI sales resume sent 2026-11-30, in the Sierra PMM layout). Build script: build_resume_SE.py (python3 build_resume_SE.py Emmet_Reilly_Resume_Sierra_PMM.docx Emmet_Reilly_Resume_Sierra_SE.docx).
 Facts from: docs/career-record.md, my-context v14. Humanizer: run 2026-12-03.

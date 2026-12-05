@@ -38,13 +38,13 @@
     "google-calendar": {
       "what": "Read calendar events",
       "where": "claude.ai connector",
-      "account": "emmet@kartel.ai, NOT the job-search account",
+      "account": "e@emmetreilly.com (re-signed 2026-12-04; was emmet@kartel.ai, so check the creator in any create result)",
       "cloud": true,
       "connector": "Google_Calendar",
       "patterns": [
         "calendar"
       ],
-      "note": "Calls booked on the personal calendar are invisible here; their invites still reach Gmail (2026-12-04, Profound)."
+      "note": "Re-signed to the personal account 2026-12-04; list_calendars showed e@emmetreilly.com only. It has been on emmet@kartel.ai before: check before any write."
     },
     "web": {
       "what": "WebSearch and WebFetch",
