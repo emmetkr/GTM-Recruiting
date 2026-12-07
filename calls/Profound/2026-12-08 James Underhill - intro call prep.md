@@ -19,6 +19,7 @@ Source: https://api.ashbyhq.com/posting-api/job-board/Profound
 - GTM Engineer, Pre-Sales: New York, $130K-$200K, equity. https://jobs.ashbyhq.com/Profound/eb407179-297d-4cd8-8e85-0b9bb8ab53d9. Posting: "build the infrastructure that powers every stage of our revenue pipeline" and "technically fluent in Python or JavaScript". NY, so the remote question stands.
 - Also listed, all New York: Solutions Consultant, Enterprise Sales Manager, GTM Strategy & Operations, GTM Operations Business Partner, Mid-Market Account Executive, Agency Account Executive, Field Marketer.
 - PMM is NY on-site (your Notion note) and off.
+- Pick (2026-12-07): lead with GTM Engineer, Pre-Sales. Its posting asks for building "the infrastructure that powers every stage of our revenue pipeline", which is the system you built at Kartel, and its $130K-$200K band clears your $130,000 floor. The Enterprise AE base ($100K-$150K) can sit under that floor, and its posting asks for a closer who is "consistently surpassing quotas", the gap Alex George's read and Jack's both steer you away from. Ask once whether the seat can be remote; if James says NY only, ask whether the Enterprise AE seat is the remote path, and stop there. Gap to own if asked: "technically fluent in Python or JavaScript" (script F).
 - Pick one seat for this call and hold it (coaching theme 1). My read from the posting text: GTM Engineer, Pre-Sales matches the flywheel and the CRM you built, and Enterprise AE is the remote seat. Your call which leads.
 
 ## 4. Minute-by-minute (30 min)
