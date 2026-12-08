@@ -16,12 +16,13 @@ Kree, great to meet you. I'm excited to learn more about your team and the scale
 
 Aiveen, nice to meet you too. Here are some times that work on my end:
 
+- Wednesday, December 9th, 10:30am - 1pm PT
 - Thursday, December 10th, 10am - 2pm PT
 - Friday, December 11th, 12pm - 3pm PT
 - Monday, December 14th, 11am - 2pm PT
 - Tuesday, December 15th, 11am - 2pm PT
 
-If after the holidays works better, I can send more times.
+Happy to move quickly on my end.
 
 Best,
 Emmet
