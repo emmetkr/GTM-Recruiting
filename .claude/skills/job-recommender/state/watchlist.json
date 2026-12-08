@@ -52,5 +52,47 @@
    "gtm-eng",
    "deploy"
   ]
+ },
+ {
+  "company": "Simple AI",
+  "ats": "ashby",
+  "slug": "simple-ai",
+  "want": "sales engineer|solution|account (executive|director)|sales director|director of sales|product marketing|deployment strategist",
+  "why": "voice AI sales agents; found by FindAll 2026-12-08",
+  "functions": [
+   "sales",
+   "sales-side",
+   "deploy",
+   "outward",
+   "gtm-eng"
+  ]
+ },
+ {
+  "company": "Cyara",
+  "ats": "lever",
+  "slug": "cyara",
+  "want": "sales engineer|solution|account (executive|director)|sales director|director of sales|product marketing|deployment strategist",
+  "why": "testing for CX AI agents; found by FindAll 2026-12-08",
+  "functions": [
+   "sales",
+   "sales-side",
+   "deploy",
+   "outward",
+   "gtm-eng"
+  ]
+ },
+ {
+  "company": "Neuron7",
+  "ats": "lever",
+  "slug": "neuron7",
+  "want": "sales engineer|solution|account (executive|director)|sales director|director of sales|product marketing|deployment strategist",
+  "why": "service AI agents; found by FindAll 2026-12-08",
+  "functions": [
+   "sales",
+   "sales-side",
+   "deploy",
+   "outward",
+   "gtm-eng"
+  ]
  }
 ]

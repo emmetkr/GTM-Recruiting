@@ -94,6 +94,17 @@
         "clay \\("
       ]
     },
+    "parallel": {
+      "what": "Parallel web search and research; FindAll company discovery",
+      "where": "parallel-cli (~/.local/bin, OAuth in ~/.config/parallel-web-tools/) and the parallel-mcp server, user scope",
+      "account": "e@emmetreilly.com, Emmetreilly org; existing credit only, no card",
+      "cloud": false,
+      "patterns": [
+        "parallel-cli",
+        "parallel-mcp"
+      ],
+      "note": "Set up 2026-12-08. Send public company criteria only; their terms allow training on queries."
+    },
     "tactiq": {
       "what": "Meeting search and transcripts",
       "where": "MCP, user scope",

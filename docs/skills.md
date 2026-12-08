@@ -150,13 +150,13 @@ Read my LinkedIn from my own logged-in Chrome: regular messages, the Sales Navig
 Cloud tasks run these on a schedule; they also run locally on request.
 
 ### scout
-Find open roles that fit Emmet and add the best ones to Notion Job Leads as New, with Fit scored and adjusted by what he has applied to, passed on and got screens for. Use for the weekday Job Search Scout cloud routine and for "run the scout", "find me new roles", "anything new on the boards". Writes only to Job Leads. Never applies, emails or messages anyone.
+Find open roles that fit Emmet and add the best ones to Notion Job Leads as New, with Fit scored and adjusted by what he has applied to, passed on and got screens for. Use for the weekday Job Search Scout cloud routine and for "run the scout", "find me new roles", "anything new on the boards". Writes Job Leads, and the watchlist on a monthly discovery run. Never applies, emails or messages anyone.
 
 - How to run it: In Claude Code in the job-search folder, type /scout, or say "run the scout"; "find me new roles"; "anything new on the boards".
 - Reads: the ATS boards, the web, Notion Job Leads and Applications, my-context.
-- Writes: Notion Job Leads rows as New, with Fit.
+- Writes: Notion Job Leads rows as New, with Fit; the watchlist on a monthly discovery run.
 - Uses skills: notion-crm, job-recommender, my-context.
-- Integrations: notion-api, ats-boards, web.
+- Integrations: notion-api, ats-boards, web; optional: parallel.
 - Runs in: local, cloud.
 - Source: `.claude/skills/scout/SKILL.md`
 

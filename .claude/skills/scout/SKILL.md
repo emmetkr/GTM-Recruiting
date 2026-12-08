@@ -4,13 +4,14 @@ description: >
   Find open roles that fit Emmet and add the best ones to Notion Job Leads as New, with Fit scored
   and adjusted by what he has applied to, passed on and got screens for. Use for the weekday Job
   Search Scout cloud routine and for "run the scout", "find me new roles", "anything new on the
-  boards". Writes only to Job Leads. Never applies, emails or messages anyone.
+  boards". Writes Job Leads, and the watchlist on a monthly discovery run. Never applies, emails or messages anyone.
 metadata:
   needs: notion-api ats-boards web
+  optional: parallel
   uses-skills: notion-crm job-recommender my-context
   runs-in: local cloud
   reads: the ATS boards, the web, Notion Job Leads and Applications, my-context
-  writes: Notion Job Leads rows as New, with Fit
+  writes: Notion Job Leads rows as New, with Fit; the watchlist on a monthly discovery run
 ---
 
 # Scout
@@ -41,10 +42,29 @@ points to this file. Edit this file to change what the Scout looks for.
    Watchlist: ElevenLabs, Suno, Simile, Subject, Udio, Runway, Pika, Hedra, Captions, Descript,
    Cartesia, Hume, Sesame, Anthropic, OpenAI, Perplexity, Cursor, Vercel, Clay, Notion, Linear,
    Harvey, Decagon, Sierra, Parloa, Cresta, Giga, Profound, Siena AI, Gorgias, Lorikeet, Retell AI,
-   AirOps, Scrunch, Daydream.
+   AirOps, Scrunch, Daydream, Simple AI, Cyara, Neuron7.
 3. **Web search** for recent postings (YC Work at a Startup, Wellfound, "sales engineer" AI agents,
    "founding product marketing"). Web results are often stale: confirm every posting is open with
    `boards.py posting "<url>"` (Ashby, Greenhouse, Lever) or skip it.
+
+## Monthly company discovery (local runs only)
+Finds companies that are not watched yet. Run on the first local scout of a month: skip if
+`.claude/skills/job-recommender/state/discovery.json` already has a run dated this month, or in a
+cloud task (the tool is signed in on Emmet's Mac only).
+1. `~/.local/bin/parallel-cli balance get`. Existing credit only: below $2, skip and say so. Never
+   run `balance add` and never add a card.
+2. `~/.local/bin/parallel-cli findall run "Find AI-native companies that sell AI agents or AI products
+   to brand, customer experience, or marketing teams, and that currently have open sales, sales
+   engineering, or solutions engineering roles based in the San Francisco Bay Area, Los Angeles, or
+   remote in the United States" -g base -n 30 --exclude '<JSON of {name, url} for watched companies>'
+   -o <scratch file>`. Send company criteria only: nothing about Emmet, contacts or applications.
+   List price is $0.25 plus $0.03 a match.
+3. The results are leads to check, not facts. Drop companies already in `state/watchlist.json` or
+   `state/universe.json` (the exclude list misses name variants) and large incumbents. For the rest,
+   confirm open roles on the company's own board (`boards.py scan "<Company or careers URL>"`).
+4. Add a company to `state/watchlist.json` (and `radar.py add`) only when its Ashby, Greenhouse or
+   Lever board shows a wanted role that passes the location rule. List others in the run summary.
+5. Append the date, matches and companies added to `state/discovery.json`.
 
 ## Fit (1-5)
 - **5:** Sales Director or Sales Engineer at an AI company selling agents or AI products to brand, CX

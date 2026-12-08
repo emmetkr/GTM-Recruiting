@@ -2854,5 +2854,29 @@
   "hc": null,
   "src": "newsletter: Ali Rohde Jobs",
   "added": "2026-11-14"
+ },
+ {
+  "company": "Simple AI",
+  "ats": "ashby",
+  "slug": "simple-ai",
+  "hc": null,
+  "src": "added by hand",
+  "added": "2026-12-08"
+ },
+ {
+  "company": "Cyara",
+  "ats": "lever",
+  "slug": "cyara",
+  "hc": null,
+  "src": "added by hand",
+  "added": "2026-12-08"
+ },
+ {
+  "company": "Neuron7",
+  "ats": "lever",
+  "slug": "neuron7",
+  "hc": null,
+  "src": "added by hand",
+  "added": "2026-12-08"
  }
 ]
