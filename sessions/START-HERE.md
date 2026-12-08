@@ -23,5 +23,8 @@ Pipeline check: once per session, before other pipeline work, run the `crm-sync`
 mode. It reads every open deal (not a search sample), checks Gmail for invites and replies before
 calling anything stalled or due a nudge, moves stalled deals, turns leads I marked Applied into
 deals, and says what changed. A booked call is never a nudge.
+Then, in a local session (not a cloud task), run the `linkedin-inbox` skill: LinkedIn messages, the
+Sales Navigator inbox, the job tracker and Jack & Jill. Together the two are the daily sweep; end
+with one short "where things stand" summary.
 
 Cloud scheduled tasks: skip the pipeline check above; the skill named in your prompt is the job.

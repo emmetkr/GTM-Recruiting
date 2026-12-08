@@ -2,15 +2,16 @@
 name: linkedin-inbox
 description: >
   Read my LinkedIn from my own logged-in Chrome: regular messages, the Sales Navigator inbox (where
-  InMail replies land), the job tracker (applied, viewed, closed), and notifications. Then update
-  Notion the same way crm-sync does for email. Use for "check LinkedIn", "any LinkedIn replies",
-  "what did I apply to on LinkedIn", and at the start of a session after crm-sync. Read-only on
-  LinkedIn: never sends, replies, connects, accepts or clicks Apply.
+  InMail replies land), the job tracker (applied, viewed, closed), and notifications, plus what the
+  Jack & Jill job agent has sent or tracked. Then update Notion the same way crm-sync does for
+  email. Runs in the daily sweep, right after crm-sync, at the start of each local session; also
+  for "check LinkedIn", "any LinkedIn replies", "what did I apply to on LinkedIn", "Jack and Jill".
+  Read-only: never sends, replies, connects, accepts or clicks Apply.
 metadata:
   needs: chrome notion-api
   uses-skills: notion-crm crm-sync
   runs-in: local
-  reads: LinkedIn messages, Sales Navigator inbox, LinkedIn job tracker, LinkedIn notifications, Notion Applications and Contacts
+  reads: Jack & Jill emails and site, LinkedIn messages, Sales Navigator inbox, LinkedIn job tracker, LinkedIn notifications, Notion Applications and Contacts
   writes: Notion Applications and Contacts rows (replies, new applications, closed postings)
 ---
 
@@ -35,12 +36,24 @@ Read the chrome-browser skill first. Open one new tab, close it at the end.
 3. **Job tracker**: https://www.linkedin.com/jobs-tracker/?stage=applied (click the "Applied" tab
    if the URL lands on Saved). Each card: title, company, location, "Applied Xh/d ago", "Posted",
    "Application viewed", "No longer accepting applications".
-4. **Notifications**: https://www.linkedin.com/notifications/. Keep only job-search items: profile
+4. **Jack & Jill** (AI job agent, emails from jack@jackandjill.ai with role picks such as "Four new
+   GTM and growth roles worth opening"). Gmail: `from:jack@jackandjill.ai newer_than:7d`; list each
+   role it recommends and any role it says you applied to or were introduced for. If Emmet is signed
+   in to the Jack & Jill site in Chrome, read his dashboard there too (URL: to find out on first run,
+   then write it here). A recommended role that is not in Job Leads goes in the summary as a
+   candidate lead with its posting date; the scout's 30-day rule applies.
+5. **Notifications**: https://www.linkedin.com/notifications/. Keep only job-search items: profile
    views from people at target companies, replies, recruiter messages, "your application was
    viewed". Ignore the feed.
 
 Opening a thread marks it read. Never type in a message box, never press Send, Connect, Accept or
 Apply.
+
+## When it runs
+Not on a cron: cloud tasks can't reach Emmet's browser, so this skill only runs in a local session.
+The daily sweep is the session-start pipeline check (sessions/START-HERE.md): crm-sync first
+(email and calendar), then this skill (LinkedIn and Jack & Jill), then one combined "where things
+stand" summary. Run it alone any time Emmet asks.
 
 ## Update Notion (through notion-crm, same rules as crm-sync)
 - A reply from someone in Contacts: Status = Replied, Last touch = the reply date, Relationship
@@ -54,4 +67,4 @@ Apply.
 - Never move a Stage backwards, never delete, never invent a fact.
 
 ## Summary (short)
-New replies (who, when, the gist), new applications logged, postings closed, anything ambiguous.
+Where things stand on LinkedIn and Jack & Jill. New replies (who, when, the gist), new applications logged, postings closed, anything ambiguous.
