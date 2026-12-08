@@ -51,7 +51,7 @@ Next touch.
   = TPM embedded in Media Orchestration; Kartel sales were founder-led, so "only non-founder
   revenue hire", never "only seller"; pipeline numbers need closed revenue next to them. Facts only
   from `docs/career-record.md`.
-- At most 10 new contacts per run. Write only to Contacts.
+- At most 5 new contacts per run, warm paths first; add a cold contact only for a company with a live Application and no one on file there. If 20 or more Suggested contacts are already waiting, add none and say so in the summary. Write only to Contacts. (Cap set 2026-12-08: 47 Suggested contacts, 40 of them cold, had piled up.)
 
 ## Follow-ups
 List any contact whose Next touch is today or earlier, or Status Reached out with Last touch more
