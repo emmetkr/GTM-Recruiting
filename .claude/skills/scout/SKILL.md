@@ -42,7 +42,7 @@ points to this file. Edit this file to change what the Scout looks for.
    Watchlist: ElevenLabs, Suno, Simile, Subject, Udio, Runway, Pika, Hedra, Captions, Descript,
    Cartesia, Hume, Sesame, Anthropic, OpenAI, Perplexity, Cursor, Vercel, Clay, Notion, Linear,
    Harvey, Decagon, Sierra, Parloa, Cresta, Giga, Profound, Siena AI, Gorgias, Lorikeet, Retell AI,
-   AirOps, Scrunch, Daydream, Simple AI, Cyara, Neuron7.
+   AirOps, Scrunch, Daydream, Simple AI, Nectar Social.
 3. **Web search** for recent postings (YC Work at a Startup, Wellfound, "sales engineer" AI agents,
    "founding product marketing"). Web results are often stale: confirm every posting is open with
    `boards.py posting "<url>"` (Ashby, Greenhouse, Lever) or skip it.
@@ -62,7 +62,9 @@ cloud task (the tool is signed in on Emmet's Mac only).
 3. The results are leads to check, not facts. Drop companies already in `state/watchlist.json` or
    `state/universe.json` (the exclude list misses name variants) and large incumbents. For the rest,
    confirm open roles on the company's own board (`boards.py scan "<Company or careers URL>"`).
-4. Add a company to `state/watchlist.json` (and `radar.py add`) only when its Ashby, Greenhouse or
+4. Add a company to `state/watchlist.json` (and `radar.py add`) only when it is AI-native, sells to
+   brand, CX, marketing or media teams (not contact-center testing, field service or other back-office
+   software: Emmet rejected Cyara and Neuron7 on 2026-12-08), and its Ashby, Greenhouse or
    Lever board shows a wanted role that passes the location rule. List others in the run summary.
 5. Append the date, matches and companies added to `state/discovery.json`.
 

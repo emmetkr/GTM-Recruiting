@@ -3,9 +3,11 @@
   "date": "2026-12-08",
   "matches": 15,
   "added": [
-   "Simple AI",
+   "Simple AI"
+  ],
+  "removed": [
    "Cyara",
-   "Neuron7"
+   "Neuron7 (poor fit, Emmet 2026-12-08)"
   ]
  }
 ]

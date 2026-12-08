@@ -3,8 +3,15 @@
   "company": "ElevenLabs",
   "ats": "ashby",
   "slug": "elevenlabs",
-  "want": "product marketing|growth|marketing",
-  "why": "three interviewers pointed to product marketing in the growth org; none was open on 2026-11-13"
+  "want": "sales engineer|solutions? (engineer|consultant)|account (executive|director)|sales director|deployment strategist|product marketing|growth|marketing",
+  "why": "three interviewers pointed to product marketing in the growth org; none was open on 2026-11-13; sales roles added 2026-12-08 (Emmet)",
+  "functions": [
+   "sales",
+   "sales-side",
+   "deploy",
+   "outward",
+   "gtm-eng"
+  ]
  },
  {
   "company": "Suno",
@@ -68,11 +75,11 @@
   ]
  },
  {
-  "company": "Cyara",
-  "ats": "lever",
-  "slug": "cyara",
-  "want": "sales engineer|solution|account (executive|director)|sales director|director of sales|product marketing|deployment strategist",
-  "why": "testing for CX AI agents; found by FindAll 2026-12-08",
+  "company": "Profound",
+  "ats": "ashby",
+  "slug": "profound",
+  "want": "sales engineer|solutions? (engineer|consultant)|account (executive|director)|sales director|deployment strategist|product marketing",
+  "why": "AI search visibility for brands; Emmet added 2026-12-08",
   "functions": [
    "sales",
    "sales-side",
@@ -82,11 +89,11 @@
   ]
  },
  {
-  "company": "Neuron7",
-  "ats": "lever",
-  "slug": "neuron7",
-  "want": "sales engineer|solution|account (executive|director)|sales director|director of sales|product marketing|deployment strategist",
-  "why": "service AI agents; found by FindAll 2026-12-08",
+  "company": "Nectar Social",
+  "ats": "ashby",
+  "slug": "nectar",
+  "want": "sales engineer|solutions? (engineer|consultant)|account (executive|director)|sales director|deployment strategist|product marketing",
+  "why": "agentic social marketing for consumer brands; added 2026-12-08",
   "functions": [
    "sales",
    "sales-side",
