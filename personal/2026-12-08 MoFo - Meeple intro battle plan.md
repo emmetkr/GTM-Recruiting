@@ -1,3 +1,5 @@
+PERSONAL. Not job search: no Notion row, not in digests or pipeline reviews.
+
 MEETING PREP - MORRISON FOERSTER  (Meeple Chat Introduction, 2026-12-08)
 [Remote, Microsoft Teams, 2:00-2:30pm PT. Join: https://teams.microsoft.com/meet/2948934751366149?p=HdBAavLPvDgkIJBX1U (Meeting ID 294 893 475 136 614 9, passcode YU3By63V; dial-in +1 323-457-4703, conference ID 522 033 246#) | 30 min | Our side: Emmet | Their side: Quinn Skerlos (organizer) and Shai Kalansky (hadn't accepted as of the calendar read). Not a job-search call; no Notion row.]
 
