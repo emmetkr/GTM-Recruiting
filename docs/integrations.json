@@ -162,6 +162,16 @@
       "cloud": true,
       "patterns": [],
       "note": "Installed 2026-12-04."
+    },
+    "messages": {
+      "what": "iMessage/SMS on this Mac, read-only, only threads with Notion contacts",
+      "where": ".claude/skills/crm-sync/scripts/texts.py (~/Library/Messages/chat.db, Mac Contacts)",
+      "account": "needs Full Disk Access for VS Code",
+      "cloud": false,
+      "patterns": [
+        "texts\\.py",
+        "chat\\.db"
+      ]
     }
   },
   "tasks": {

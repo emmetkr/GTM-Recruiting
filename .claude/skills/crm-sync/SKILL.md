@@ -9,10 +9,10 @@ description: >
   only; never sends, drafts, labels or deletes.
 metadata:
   needs: notion-api gmail
-  optional: google-calendar notion-mcp
+  optional: google-calendar notion-mcp messages
   uses-skills: notion-crm job-recommender
   runs-in: local cloud
-  reads: Gmail, the calendar, every open Notion deal
+  reads: Gmail, the calendar, texts from Notion contacts (local only), every open Notion deal
   writes: Notion Applications, Contacts and Calls rows; job-recommender outcomes
 ---
 
@@ -42,6 +42,12 @@ never called stalled or due a nudge until its mail and calendar have been checke
      booked on the personal calendar. Invites to e@emmetreilly.com still arrive in Gmail, so the
      Gmail check is the one that must never be skipped.
    Write all of it to `/tmp/evidence.json` keyed by deal id.
+   - Texts (local sessions only; a cloud task skips this and says so):
+     `python3 .claude/skills/crm-sync/scripts/texts.py sweep`. It reads only threads with Notion
+     contacts (matched by name to Mac Contacts and the contacts index, never by content), from each
+     contact's Last touch, and skips personal people and ambiguous names. A reply from the contact
+     counts as `{"kind": "reply", "date": ..., "who": ..., "via": "text"}`. If `check` fails, say
+     "texts not read: Full Disk Access" in the summary and go on.
 3. **Full mode only: sweep the inbox.** `newer_than:4d`, received and `in:sent`. ATS confirmations
    (Ashby, Greenhouse, Lever, Workday, "application received", LinkedIn "your application was
    sent"), recruiter and hiring-manager mail, take-homes, rejections, offers, and Emmet's own

@@ -128,10 +128,10 @@ Every open Application in Notion: healthy, needs a nudge (drafted), stalled, or 
 Keep the Notion pipeline true to what actually happened: reads Gmail (and the calendar where it is connected) for replies, invites, confirmations and rejections, updates Applications, Contacts and Calls, moves quiet deals to Stalled, turns leads marked Applied into deals, and lists what needs a reply. Use at the start of every session before any pipeline work, for "sync", "what needs a reply", "update the pipeline", and in the weekday CRM Sync cloud routine. Reads email only; never sends, drafts, labels or deletes.
 
 - How to run it: In Claude Code in the job-search folder, type /crm-sync, or say "sync"; "what needs a reply"; "update the pipeline".
-- Reads: Gmail, the calendar, every open Notion deal.
+- Reads: Gmail, the calendar, texts from Notion contacts (local only), every open Notion deal.
 - Writes: Notion Applications, Contacts and Calls rows; job-recommender outcomes.
 - Uses skills: notion-crm, job-recommender.
-- Integrations: notion-api, gmail; optional: google-calendar, notion-mcp.
+- Integrations: notion-api, gmail; optional: google-calendar, notion-mcp, messages.
 - Runs in: local, cloud.
 - Source: `.claude/skills/crm-sync/SKILL.md`
 
