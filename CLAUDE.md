@@ -72,6 +72,8 @@ pre-Notion list kept for history only.
   asks, drafts to send, the top three outcomes. Runs `prep` for early-week calls.
 - `crm-sync`: Gmail (and calendar) against Notion: replies, invites, stalls, leads marked Applied.
   Runs at the start of every session and in the weekday CRM Sync task. A booked call is never a nudge.
+- `linkedin-inbox`: LinkedIn messages, the Sales Navigator inbox, the job tracker and notifications,
+  read in my own Chrome (local only), with Notion updated like crm-sync does for email.
 - `scout`, `outbound`: what the weekday Scout and the Mon/Thu Outbound tasks do (Job Leads, Contacts).
 - `requests`: works the Notion Requests database, so I can ask for prep, a review, a fit check or
   a draft from Notion and get the answer in the row.

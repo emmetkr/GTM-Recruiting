@@ -83,7 +83,7 @@ always current):
      `docs/career-record.md` only (for example: full-stack GTM engineer and account executive at
      Kartel, 450+ sales meetings, built inbound and outbound agents, Disney media engineering TPM,
      music management). No hype, no new claims.
-3. At most 5 new rows per run, and only Fit 4 or 5, best Fit first. Before adding, count the New rows already in Job Leads: if there are 30 or more, add only Fit 5 rows (still at most 5) and say in the summary that the triage list is full. Write only to Job Leads. (Cap set 2026-12-08: 208 New leads had piled up and Emmet found Notion crowded.)
+3. Skip any posting whose Posted date is more than 30 days old, or older than 30 days by its repost date if that is all the board shows (Emmet, 2026-12-08: no applying to roles open for months). At most 5 new rows per run, and only Fit 4 or 5, best Fit first. Before adding, count the New rows already in Job Leads: if there are 30 or more, add only Fit 5 rows (still at most 5) and say in the summary that the triage list is full. Write only to Job Leads. (Cap set 2026-12-08: 208 New leads had piled up and Emmet found Notion crowded.)
 
 ## Run summary
 How many postings checked, how many added, the top 3 with links, and anything that looked like a

@@ -12,6 +12,7 @@ x = needs, o = optional. Needs of the skills a skill uses are not repeated in it
 | intake | x | o |  |  |  |  |  |  | o |  |  |  |  |  | scoring-rubric interview-playbook my-context humanizer notion-crm job-recommender | local |
 | interview-playbook |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | local cloud |
 | job-recommender | x | o | o | o |  | x | o | o | o | o | o |  |  |  | my-context | local cloud |
+| linkedin-inbox | x |  |  |  |  |  |  |  |  | x |  |  |  |  | notion-crm crm-sync | local |
 | my-context |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | local cloud |
 | notion-crm | x | o | o | o |  |  |  |  |  |  |  |  |  |  |  | local cloud |
 | outbound | x |  | o |  | x |  |  |  |  |  |  |  |  |  | notion-crm my-context | local cloud |

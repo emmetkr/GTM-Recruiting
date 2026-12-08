@@ -135,6 +135,17 @@ Keep the Notion pipeline true to what actually happened: reads Gmail (and the ca
 - Runs in: local, cloud.
 - Source: `.claude/skills/crm-sync/SKILL.md`
 
+### linkedin-inbox
+Read my LinkedIn from my own logged-in Chrome: regular messages, the Sales Navigator inbox (where InMail replies land), the job tracker (applied, viewed, closed), and notifications. Then update Notion the same way crm-sync does for email. Use for "check LinkedIn", "any LinkedIn replies", "what did I apply to on LinkedIn", and at the start of a session after crm-sync. Read-only on LinkedIn: never sends, replies, connects, accepts or clicks Apply.
+
+- How to run it: In Claude Code in the job-search folder, type /linkedin-inbox, or say "check LinkedIn"; "any LinkedIn replies"; "what did I apply to on LinkedIn".
+- Reads: LinkedIn messages, Sales Navigator inbox, LinkedIn job tracker, LinkedIn notifications, Notion Applications and Contacts.
+- Writes: Notion Applications and Contacts rows (replies, new applications, closed postings).
+- Uses skills: notion-crm, crm-sync.
+- Integrations: chrome, notion-api.
+- Runs in: local.
+- Source: `.claude/skills/linkedin-inbox/SKILL.md`
+
 ## Scheduled and queue
 Cloud tasks run these on a schedule; they also run locally on request.
 
