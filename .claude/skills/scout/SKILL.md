@@ -42,7 +42,8 @@ points to this file. Edit this file to change what the Scout looks for.
    Watchlist: ElevenLabs, Suno, Simile, Subject, Udio, Runway, Pika, Hedra, Captions, Descript,
    Cartesia, Hume, Sesame, Anthropic, OpenAI, Perplexity, Cursor, Vercel, Clay, Notion, Linear,
    Harvey, Decagon, Sierra, Parloa, Cresta, Giga, Profound, Siena AI, Gorgias, Lorikeet, Retell AI,
-   AirOps, Scrunch, Daydream, Simple AI, Nectar Social.
+   AirOps, Scrunch, Daydream, Simple AI, Nectar Social, Pencil,
+   Listen Labs, Outset.
 3. **Web search** for recent postings (YC Work at a Startup, Wellfound, "sales engineer" AI agents,
    "founding product marketing"). Web results are often stale: confirm every posting is open with
    `boards.py posting "<url>"` (Ashby, Greenhouse, Lever) or skip it.

@@ -101,5 +101,47 @@
    "outward",
    "gtm-eng"
   ]
+ },
+ {
+  "company": "Pencil",
+  "ats": "ashby",
+  "slug": "pencil",
+  "want": "sales engineer|solutions? (engineer|consultant)|account (executive|director)|sales director|deployment strategist|product marketing",
+  "why": "AI ad creation for enterprise brand marketing teams; added 2026-12-08",
+  "functions": [
+   "sales",
+   "sales-side",
+   "deploy",
+   "outward",
+   "gtm-eng"
+  ]
+ },
+ {
+  "company": "Listen Labs",
+  "ats": "ashby",
+  "slug": "listenlabs",
+  "want": "sales engineer|solutions? (engineer|consultant)|account (executive|director)|sales director|deployment strategist|product marketing",
+  "why": "AI customer research for brand and marketing teams; added 2026-12-08",
+  "functions": [
+   "sales",
+   "sales-side",
+   "deploy",
+   "outward",
+   "gtm-eng"
+  ]
+ },
+ {
+  "company": "Outset",
+  "ats": "ashby",
+  "slug": "outset",
+  "want": "sales engineer|solutions? (engineer|consultant)|account (executive|director)|sales director|deployment strategist|product marketing",
+  "why": "AI-moderated research for insights and marketing teams; added 2026-12-08",
+  "functions": [
+   "sales",
+   "sales-side",
+   "deploy",
+   "outward",
+   "gtm-eng"
+  ]
  }
 ]
