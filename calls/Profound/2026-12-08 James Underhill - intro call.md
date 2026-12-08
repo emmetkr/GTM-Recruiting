@@ -74,3 +74,7 @@ Prepared answers for Kree (under 45 seconds each):
 
 ## Thank-you draft (not sent)
 See drafts/2026-12-08-profound-thank-you.md
+
+## Posting check (2026-12-08, Profound Ashby board)
+- No posting matches the individual role James described.
+- Closest: "Manager, Scaled Engagement", New York on-site, posted 2026-09-10, $150K-$200K base: leads the scaled-segment team, asks 6-8+ years in customer success and 1-2+ managing. https://jobs.ashbyhq.com/Profound/911122d2-5879-4563-90d8-ea76cc86054b
