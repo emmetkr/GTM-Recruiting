@@ -8,6 +8,8 @@ description: >
 metadata:
   needs: none
   runs-in: local cloud
+  reads: nothing
+  writes: nothing; reference read by intake
 ---
 
 # Scoring rubric (v2, 2026-11-05)

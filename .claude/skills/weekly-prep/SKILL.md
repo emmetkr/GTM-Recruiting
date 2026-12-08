@@ -13,6 +13,8 @@ metadata:
   optional: google-calendar
   uses-skills: notion-crm crm-sync prep pipeline-review job-recommender humanizer my-context
   runs-in: local cloud
+  reads: Notion, Gmail, the calendar, calls/, drafts/, recommendations/, Friday's recap
+  writes: digests/ weekly prep, calls/ prep files, drafts/ nudges
 ---
 
 # Weekly prep (Sunday evening)

@@ -10,6 +10,8 @@ metadata:
   optional: google-calendar agent-reach notion-mcp
   uses-skills: notion-crm my-context interview-playbook scoring-rubric humanizer
   runs-in: local cloud
+  reads: Gmail, the calendar, Notion, prior calls/ scorecards, the posting, public web and podcasts
+  writes: calls/<Company>/ prep file, Notion Calls row, Contact and Application next step
 ---
 
 # Prep

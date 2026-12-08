@@ -12,6 +12,8 @@ metadata:
   optional: google-calendar notion-mcp
   uses-skills: notion-crm job-recommender
   runs-in: local cloud
+  reads: Gmail, the calendar, every open Notion deal
+  writes: Notion Applications, Contacts and Calls rows; job-recommender outcomes
 ---
 
 # CRM sync

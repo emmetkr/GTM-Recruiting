@@ -9,6 +9,8 @@ metadata:
   needs: notion-api ats-boards web
   uses-skills: notion-crm job-recommender my-context
   runs-in: local cloud
+  reads: the ATS boards, the web, Notion Job Leads and Applications, my-context
+  writes: Notion Job Leads rows as New, with Fit
 ---
 
 # Scout

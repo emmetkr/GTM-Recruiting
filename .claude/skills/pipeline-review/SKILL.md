@@ -8,6 +8,8 @@ metadata:
   needs: notion-api gmail
   uses-skills: crm-sync notion-crm humanizer job-recommender
   runs-in: local cloud
+  reads: every open Notion Application, calls/, Gmail
+  writes: drafts/ nudges, digests/ pipeline review
 ---
 
 # Pipeline review

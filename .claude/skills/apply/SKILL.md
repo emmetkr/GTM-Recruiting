@@ -10,6 +10,8 @@ metadata:
   optional: clay
   uses-skills: my-context interview-playbook humanizer job-recommender warm-connections notion-crm
   runs-in: local
+  reads: my-context, docs/career-record.md, interview-playbook, the posting, warm-connections results
+  writes: companies/<Company>/ resume and cover letter, the application form in Chrome up to Submit, Notion Applications row, Gmail draft to the hiring manager
 ---
 
 # Apply

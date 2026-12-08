@@ -9,6 +9,8 @@ metadata:
   needs: notion-api
   optional: notion-mcp gmail google-calendar
   runs-in: local cloud
+  reads: Notion Applications, Contacts, Job Leads, Calls and Requests
+  writes: the same five databases, through notion.py and the stage rules in rules.py
 ---
 
 # Notion CRM

@@ -11,6 +11,8 @@ metadata:
   optional: gmail
   uses-skills: notion-crm my-context
   runs-in: local cloud
+  reads: Notion Applications and Job Leads, the web, Gmail
+  writes: Notion Contacts rows as Suggested with an opener
 ---
 
 # Outbound

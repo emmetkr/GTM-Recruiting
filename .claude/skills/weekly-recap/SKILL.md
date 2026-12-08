@@ -11,6 +11,8 @@ metadata:
   needs: notion-api gmail
   uses-skills: notion-crm crm-sync humanizer
   runs-in: local cloud
+  reads: Notion, Gmail sent, calls/, companies/, drafts/, recommendations/, git log, sessions/chats
+  writes: digests/ weekly recap
 ---
 
 # Weekly recap (Friday morning)

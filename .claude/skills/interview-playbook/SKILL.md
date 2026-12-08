@@ -8,6 +8,8 @@ description: >
 metadata:
   needs: none
   runs-in: local cloud
+  reads: my-context
+  writes: nothing; reference read by prep and intake
 ---
 
 # Interview playbook (v2, 2026-11-05)

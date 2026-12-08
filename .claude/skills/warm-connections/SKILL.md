@@ -12,6 +12,8 @@ metadata:
   optional: google-calendar tactiq clay notion-mcp
   uses-skills: notion-crm job-recommender
   runs-in: local
+  reads: LinkedIn export, contacts index, Notion Contacts, Gmail, the calendar, Tactiq, Clay
+  writes: Notion Contacts rows and the lead
 ---
 
 # Warm connections

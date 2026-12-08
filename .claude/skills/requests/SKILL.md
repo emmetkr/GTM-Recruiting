@@ -10,6 +10,8 @@ metadata:
   needs: notion-api
   uses-skills: notion-crm crm-sync prep pipeline-review weekly-prep weekly-recap job-recommender humanizer my-context
   runs-in: local cloud
+  reads: Notion Requests rows with Status New
+  writes: the answer into each row's page, Status Done or Needs you
 ---
 
 # Requests

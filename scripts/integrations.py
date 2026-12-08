@@ -23,7 +23,7 @@ OUT = os.path.join(ROOT, "docs", "integrations.md")
 WRONG_ACCOUNT = "NOT the job-search account"
 FIELDS = {"needs": "needs", "optional": "optional", "uses-skills": "uses_skills", "runs-in": "runs_in"}
 PLACES = ("local", "cloud")
-OTHER_KEYS = ("version",)          # metadata keys other tools use; anything else is a typo
+OTHER_KEYS = ("version", "reads", "writes")          # metadata keys other tools use; anything else is a typo
 
 
 # ---------- reading ----------

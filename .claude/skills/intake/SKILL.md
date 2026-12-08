@@ -10,6 +10,8 @@ metadata:
   optional: notion-mcp tactiq
   uses-skills: scoring-rubric interview-playbook my-context humanizer notion-crm job-recommender
   runs-in: local
+  reads: the transcript or Tactiq link, scoring-rubric, interview-playbook, my-context, prior calls/ files
+  writes: calls/<Company>/ scorecard, Notion Calls row, Application and Contacts updates, drafts/ thank-you
 ---
 
 # Intake

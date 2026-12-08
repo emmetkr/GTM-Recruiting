@@ -12,6 +12,8 @@ metadata:
   optional: linkedin-export gmail clay fantastic-jobs chrome notion-mcp google-calendar tactiq
   uses-skills: my-context
   runs-in: local cloud
+  reads: the posting from the ATS boards, my-context, BRIEF.md, SCORING.md, the LinkedIn export
+  writes: recommendations/ dated files, the drafted ask, picks log in its git-ignored data/ folder
 ---
 
 # Job recommender

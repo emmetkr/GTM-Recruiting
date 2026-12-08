@@ -9,6 +9,8 @@ description: >
 metadata:
   needs: none
   runs-in: local cloud
+  reads: docs/career-record.md
+  writes: nothing; reference read by every workflow
 ---
 
 # My context (v17, 2026-12-04)

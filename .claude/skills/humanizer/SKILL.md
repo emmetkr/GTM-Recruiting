@@ -10,6 +10,8 @@ metadata:
   version: "4.0.0"
   needs: none
   runs-in: local cloud
+  reads: the text it is given, the voice in my-context
+  writes: nothing; returns the rewritten text
 ---
 
 # Humanizer: remove AI writing patterns
