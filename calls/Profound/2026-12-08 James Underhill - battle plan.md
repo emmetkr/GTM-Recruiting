@@ -39,6 +39,8 @@ LANDMINES TO PRE-EMPT
 NARRATIVE & FRAMING
 - Arc in three parts: (1) what you built and sold at Kartel, (2) how it maps to what his team builds, (3) the seat.
 - Mirror his words: "buy infra, build applications"; "change the business" becoming "run the business"; the ops team as the "fascia" for the sales muscle; "land grab".
+- His setup (podcast): a Claude Code skills repo kept in Notion, markdown files that describe the canonical data and tables, and reps who run the skills locally. Yours matches that setup. Say: "I run my own job search the same way. The skills sit in a git repo, Notion is the CRM, and one schema file describes every table, so the agents read the same definitions I use." Describe the setup only; don't offer to share the repo.
+- Question to ask on that point: "When a rep changes a skill, how does the change get reviewed before the other reps pick up the new version?" This tests his version-control bar and gives you a place to talk about how you'd handle reviews.
 - Three-options reframe, his version (only if he asks why a GTM engineer who has sold): to support 30 to 100 AEs he can hire more traditional RevOps, pay a Clay agency for top of funnel (he did that before his first GTM engineer), or hire GTM engineers who've sat in the seller's chair and know what a rep will actually use. Land on the third.
 - Plays to run (from PLAYBOOK.md):
   - Ask before you pitch (6): his top problem first.
