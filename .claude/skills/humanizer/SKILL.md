@@ -10,7 +10,7 @@ metadata:
   version: "4.0.0"
   needs: none
   runs-in: local cloud
-  reads: the text it is given, the voice in my-context
+  reads: the text it is given, a writing sample when one is at hand, the voice in my-context
   writes: nothing; returns the rewritten text
 ---
 

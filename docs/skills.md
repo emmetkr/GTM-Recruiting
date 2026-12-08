@@ -49,7 +49,7 @@ How to read and write the job-search CRM in Notion (Applications, Contacts, Job 
 Rewrite AI-sounding text so it reads like the writer without changing what it says. Use when editing or reviewing prose for AI tells: not-X-but-Y contrasts, one-line closers, staged openers, forced triads, dashes everywhere, inflated claims, sales language, stock AI words, bold labels, or filler.
 
 - How to run it: In Claude Code in the job-search folder, type /humanizer.
-- Reads: the text it is given, the voice in my-context.
+- Reads: the text it is given, a writing sample when one is at hand, the voice in my-context.
 - Writes: nothing; returns the rewritten text.
 - Integrations: none.
 - Runs in: local, cloud.
