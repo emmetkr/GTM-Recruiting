@@ -15,6 +15,12 @@ if [ -n "$(git status --porcelain)" ]; then
   if git diff --cached --name-only | grep -qE '^\.claude/skills/.*/SKILL\.md$|^docs/integrations\.json$'; then
     python3 scripts/integrations.py hook
     git add docs/integrations.md
+    # Same trigger: rebuild the skills catalog and push it to the Notion "Skills" page.
+    # Runs in the background so the hook stays fast; a failure only leaves a log line.
+    python3 scripts/skills_catalog.py render >/dev/null 2>&1
+    git add docs/skills.md
+    (python3 scripts/skills_catalog.py push >/tmp/skills_catalog_push.log 2>&1 \
+      || echo "$(date '+%F %T') push failed" >>/tmp/skills_catalog_push.log) &
   fi
   # Secret guard: never auto-commit key or credential files, even if .gitignore misses them.
   bad=$(git diff --cached --name-only | grep -E '(^|/)\.env|\.pem$|\.key$|id_rsa|credentials|secret' || true)
