@@ -22,7 +22,5 @@ Aiveen, nice to meet you too. Here are some times that work on my end:
 - Monday, December 14th, 11am - 2pm PT
 - Tuesday, December 15th, 11am - 2pm PT
 
-Happy to move quickly on my end.
-
 Best,
 Emmet
