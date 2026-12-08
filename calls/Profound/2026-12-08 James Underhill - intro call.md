@@ -67,7 +67,7 @@ Prepared answers for Kree (under 45 seconds each):
 - Kree runs the program, mostly alone or with one or two people (James was not sure).
 
 ## Next steps
-- [ ] 2026-12-08: send the reply-all with times (drafts/2026-12-08 Profound James Kree Aiveen - reply-all times.md)
+- [x] 2026-12-08 1:54pm: sent the reply-all with times (drafts/2026-12-08 Profound James Kree Aiveen - reply-all times.md)
 - [ ] 2026-12-08: delete the recording from the Kartel Tactiq account; check it was not shared or picked up by Kartel's call tooling
 - [ ] 2026-12-09: send James the short note below (they offered to forward anything relevant)
 - [ ] When Aiveen confirms: prep the Kree call
