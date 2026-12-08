@@ -54,6 +54,8 @@ G. Comp (Holly will ask for a number).
 H. Location.
 "I'm in Los Angeles, and I'm open to relocating to San Francisco for this role. I saw the posting offers relocation assistance." Hybrid 3 days fits your form answer.
 
+I. Range, startup to enterprise (if Holly asks what size companies you've sold to). Use the 45-second talk track in docs/case-study-map.md: Olive ($5M-$10M ARR app) to Holley to Newell (Fortune 1000), with LA Tourism as the closed deal. Prestige is a pilot; never call it a customer.
+
 ## 5. Build or homework
 None for a recruiter screen. Your site is already in Holly's inbox. If Holly asks what you've built, give the 20-second version of script C's Meeple line and stop.
 
