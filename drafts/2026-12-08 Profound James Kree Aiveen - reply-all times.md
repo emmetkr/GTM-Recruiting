@@ -6,13 +6,13 @@ Cc: kree@tryprofound.com, aiveen@tryprofound.com
 Times checked on 2026-12-08 against the e@emmetreilly.com calendar and my own events on the emmet@kartel.ai calendar.
 Humanizer: run 2026-12-08, embedded mode. Every sentence checked for endings.
 
-This version is my own text, proofread 2026-12-08.
+This version is my own text, proofread 2026-12-08. Background line added from my 2026-12-08 paste; Kartel wording per the record.
 
 ---
 
 Likewise, James! Appreciate the intro to the team.
 
-Kree, it's great to meet you. I'm super interested in learning more about your team and the scaled role. Attaching my resume for your reference as well.
+Kree, great to meet you. I'm excited to learn more about your team and the scaled role. I've attached my resume for reference - my background is building GTM systems, consultative sales and account management at Kartel (kartel.ai), a seed-stage agentic marketing company.
 
 Aiveen, nice to meet you too. Here are some times that work on my end:
 
@@ -21,7 +21,7 @@ Aiveen, nice to meet you too. Here are some times that work on my end:
 - Monday, December 14th, 11am - 2pm PT
 - Tuesday, December 15th, 11am - 2pm PT
 
-If we need to push until after the holidays, I can send more.
+If after the holidays works better, I can send more times.
 
 Best,
 Emmet
