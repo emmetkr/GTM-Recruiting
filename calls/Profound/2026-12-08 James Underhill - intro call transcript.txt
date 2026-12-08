@@ -1,0 +1,214 @@
+# Zoom Meeting - Dec 8, 2026 at 1:30 PM
+
+  Meeting started: Dec 8, 2026, 1:04 PM
+  Duration: 54 minutes
+  Participants: Emmet Reilly, James Underhill
+
+  [View original transcript](https://app.tactiq.io/api/2/u/m/r/AZNVlLbgmmiW4KyneFPr?o=txt)
+
+    
+
+  
+
+  
+
+  ## Transcript
+
+  00:00 Emmet Reilly: going.
+00:01 James Underhill: I am well, how are you? Starting a few minutes late.
+00:03 Emmet Reilly: No, you're good. I'm hoping my computer doesn't glitch out. I have, like, 15 windows open. Sometimes Zoom decides to quote on me.
+00:12 James Underhill: Yeah, yeah, I think it's high bandwidth. I don't know, it looks it looks like it's coming through good.
+00:17 Emmet Reilly: Cool. Well, it's great to meet you. I'm super hyped to get to know you. Henry's a good friend of mine. He said you guys work together in the past?
+00:18 James Underhill: I've had a lot worse. Yeah, when I was at Thrive, I worked with Rogo.
+00:27 Emmet Reilly: Nice. How was that?
+00:31 James Underhill: That was great. I mean, it's crazy. I mean, it's crazy, like, that was not that long ago. I mean. It was, like, summer 20. For… Summer 25.
+00:46 Emmet Reilly: Yeah, I mean…
+00:47 James Underhill: It's 2026. But yeah, I mean, I remember, like, when they were putting together their board plan for. of year, and they were like… Maybe we'll get to, like, $30 million end of the year. I think it did, like, 50 or something.
+01:02 Emmet Reilly: Yeah.
+01:03 James Underhill: And, like, now they're just, like, you know, they're gunning close to 100.
+01:04 Emmet Reilly: Whoa.
+01:09 James Underhill: So they just, yeah, basically they've just been ripping. I'm sure the whole company looks completely different since I was, like, in their office.
+01:13 Emmet Reilly: I think it is. I think is like Henry's role has changed drastically, too, as well. I'm pretty sure he was head of HR for a while, which is crazy. Um, not to say he couldn't do the job, but, like, I don't know if that's what he signed up for. Um, and you guys are crushing it, too. Like, I mean.
+01:19 James Underhill: Yeah.
+01:29 Emmet Reilly: You know, I did my… I did my little research, um, but you guys are growing like crazy, too, so I'm sure your role's changed as well. I mean, I don't know, like, years are… I've been working at an AI for, like, a little over a year, and I've personally felt like I've aged, like, a decade, um, and, like, it went by super quick. But it's just a different time.
+01:49 James Underhill: Yeah.
+01:50 Emmet Reilly: timescale. Which is sweet, like, there's no better way to do it, um, but sometimes it's a little scary.
+01:51 James Underhill: It is, yeah. Yeah, no, I mean, my role, I guess I would say, like, day-to-day changes, depending on the scale. But, like, remit, probably. I think Henry has me beat for…
+02:04 Emmet Reilly: Hmm.
+02:10 James Underhill: Just like doing so much at Rogo.
+02:14 Emmet Reilly: Yeah, he… he is.
+02:15 James Underhill: Yeah, he's been there a long time, , he's been there 3 years.
+02:18 Emmet Reilly: Yeah, I think he is, uh… I mean, he's one of the right hand. Men now. Yeah, because he's pretty tight with Gabe and like, I've never actually officially met Gabe. I don't know if I mean, you worked with him, so maybe you have. Yeah, but I have some buddies that know him and like, he's a killer and like, that's it's pretty cool that they have the relationship that they do and he can like rely on someone like Gabe who clearly knows how to get it done when he's in the room, you know, which is pretty nice to have.
+02:24 James Underhill: Jesse Gabe, yeah. Yeah, yeah. Yeah.
+02:44 Emmet Reilly: with your founder, clearly, like, can actually ink the contracts and knows how to say the right words, and they've clearly built a cool product, obviously, so… but I'm super hyped to speak with you. I'm very, uh… I've been following Profound for a while. Um, I'm super into what you guys have built. Obviously, you guys are crushing it, but, like, I've also copied some things from your playbook. I'm at Cartel right now that's like.
+02:47 James Underhill: Yeah, yeah.
+03:10 Emmet Reilly: similar in a way, in terms of like, you know, the space that we're in. We actually have similar like data providers, so I'm pretty familiar with, like, do you know Crosswalk at all? Have you ever met, like, Jenna? And, like, so they get a lot of, like,
+03:22 James Underhill: Yeah.
+03:24 Emmet Reilly: They get a lot of data on consumer data and stuff, and I think, you know, including AEO data. But, you know, I, you've built this whole team up on the go to market side and that's kind of the stuff that I like doing a lot.
+03:28 James Underhill: Hmm.
+03:39 Emmet Reilly: And I was trying to find a way to, like, meet someone there, but I didn't quite know how to do it, because…
+03:45 James Underhill: Sure.
+03:46 Emmet Reilly: I didn't want it, like, I'm still doing go-to-market at Cartel, but I was like Profound's pretty sick. And like, you know, doing research on you, I was like, I really want to meet this guy. And then Henry hit me up randomly. He was like, have you thought about Profound? You know, because I am looking for my next gig now. And I was like, no, I mean, yeah, but, like, do you know anyone there? And boom, so that's why we're talking now.
+04:02 James Underhill: Yeah. Okay, cool. Well, what kind of roles are you looking for?
+04:10 Emmet Reilly: I'm looking for, you know, the go-to-market engineering account management roles. Um, I kind of sit at the intersection of those two things, right? Like, deep in I build all the time, and I love doing it, and I built our whole go-to-market engine from scratch with the co-founder. So I'm pretty well versed in building, but I've also done like 450 sales calls with enterprise and startups pitching. Agentic marketing products. So, like, I've been pitching and doing consultative sales, but then also building the engine that I'm using, and I build our whole website doing product marketing. So, I'm kind of sitting at the intersection, because you know how it goes with startups. It's like, I've had to do it all, there's no one else, it's me and the two co-founders, and then, like, we have
+04:50 James Underhill: Yeah.
+04:55 Emmet Reilly: Some for deploy engineers and some, like, producers, because we started in AI production. But out of necessity, I've had to have the luxury of being able to do all these roles, and now I'm trying to figure out… Where do I slot in? And my answer to that is, like, I'm down to slot in anywhere. Um, my particular things I'm good at is really, like, building the systems and using the systems so I can manage accounts, I've done it on big enterprise contracts, and then I also love building agents and the go-to-market infrastructure and training skills on, like, many of the stuff that you've built when I was looking into.
+05:30 James Underhill: Hmm.
+05:30 Emmet Reilly: kind of what you've done, you know how you, like… I listen to, like, your… one of your one podcasts that you did just to, like, understand kind of your perspective and how your team is built. And, you know, you're like building the applications on top of all the infra that you pay for, and, like, that's kind of what I had to do, because I was the one in the field. So I would work with the CTO, who would build the infra obviously is just, like, a range of skill files, and it's not that complicated, but then I would train myself, record myself, take hundreds of meetings, and then, like, really fine-tune these skills, and then just go from there. And I've also done, you know, manage the accounts, too, um, and sold them through, and built use cases, doing demos.
+05:56 James Underhill: Yeah, yeah.
+06:11 Emmet Reilly: building decks, I built our website.
+06:12 James Underhill: Okay, sure.
+06:13 Emmet Reilly: So that's the spiel. You know, I took some of the stuff from your website for ours to be fair. Don't don't hate me, but like how you had the product right at the top. I fucking love that, and I wanted to copy that. I thought it was super cool. And so I basically just like modeled it around that. So yeah.
+06:24 James Underhill: Yeah.
+06:29 Emmet Reilly: Yeah, but that's kind of where I sit. Yeah.
+06:30 James Underhill: Okay. So, based on that, I have a couple of ideas. I mean, I can give you some more context and, like, profound organizationally. I mean, we're definitely, like, not a startup anymore, and that, like…
+06:41 Emmet Reilly: Yeah.
+06:42 James Underhill: I'll give you context on, like, scale, like, we have… The whole company is, like, 450 people now, probably, like, a little over… Half of that is go-to-market. I'm running our planning process for next year. Right now, we're forecasting
+06:55 Emmet Reilly: Hmm,
+07:00 James Underhill: just go-to-market headcount will be about 900 people next year.
+07:03 Emmet Reilly: Wow.
+07:03 James Underhill: It's a little bit basically going… we'll be adding, like, 700 people.
+07:07 Emmet Reilly: Bump.
+07:07 James Underhill: Um… So there's less kind of crossover roles. It's really like, are you doing, you know, go to market ops or are you doing account management? I think based on what you're saying, though, there could be a fit for… a role that kind of, like, coming together around scaled accounts.
+07:28 Emmet Reilly: Hmm.
+07:28 James Underhill: What that means is, like… We. Something that's unique about Profound is, like, most companies follow like Pareto principle kind of power law in terms of their company size, like, you would have 20% of your companies generating 80% of your revenue.
+07:49 Emmet Reilly: Yeah.
+07:50 James Underhill: We do not follow that power law. We're more of a uniform distribution. We're like our market has been focused, our go-to-market. has been focused on land and then expand. And so we land like our average deal size is like very consistently, like, 100K across enterprise and like 40k across mid-market. But, like, within that, there's a lot of accounts that are spending like 100k that could be spending 50 million.
+07:58 Emmet Reilly: Mm-hmm. Hmm.
+08:12 James Underhill: And then there's a lot that, like, we'll spend maybe $150,000. And so, like…
+08:16 Emmet Reilly: Yeah.
+08:18 James Underhill: You have to… basically, for us to scale, like, we have… Right now, so let's say there's, like, 250 people go to market, that includes leaders and, like, sales development who are like building top of funnel and like post sales, like we already have like 2500 accounts. So like there's only, you know, for people who are owning accounts, it's probably only like 80 people actually owning accounts and then like divide that by 2,500, the coverage is like.
+08:36 Emmet Reilly: Mm-hmm.
+08:46 James Underhill: There's so many accounts to be worked. So when I, like, where next year is we're doing planning, what we need is kind of like a MongoDB, we called it tech touch, which
+08:57 Emmet Reilly: Hmm,
+08:57 James Underhill: Like, people who are, like, building and using tools be able to programmatically engage with customers, or we can say… we can basically… what that allows us to do is to make our bets and say, okay, next year we think these are the ones that are gonna.
+09:06 Emmet Reilly: Hmm,
+09:14 James Underhill: 10X, these are the ones that will 5X, these are the ones that won't grow, and these are the ones that are going to churn. The ones that won't grow were the ones that are, you know, like, double. Like, how do we treat them? And the ones that are gonna 5X, I would treat them? And then basically segment it, and the ones that are gonna 50X, you put into, like, a strat segment. You have, like, an account executive, an account manager, a customer success person, a four deployed engineer. You give them everything.
+09:35 Emmet Reilly: Mm-hmm.
+09:35 James Underhill: The ones who you think are gonna, like, only double or whatever, then you put them in a scale program. The ones who are gonna churn, you basically just like. send the dog out, shoot him in the back of the head or whatever. Just let them off. You know, these guys just aren't even ICP, it's like…
+09:47 Emmet Reilly: Yeah, yeah. Yeah.
+09:51 James Underhill: If they want to do it, they can find an agency, or they can move on. But there's this middle ground of, like, we're not really sure, we're not confident enough that we want somebody, like, one-to-one who's, like, meeting with them every week.
+10:02 Emmet Reilly: Hmm.
+10:02 James Underhill: But, like, we want to build tooling that monitors their usage, flags, like, when they're adding new users. You build, like, what at Mongo we call them. There's, like, growth heuristics and there's anti-pattern heuristics, like anti-patterns indicate…
+10:08 Emmet Reilly: Hmm.
+10:17 James Underhill: churn, basically. It's like, if you expect somebody to use the product in this way, I used to describe it as, like, a GPS, where every time you take a wrong turn, it's like, oh, let me reroute you. That happens in the product journey too. It's like, hey, you're meant to now set this thing up. And then once you have this thing set up, that enables you to do this. Well, if something doesn't set that thing up.
+10:27 Emmet Reilly: Hmm. Mm-hmm.
+10:37 James Underhill: And they try to do something else, and it fails, it's like, hey, that's a… that's a wrong turn. We need to know that that happened. And then we need to, like, nurture them with some sort of thing of, like, hey, you never set up your…
+10:42 Emmet Reilly: Mm-hmm.
+10:49 James Underhill: analytics pixel, which is why your dashboard's not working, or whatever. So there could be this interesting kind of tech touch rule that's like a hybrid.
+10:52 Emmet Reilly: Mm-hmm.
+10:56 James Underhill: older hybrid, like… carrying a quota and closing business.
+11:01 Emmet Reilly: I mean, that sounds pretty perfect, like, because, you know, it's interesting. Um, yeah, you guys are growing like crazy. You're, like, just raised a crazy round, you know, and when I'm… I like that, you know, because you have so much firepower, and I've been in this AI marketing. agentic game for a minute, and this is not an easy space to be in, and so it makes a lot of sense that you're shifting all these resources towards enterprise, and honestly, like, having a team that I can work with is a desire of mine, because I've been just at the seed stage, like, in between death and fighting it out for, like, the past year, which has been amazing, because I can, like, go
+11:34 James Underhill: Yeah.
+11:36 Emmet Reilly: crazy with AI tools, which a lot of other people haven't been able to, because they have specific remits, and who knows, you know? But I am looking for… listen, I'm down to do what it takes, for one, but also, like, like I started at Cartel as, like, cleaning up their HubSpot. You know, like, they paid me as a contractor to clean up their HubSpot. And then I basically rode that all the way up to rebuilding their go-to-market engine, completely making them AI native, and then like helping them with strategy and positioning and launching their qualified founders program, et cetera. So it's like, I do what it takes to get the job done, as long as, you know, it's the right place and I'm down with the mission, and like,
+12:16 Emmet Reilly: That said, that intersection rule is pretty cool, and, like, I think I'm this kind of weird case where it's like, I can manage accounts, but I can also build systems, and I can also do demos and do pitches, you know, and I also can think strategically about, like, where an account is at, so I can speak to salespeople and engineers, you know? And so, if that's something that you need, like, I can also fit that role, and it sounds like… Sounds like it might be. So… Yeah.
+12:46 James Underhill: Yeah, I think if you're… I guess if you're interested in that, I'm happy to introduce you to Cree. Who's running that program, I'll throw her profile in the…
+12:56 Emmet Reilly: Yeah, I mean, I guess as you're, like, doing full-on enterprise right now, and you guys are growing like crazy, like, literally that podcast I listened to, you guys were at 200 people, and that was 5 months ago, and now you're at 450 people. You're growing insane amount, like, what are you hiring for right now? Like,
+13:08 James Underhill: Yeah.
+13:14 Emmet Reilly: What do you want your team to look like? what kind of people you want to bring on?
+13:16 James Underhill: It's basically… Yeah, for sure. I mean, look, we're starting to align more to like the standard kind of enterprise company mold. So you're going to have… Basically, if I think about customer-facing roles, you have AEs acquiring business, AMs renewing and upselling. You've got CSMs who are onboarding and then enabling.
+13:37 Emmet Reilly: Mm-hmm.
+13:37 James Underhill: And then you have like FDEs who are doing like bespoke work. And then on the op side of things, you have basically a centralized team that's building out all the technology infrastructure. So that's like the Salesforce. piece of software, the data model behind it, it's the integrations between all the tools and the tech stack, whether it's like. Gong for call recording, or it's… nooks for, like, dialing, or, you know, some other tools for data and lead enrichment, or routing, or whatever. They're doing all of that. And then we've got, like, uh…
+14:06 Emmet Reilly: Yeah.
+14:10 James Underhill: What we call, like, the business partner team, which is more… it's like an embedded ops team.
+14:13 Emmet Reilly: Mm-hmm.
+14:15 James Underhill: almost like, uh… The term FDE is, like, way overused, but it's like a deployed ops team
+14:21 Emmet Reilly: Yeah.
+14:23 James Underhill: The different business units of sales. So there's, like, somebody that's gonna work with, like, our CS team, somebody's gonna work with our SC team, somebody's gonna work with, like, our North America enterprise team, and they're gonna, like, be the partner to the sales leader to figure out an operational basis, like,
+14:31 Emmet Reilly: Uh huh
+14:37 James Underhill: performance management, who's performing? Who's not? Why are they not performing? What types of deals are people doing that are good, that expand? What types of deals are they're not? How do their comp plans work? Are they… are they quoted on the right numbers? Are they attaining to quota? And then passing that information back to the centralized team that's building the systems that they use to, like, achieve X, Y, and Z, or just making decisions around, like, we need to hire more, we need to lay people off.
+14:39 Emmet Reilly: Hmm, Hmm.
+14:58 James Underhill: We need to do whatever. And so there's like…
+14:59 Emmet Reilly: Is it crazy for you to be, like, it's agentic enterprise scaled, right? It's like you're like enter building. at the speed of kind of like how a startup would have built with AI, um, and everyone's getting super nitty-gritty in there. Is that… how is that for you? Because, like, I imagine you've been there for, like, what, a little over a year, right? So, um, yeah, what is… what is that like, I don't know, from your perspective on…
+15:13 James Underhill: Yeah. Mm-hmm. I mean, it's a lot of change.
+15:27 Emmet Reilly: Seeing this. Yeah.
+15:28 James Underhill: Yeah, it's a lot of change, but like…
+15:31 Emmet Reilly: It's crazy.
+15:31 James Underhill: It isn't really… I think it was, like, I was at MongoDB for eight years, like, it's not super different than the way that we built Mongo. It's just…
+15:35 Emmet Reilly: Yeah.
+15:40 James Underhill: faster.
+15:40 Emmet Reilly: Mm-hmm.
+15:41 James Underhill: It was like Mongo was like, okay, we're gonna build out this one team and kind of change the structure for, like, this year, whereas, like, I found it's like, we might change. the sales org structure 3 times in a year.
+15:54 Emmet Reilly: Mm-hmm.
+15:56 James Underhill: and zoning this vertical, we switched it, like, it's just, like, we're adapting to the market and to our buyers.
+16:02 Emmet Reilly: Yeah.
+16:02 James Underhill: And then, you know, organizationally, it's like, oh, we need to hire out a data team. Okay, now we need a data engineer, which we didn't need before, or we need, you know, a Salesforce admin, which we didn't need before. It's just all happening faster, but it's not super different. And it's also easier to be lean. I think AI has enabled us to move faster.
+16:15 Emmet Reilly: Hmm, Yeah.
+16:21 James Underhill: And stay slightly leaner.
+16:23 Emmet Reilly: Who do you like working with normally?
+16:24 James Underhill: Okay.
+16:26 Emmet Reilly: What's your go-to direct, like, I don't know, what kind of people do you like working with? grinder killers that are like former sales backgrounds or like, you know, what's kind of your ideal… structure of people you like working with.
+16:42 James Underhill: I like people who, I mean, really just problem solvers.
+16:45 Emmet Reilly: Mm-hmm.
+16:46 James Underhill: I think it, like, takes effective problem solving. requires problem identification and, like, context loading, which is, I think what most… Like, people miss when they're, like, solving. They're like not not fully understanding the problem or why something is a problem or not.
+16:59 Emmet Reilly: Mm-hmm. Hmm.
+17:05 James Underhill: Um… But yeah, people who are great are the people who recognize that something's a problem. It's like, this is worth solving.
+17:11 Emmet Reilly: Hmm,
+17:13 James Underhill: I think, like, lots of people are able to solve problems. I mean, certainly that's, like, difficult to do as well, but people can do both.
+17:17 Emmet Reilly: Good chat. Well, it's interesting, because, like, as you load your… for your whatever, thousands of meetings into the context that you have to pull from, I imagine as you're scaling, lot of the wrong problem comes up because AI is not properly understanding what you're working on too, you know?
+17:35 James Underhill: Yeah, AI, I think, as fast as allows us to go. It also like sets us back because it's like.
+17:38 Emmet Reilly: Yeah.
+17:40 James Underhill: AI creates things too quickly and easily.
+17:44 Emmet Reilly: Hmm.
+17:44 James Underhill: Whether it's, like… collateral for a sales call, or like a prep meeting, or whatever, it's like overly verbose, and not to the point, and always fully correct. And then that creates more work for a human to, like, look through and be like, is this correct? And it's like harder, it's harder to like find a mistake in something than it is to just, like, write it from scratch.
+17:55 Emmet Reilly: Hmm, Yeah. Yeah, yeah, yeah, the default of, like, actually just doing the work yourself, but, like, because where I'm at is, like, we have a couple enterprise accounts, but, like, if you… if you multiplied that by 2,000, you're looking at a way different, like, challenge, you know what I mean? Like, I don't know what… I've never experienced that level of scale before, and it would be an interesting challenge to like.
+18:10 James Underhill: Yeah.
+18:25 Emmet Reilly: get in there and try to figure out how to make sense of it. For the role that you were saying, though, like, just so I fully understand, so this… is this on the deployed team that goes into the accounts that you're managing? And, like, what kind of tools exactly are you looking for them to build? Um, is it, like… hands-on product enablement tools that are funneling them into the right, like, revenue-driving features, or is it basically, like, reporting, building ways to report back to the account managers or the engineers on like, okay, here are certain, like,
+19:00 Emmet Reilly: triggers that we think they're doing or not doing based off of, like, our understanding of. how their behavior should be, right? Like, who's… who's gonna make the most money clicking buttons? And, like, these people are not doing it, and this is a flag, you know what I mean? Like, how do you see the rule?
+19:15 James Underhill: Yeah. So basically the way it works is if you think about like, if I segment all our accounts, we have, like, On the very top, there's, like, strata counts that's gonna get, like, tons of resources. Then there's, like, enterprise accounts, that's, like, medium amount of resources. There's mid-market accounts, which is also, like, medium amount of resources. There's scaled accounts, which is, like, TechTouch, and then there's, like, accounts that we've redeemed are, like, no… not worth, not ICP, that we shouldn't work with. So within the scaled account model, it's basically, like, just super scaled. When I say amount of resources, it's just a different motion. It becomes, like, a different go-to-market motion. It becomes… it's like…
+19:42 Emmet Reilly: Yeah, yeah. Hmm. Hmm.
+19:53 James Underhill: It's like one person might work like 200 accounts, and so it's very… like, the intention is not to be proactive. It's like, intentionally, let's not be proactive here. It's basically saying, how do I take a portfolio, like a portfolio of stocks and get it from, like, this share price to this share price?
+20:02 Emmet Reilly: Hmm.
+20:09 James Underhill: And so if it's like you're at this baseline ARR spend, how do you make it go up 30%? And in order to do that, you need data that helps you to discern, well, what are the ones that can expand the most? What are the things that needs to happen? And so what that typically looks like is like mapping them to a point on the customer journey.
+20:09 Emmet Reilly: Hmm,
+20:28 James Underhill: Like recognizing, like, is somebody this in the onboarding phase, if they're in the onboarding phase, what's what does success look like for them? Have they done those things? If they're past onboarding, are they actually accruing value from the product? How can we discern that from the data that we get from the product usage? And if I can know all those things programmatically.
+20:34 Emmet Reilly: Hmm.
+20:44 James Underhill: Then I can log in every day and just say, okay, I need to talk to these 10 companies today, and I'm going to go and I'm going to get them to that next milestone, which statistically implies that they'll get to the next milestone, and then the next day, I'll just repeat, repeat. So this role would basically, it sits within the…
+20:51 Emmet Reilly: Yeah, yeah, yeah. Yeah.
+20:59 James Underhill: the go-to-market, like, the sales team, basically. It's technically within the customer success work, but it would be like it would, you know, you probably cover like 200 accounts. And in terms of tooling.
+21:01 Emmet Reilly: Hmm. Hmm. Mm-hmm.
+21:10 James Underhill: You won't… I mean, everyone has access to Claude and, like, Rockba, and, like, you can kind of build wherever you want. There's also a centralized team of go-to-market engineers that are building, like, specific tooling for this, and what… what… it's basically, like, these people each take ownership of their book of business,
+21:17 Emmet Reilly: Yeah. Yeah. Yeah.
+21:27 James Underhill: And then say, okay, I'm going to try to increase the ARR 30%, and then they're creating a feedback loop. Back to, like, the engineering team is to say, like, hey, I don't think this is the right milestone.
+21:34 Emmet Reilly: Yeah.
+21:38 James Underhill: I think the maximum we need to track is actually when they use the Sheets product, because the Sheet product is what maximizes like consumption. And so like, let's track that. And then here's my play, and then I've got to figure out, well, when I talk to them about that, what's the playbook? How do I articulate the value of using sheets that can drive them to this thing?
+21:38 Emmet Reilly: Yeah. Hmm, Yeah.
+21:54 James Underhill: So the role sits on the go-to-market team, actually, like owning the customer outcome.
+21:55 Emmet Reilly: Yeah. Yeah.
+22:01 James Underhill: But in doing that, you also own like, well, what are the playbooks that we need you to do these things? Like what types of data and signals do we need? And then we have a data science team, we've got a go-to-market engineering team. And you would work closely with them to kind of build those things, or you can use Claude to kind of like build your own versions of things. Nobody's going to gatekeep.
+22:09 Emmet Reilly: Yeah. Yeah, makes sense. Yeah, yeah, yeah. What's the size of the accounts on this scale tier? Sorry to interrupt, James. Is it like… it sounds like it could be a range, as long as they fit that model of they're gonna spend more.
+22:18 James Underhill: Um, but there are teams, like, dedicated to building.
+22:30 Emmet Reilly: or we need them.
+22:30 James Underhill: It totally depends on where we're at, like, what month it is like we need to. Well, we basically will continuously define the heuristics of what needs to be in scaled.
+22:33 Emmet Reilly: Yeah. Got it. Um…
+22:40 James Underhill: But, like, it could be up to, like, you know, you might be managing, like, 200 accounts, so you can't proactively talk to them all.
+22:44 Emmet Reilly: I think this sounds super interesting, to be honest. I mean, because my background is, like, I'm getting in the system, but I'm also good at the consultative sales, finding the use case. Like, I have deal cycles that have been anywhere from, like, 3 to 6 months. I'm working with this, like, huge automotive company, and I had to build out the entire use case for them with their CMO and their, you know, their CEO to basically define it and then find the language and the playbook to both be like pushing it along, but also building the product for them.
+22:54 James Underhill: Hmm.
+23:10 Emmet Reilly: And I also, I see this back and forth as actually being catering to my strengths because I know how to do the external meetings, and I honestly enjoy them, and I like thinking strategically about the account, but I also like being embedded in the systems as well, because I love being close to product, and I love working with engineers. So I think it sounds super exciting. I mean, is this something that you're hiring for now or?
+23:27 James Underhill: Sure.
+23:34 Emmet Reilly: And is it in New York, you know?
+23:34 James Underhill: We should be. Yeah, we should be. The only question is, like, it's it's… It's up to Cree, honestly, to decide What her head count is gonna look like, but it's… I would say, and it's up to her to make the call on location. Right now, they are exclusively in New York. I think SF is probably fine, but it's basically one of those hubs, yeah.
+23:45 Emmet Reilly: Yeah. Yeah. Yeah. Mm-hmm. Alright, yeah, I mean, I think I'm… I just moved from New York, um, but like, I'm thinking about SF as well, so, I mean, I don't know, if you're open to introducing me, I would appreciate, you know, I'm down. Yeah, I think… I appreciate you thinking that as well. Seems like a unique role. Um…
+24:06 James Underhill: Yeah.
+24:12 Emmet Reilly: So, yeah, I mean, what, what do you think the next steps would be? How does it work on your end?
+24:16 James Underhill: I'll flag your profile to create… I'll send her some notes, and I'll let you know if she's interested to chat. But yeah, I think, like, she's… I don't even know, she… I think she's kind of just doing the role herself right now. She might have, like, one or two people. Um, it's been a minute since I've checked in with her, but…
+24:29 Emmet Reilly: Hmm.
+24:33 James Underhill: Yeah, she would be the next person, so I can flag… happy to flag your profile to her.
+24:37 Emmet Reilly: Alright, well, I appreciate it. I'm, you know, sorry to make it transactional, but that's kind of the nature of where I'm at right now in terms of, like,
+24:43 James Underhill: Yeah, that's probably good.
+24:44 Emmet Reilly: next steps. Where are you from, by the way, James? Are you East Coast are you…
+24:49 James Underhill: I'm from… I'm from Virginia. Yeah.
+24:51 Emmet Reilly: Oh, nice. Okay. We're… I didn't know if you had met Henry in LA when he lived here.
+24:57 James Underhill: Oh, oh, no, no, like, we met, like, when he was at Robo New York, yeah.
+25:02 Emmet Reilly: Alright, cool. Can I send you anything on my side? Like, I sent you, obviously, my resume and stuff, but I'm happy to, like… I have tons of projects and stuff that I've worked on as well, um, anything you need from my side?
+25:12 James Underhill: If there's anything that you think is relevant, feel free to send it to me, and I can forward it to her. But yeah.
+25:16 Emmet Reilly: Okay. All right, cool. All right, well, thanks, James, appreciate it, man.
+25:20 James Underhill: Yeah, I appreciate it. It's good to catch up. It's good to meet you on.
+25:21 Emmet Reilly: Yeah, yeah, let's, let's keep in touch. You seem pretty busy right now, but, you know, when you get a…
+25:24 James Underhill: Yeah, sure.
+25:27 Emmet Reilly: breather, I'd love to just keep the conversation going, too. I learn from people that are in the space and building and like interested in the same stuff I am right now, and like, you know, it's kind of a C out there, but like this kind of thing is getting very hot right now, and you've been in it longer than most, so I'd love to just keep, you know, learning about it, and, you know,
+25:43 James Underhill: Huh?
+25:44 Emmet Reilly: Okay.
+25:44 James Underhill: Yeah, cool, man. It's been good to catch up. We'll catch you later.
+25:48 Emmet Reilly: Yeah, cool, talk to you
+  
