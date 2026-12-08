@@ -32,7 +32,7 @@ Source: https://api.ashbyhq.com/posting-api/job-board/Profound
 - 28-30: Close line (section 8).
 
 ## 5. Scripts (each under 45 seconds)
-A. Tell me about yourself. "I was the first non-founder revenue hire at Kartel AI. I ran the motion on my own for a year: about 460 external meetings, owned 100+ deals, and built the system around it, which is the CRM, the sales repo, the objection library and call scoring. Before that I was a technical program manager at Disney Streaming, shipping ad insertion. So I have sat on both sides: what engineers built and what sellers say about it."
+A. Tell me about yourself. "I'm the only non-founder revenue hire at Kartel AI, a seed-stage agentic marketing company. For the past year I've run sales alongside our co-founder: 450+ external meetings and 100+ deals owned. I also built the system we sell with: the CRM, the sales repo and call scoring. Before that I was a technical project manager at Disney Streaming, shipping ad insertion for Disney+. So I know how engineers build a product and how sellers pitch the result." (Revised 2026-12-08: "only non-founder revenue hire", "450+", the Disney title, and an ending that lands on a noun.)
 
 B. Why I'm looking. "Seed stage, I've done GTM solo for a year. I want a bigger team to push against." Stop there. Note: my-context's longer version includes "signed four contracts since", which career-record marks Not supported; leave it out.
 
