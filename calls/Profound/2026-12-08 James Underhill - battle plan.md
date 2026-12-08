@@ -1,5 +1,5 @@
 MEETING PREP - PROFOUND  (intro call, 2026-12-08)
-[Remote, Google Calendar invite from James (no video link on the event; open the invite in Gmail at 12:55) | 30 min | Our side: Emmet | Their side: James Underhill alone. Not in the room: whoever runs Pre-Sales, and a recruiter. Both come later.]
+[Remote, Google Calendar invite from James. No video link exists: the .ics location and description are empty and the event has no conference data (checked 9:46am). A note asking James for a link or a call is in your Gmail drafts; send it this morning | 30 min | Our side: Emmet | Their side: James Underhill alone. Not in the room: whoever runs Pre-Sales, and a recruiter. Both come later.]
 
 Built with the meeting-prep format, turned around: Emmet is the product, James is the buyer, the seat is GTM Engineer, Pre-Sales. Full notes and sources: calls/Profound/2026-12-08 James Underhill - intro call prep.md (section 2b has the podcast quotes). Humanizer pass run on every line meant to be said.
 
@@ -71,5 +71,5 @@ PREP TO-DO (before 1:00)
 - 12:00: say three lines out loud with a timer: the lead line, the 1,000+ commits answer, the close line.
 - 12:30: the 90-second demo-to-the-pain: inbound comes in, an agent enriches and qualifies it, an agent writes the call prep, you run the call, the scorer grades it against the playbook, and an agent updates the deal and drafts the follow-up. Practice once.
 - 12:45: have emmetreilly.com and the Profound GTM Engineer posting open. Water.
-- 12:55: open James's invite in Gmail (thread 1a23cdeb5fcb8f6c) for the link. If there's no link, reply to the invite at 1:00 sharp with your number.
+- This morning: send the Gmail draft to James asking for a link or a call (213-222-3707). If nothing comes back by 12:55, call or email James at 1:00 sharp.
 - After: paste the transcript or your notes; intake scores it and drafts the thank-you, plus a note to Henry.
