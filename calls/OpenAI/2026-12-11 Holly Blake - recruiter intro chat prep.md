@@ -46,7 +46,7 @@ E. Can you close?
 "On LA Tourism I owned the deal from first touch through the order form, invoice and setup. On Newell Brands I ran the paper and the account through a six-month pilot, and their monthly output grew 4.3x. Our offers mapped each customer's use case to data and generation credits, which is the closest I've come to a consumption target. Usage-based forecasting is where I'd ramp first."
 
 F. Prioritization (Adam named it; you had no answer on 2026-11-30).
-"As the only seller, admin and selling competed for the same hours. So I built the sales engine with our CTO: lead enrichment, call prep, CRM updates and follow-ups run without me, and my time goes to calls." Then one real example of something you dropped on purpose. None is on file yet. Pick it before Friday (see the open decision at the bottom).
+"As the only non-founder revenue hire, I had admin and selling competing for the same hours. So I built the sales engine with our CTO: lead enrichment, call prep, CRM updates and follow-ups run without me, and my time goes to calls." Then one real example of something you dropped on purpose. None is on file yet. Pick it before Friday (see the open decision at the bottom).
 
 G. Comp (Holly will ask for a number).
 "I saw the posted range of $324K to $360K. Is that base or on-target earnings, and how does the split work?" Don't name a number first. Your floor ($130,000 base) is well under the posted range.
