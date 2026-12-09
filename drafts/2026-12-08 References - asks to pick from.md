@@ -20,7 +20,7 @@ Decide first:
 
 Hi Ben,
 
-I'm interviewing for sales and GTM roles. Would you be open to being a reference and writing a short LinkedIn recommendation? You saw the site and the launch funnels up close, so that's the part I'd point a hiring manager toward. Happy to send a draft you can edit.
+I'm interviewing for sales and GTM roles. Any chance you would be interested in being a reference and writing a short LinkedIn recommendation? You saw the site and the launch funnels up close, so I'd point a hiring manager toward that work. I can send a draft you can edit.
 
 Best,
 Emmet
@@ -29,7 +29,7 @@ Emmet
 
 Hi Kevin,
 
-I'm interviewing for sales and GTM roles and wanted to ask whether you'd be a reference. You called the Newell readout "outstanding" and my Quigley prep "the best pre-meeting summary we have had", so those are the two pieces of work I'd love you to speak about. I can send a draft LinkedIn recommendation if that makes things easier.
+I'm interviewing for sales and GTM roles and wanted to ask whether you'd be a reference. You called the Newell readout "outstanding" and my Quigley prep "the best pre-meeting summary we have had", so I'd love to have you speak about those two pieces of work. I can send a draft LinkedIn recommendation if that makes things easier.
 
 Best,
 Emmet
@@ -38,7 +38,7 @@ Emmet
 
 Hi [Name],
 
-Hope you're well! I'm interviewing for sales and GTM roles after a year building GTM at Kartel AI. Would you be open to being a reference for my Disney years, mainly the Disney+ ad tier launch? I can send a short draft of a LinkedIn recommendation if that helps.
+Hope you're well! I'm interviewing for sales and GTM roles after a year building GTM at Kartel AI. Any chance you would be a reference for my Disney years, mainly the Disney+ ad tier launch? I can send a short draft of a LinkedIn recommendation if that helps.
 
 Best,
 Emmet
@@ -47,7 +47,7 @@ Emmet
 
 Hi [Name],
 
-I'm looking at my next role and would love a short LinkedIn recommendation on the Newell pilot, if you're open to writing one. You saw the readout and the weekly syncs firsthand, so a few lines on working together would mean a lot.
+I'm looking at my next role and would love a short LinkedIn recommendation on the Newell pilot, if you have time to write one. You saw the readout and the weekly syncs firsthand, so a few lines on working together would mean a lot.
 
 Best,
 Emmet

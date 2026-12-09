@@ -12,7 +12,7 @@ Humanizer: run 2026-12-07, embedded mode. Every sentence checked for endings.
 
 Hi Moad,
 
-Thanks for being flexible! Would Wednesday, December 9th at 11am PT (2pm ET) or Thursday, December 10th at 2pm PT (5pm ET) work? Happy to use the same Meet link.
+Thanks for being flexible! Would Wednesday, December 9th at 11am PT (2pm ET) or Thursday, December 10th at 2pm PT (5pm ET) work? We can use the same Meet link.
 
 Best,
 Emmet
