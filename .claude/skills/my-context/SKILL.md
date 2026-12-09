@@ -43,6 +43,9 @@ needs it. Change facts here only; bump the version; add a changelog line.
 - Dates to people read "Thursday, October 30th", never YYYY-MM-DD (that is for notes only).
 - Dashes are spaced hyphens " - ", not em dashes.
 - 2026 emails are shorter and more direct than 2025. Follow 2026.
+- Never write "Open to meeting this week" (or any "Open to ...?" ask) or "happy to". I don't use
+  either phrase (said 2026-12-08). For a meeting ask, my wording is "Any chance you would be
+  interested in meeting this week or next?"
 
 ## Outbound ask (my approved copy, 2026-12-04)
 The message I send to a hiring manager, founder or exec at a company where I've applied. First sent
@@ -81,7 +84,7 @@ Emmet
 - In-office: yes to any US office 3 days a week. Looking mainly in LA and SF. Fully onsite
   (5 days) is fine in LA or SF; elsewhere only if hybrid 3 days.
 - LinkedIn: https://www.linkedin.com/in/emmetreilly/
-- Salary expectation: ask for their band. Text field: "Open; happy to discuss once I know the
+- Salary expectation: ask for their band. Text field: "Open; I can discuss once I know the
   range for the level." Leave optional number fields blank. If a number is required, ask me.
 - EEO / self-ID (voluntary): Male; White (Not Hispanic or Latino); not a protected veteran;
   no disability.
@@ -167,3 +170,4 @@ my-context for a career fact, a number or a claim. This file keeps who I am as a
 - v15 2026-12-03: target roles: Sales Director and Sales Engineer become the main track.
 - v16 2026-12-04: gap added: no strong software engineering foundation, from Emmet in chat.
 - v17 2026-12-04: "Outbound ask": the approved cold-ask copy (first sent to Arjun Prakash, Distyl).
+- v18 2026-12-08: How I write: no "Open to ...?" asks and no "happy to", from Emmet in chat.
