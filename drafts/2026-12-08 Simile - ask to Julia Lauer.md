@@ -18,3 +18,8 @@ I've attached my resume, and my site is emmetreilly.com.
 
 Best,
 Emmet
+
+---
+Connection note (291 of 300 characters), not sent:
+
+Hi Julia! I saw your post about hiring Deployment Strategists, and we have some mutuals. This past year I built the GTM system at Kartel ai, selling AI strategy into enterprise brands like Newell. Open to meeting this week or next? I'd love to learn more about you and the role on your team.
