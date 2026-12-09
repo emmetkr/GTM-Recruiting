@@ -20,6 +20,23 @@ Why this lane:
   No reason was given.
 - `my-context` still lists Sales Director and Sales Engineer as the main track. Changing it is my call.
 
+## What the Sierra and Profound calls changed (2026-12-08)
+
+- **Revenue seats (Jack, Sierra):** "sales directors, the sales engineers and the agent strategists,
+  and then obviously the agent Engineers" are "winning business and executing on that business".
+  Product marketing sits outside that group at Sierra, and Jack guessed the same at other agent companies.
+- **Where the need is (James, Profound):** accounts that could spend far more, with too few people to
+  work them. James offered the scaled-accounts role unprompted.
+- **My call (2026-12-08):** I'm less focused on product marketing as I learn more about these roles.
+- **Limits:** two people at two companies, and Sierra rejected both of my applications.
+
+Role order (proposed, not yet confirmed by me):
+1. Technical, customer-facing, owns account value: scaled accounts, deployment or AI strategist,
+   solutions engineer.
+2. Startup and new-business sales (OpenAI is live).
+3. GTM engineer when a warm route exists (Hone).
+4. Product marketing: no new ones; let sent applications run.
+
 ## The seats, in plain words
 
 | Seat | What they do all day | What they test | My fit |
