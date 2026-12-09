@@ -6,7 +6,14 @@ Note: Simile has a 90-day reapplication wait; first application 2026-10-18.
 
 ## What is a simulation use case you are excited about that would be highly impactful for a Fortune 500 company?
 
-Drafted 2026-12-08. Sources: career record [B5] (Disney+ Basic, December 2022), [B6].
+Draft 2, 2026-12-08. Sources: career record [B3] (Newell readout: 1,180 finished assets, 4.3x monthly
+output; Contigo, Bubba, Coleman Bev). Campaign testing is a use case Simile lists on simile.ai.
+
+Testing creative before the media spend for a Fortune 500 consumer brand. At Kartel I ran Newell Brands' six-month pilot, where the team produced 1,180 finished assets for Contigo, Bubba and Coleman. Once a brand can make 4.3x more assets a month, the hard decision becomes which ones to run.
+
+I'd want to simulate the brand's real buyers, like parents picking a school water bottle or campers choosing a cooler, and run every concept past those buyers before any money goes into media. The team could cut weak ideas in an afternoon, put only the strongest into a live test, and compare the simulation's picks with real results to see how much weight the model deserves.
+
+### Draft 1 (rejected by Emmet 2026-12-08): Disney+ Basic pricing and packaging
 
 Pricing and packaging for a subscription business. At Disney Streaming I shipped the ad insertion technology behind Disney+ Basic, the ad-supported tier that launched in December 2022. The business questions behind it were the price gap between the tiers, the number of ad minutes an hour, and how each kind of subscriber would respond. Those decisions reach millions of subscribers at once and are hard to reverse.
 

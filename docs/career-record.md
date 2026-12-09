@@ -74,6 +74,9 @@ Adweek and AdExchanger (site). First non-founder revenue hire.
   Said 2026-12-03 (Sierra sales resumes): company line "Seed-stage ($5.5M) growth intelligence
   platform for brands: the first business strategy engine built on proprietary data of 30 million
   American consumers."
+  Said 2026-12-08: Crosswalk, a data provider in Kartel's space, uses digital-twin data on consumer
+  behavior. Whether it is the source of the 30 million figure is unconfirmed. Vendor information:
+  never name Crosswalk in an application or on a recorded call (flagged in the Profound scorecard).
   Said 2026-12-03: "Fortune 500 and 1000 brands across 10 industries." Fortune 500 rests on Gap (a
   pitch; Gap has a Fortune 500 page at fortune.com/company/gap/fortune500). Fortune 1000 rests on
   Newell ([B16]; D&B lists a Fortune 1000 revenue rank of 487, undated). Holley ($613.5M) and
