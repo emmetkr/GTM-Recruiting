@@ -6,6 +6,19 @@ Note: Simile has a 90-day reapplication wait; first application 2026-10-18.
 
 ## What is a simulation use case you are excited about that would be highly impactful for a Fortune 500 company?
 
+Draft 3, 2026-12-08 (Emmet: write about the dataset I've been bringing to brands). Sources: resume
+("Brought Kartel's strategy platform to market"); kartel.ai home page, read 2026-12-08 ("proprietary
+behavioral data of 30 million Americans", "30 million consented Americans", "Find your
+highest-converting audiences, make data-informed creative", results "indexed against the average
+American", "who your audience is and what else they buy, watch and listen to"). Not called digital
+twins: the site describes consented clickstream data. Crosswalk not named (vendor information).
+
+Pairing behavioral data with simulation, for a Fortune 500 consumer brand. At Kartel I brought to market a strategy platform built on the consented behavioral data of 30 million Americans: what people buy, watch and follow, indexed against the average American. Brands use it to find their highest-converting audiences and make creative built on the data.
+
+The data shows what customers already did. Simulation can show what they would do with something new. I'd want a brand to define its real buyers from that data, simulate how those buyers respond to a new product, price or campaign before launch, and then measure the launch against the same data. Every launch then tests the simulation, so the team learns where the model is accurate enough to trust before the next big decision.
+
+### Draft 2 (superseded 2026-12-08): creative testing, Newell proof
+
 Draft 2, 2026-12-08. Sources: career record [B3] (Newell readout: 1,180 finished assets, 4.3x monthly
 output; Contigo, Bubba, Coleman Bev). Campaign testing is a use case Simile lists on simile.ai.
 
