@@ -6,6 +6,19 @@ Note: Simile has a 90-day reapplication wait; first application 2026-10-18.
 
 ## What is a simulation use case you are excited about that would be highly impactful for a Fortune 500 company?
 
+Draft 4, 2026-12-08 (Emmet: "give the actual technical explanation"). Sources: kartel.ai/data
+("what they search, which sites and apps they use, what they watch and what they buy online"; "30M
+consented consumers"); Simile's confidence and evals posts (population, situation and valid actions in,
+distribution out; total variation distance; confidence grade; held-out evaluation). See
+companies/Simile/reports/How AI digital twins work.md. Weighting step is my proposal; Simile has not
+published how it weights agents.
+
+Pairing behavioral panel data with simulation, for a Fortune 500 consumer brand. At Kartel I brought to market a strategy platform built on the consented behavioral data of 30 million consumers: what people search, watch and buy online, indexed against the average American. That data records what buyers already did. It can't show how they would react to a product or price that doesn't exist yet.
+
+First, I'd pull the brand's real buyers from the panel and use their behavior to define the simulated population and its segment weights. Then I'd give the model the decision in plain language (the audience, the situation and the valid actions, such as three flavor and price combinations) and get back a predicted share for each option, cut by segment. Before anyone acts on the result, I'd backtest: take a past launch the panel already measured, simulate it blind, and score the gap against what buyers actually did with total variation distance. The confidence grade then decides which calls go straight to a decision and which go to a live test. After launch, the panel measures the real outcome, and that becomes the next eval case, so the model is checked against this brand's own buyers every cycle.
+
+### Draft 3 (superseded 2026-12-08): behavioral data plus simulation, non-technical
+
 Draft 3, 2026-12-08 (Emmet: write about the dataset I've been bringing to brands). Sources: resume
 ("Brought Kartel's strategy platform to market"); kartel.ai home page, read 2026-12-08 ("proprietary
 behavioral data of 30 million Americans", "30 million consented Americans", "Find your
