@@ -79,7 +79,9 @@ Adweek and AdExchanger (site). First non-founder revenue hire.
   (kartel-agents/milliondollarreport/docs/what-we-do/Data Partnerships/Crosswalk/, exploratory call)
   say 35M+ people signed up to date, about 10M active at any time, projectable to the US Census;
   Crosswalk's public pages (2026-12-08) say 30M opt-in, about 10M US. kartel.ai says "30 million
-  consented Americans". Open: is "30 million Americans" safe, or say "a consented panel of 30M"? Vendor information:
+  consented Americans". Decided 2026-12-08 for Simile files and drafts: write "30 million consumers",
+  never "30 million Americans", until the US count is confirmed. Still open: the source of the figure,
+  and whether the master resumes and kartel.ai should change too. Vendor information:
   never name Crosswalk in an application or on a recorded call (flagged in the Profound scorecard).
   Said 2026-12-03: "Fortune 500 and 1000 brands across 10 industries." Fortune 500 rests on Gap (a
   pitch; Gap has a Fortune 500 page at fortune.com/company/gap/fortune500). Fortune 1000 rests on

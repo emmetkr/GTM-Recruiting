@@ -35,6 +35,15 @@ else:
     raise SystemExit("relocation text split across runs; edit the header by hand")
 assert P[1].text == "Los Angeles, CA | 213-222-3707 | e@emmetreilly.com | emmetreilly.com", P[1].text
 
+# 4. Company line: "30 million American consumers" -> "30 million consumers" (2026-12-08). Crosswalk's
+#    public site says 30M worldwide, about 10M US; the US count is unconfirmed (docs/career-record.md).
+old_co = "30 million American consumers."
+for r in P[5].runs:
+    if old_co in r.text:
+        r.text = r.text.replace(old_co, "30 million consumers."); break
+else:
+    raise SystemExit("company line text split across runs; edit by hand")
+
 kartel = [body(P[i]) for i in range(6, 12)]
 starts = ["Brought", "Built Kartel Lookbook", "Managed Newell", "Main point of contact", "Designed a multi-agent", "Led GTM through"]
 for t, s in zip(kartel, starts): assert t.startswith(s), (s, t[:40])

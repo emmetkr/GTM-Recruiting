@@ -12,8 +12,9 @@ behavioral data of 30 million Americans", "30 million consented Americans", "Fin
 highest-converting audiences, make data-informed creative", results "indexed against the average
 American", "who your audience is and what else they buy, watch and listen to"). Not called digital
 twins: the site describes consented clickstream data. Crosswalk not named (vendor information).
+"30 million consumers", not "Americans" (2026-12-08): US count unconfirmed; see docs/career-record.md.
 
-Pairing behavioral data with simulation, for a Fortune 500 consumer brand. At Kartel I brought to market a strategy platform built on the consented behavioral data of 30 million Americans: what people buy, watch and follow, indexed against the average American. Brands use it to find their highest-converting audiences and make creative built on the data.
+Pairing behavioral data with simulation, for a Fortune 500 consumer brand. At Kartel I brought to market a strategy platform built on the consented behavioral data of 30 million consumers: what people buy, watch and follow, indexed against the average American. Brands use it to find their highest-converting audiences and make creative built on the data.
 
 The data shows what customers already did. Simulation can show what they would do with something new. I'd want a brand to define its real buyers from that data, simulate how those buyers respond to a new product, price or campaign before launch, and then measure the launch against the same data. Every launch then tests the simulation, so the team learns where the model is accurate enough to trust before the next big decision.
 
